@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T22:11:36.167464+00:00",
+  "generated_at": "2026-11-29T22:11:30.578868+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,60 @@
     }
   },
   "releases": [
+    {
+      "title": "아세안+3 거시경제조사기구(AMRO) 2026 연례협의 실시",
+      "date": "2026-11-29",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080089&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "2026년도 금융회사 지역재투자 평가결과 발표",
+      "date": "2026-11-27",
+      "url": "https://www.fsc.go.kr/no010101/88261",
+      "agency": "금융위"
+    },
+    {
+      "title": "금융시장 동향 및 증시안정조치 진행상황 점검",
+      "date": "2026-11-27",
+      "url": "https://www.fsc.go.kr/no010101/88256",
+      "agency": "금융위"
+    },
+    {
+      "title": "금융회사 검사‧제재‧인허가 전반의 공공성과 투명성을 제고합니다. - 「금융행정 쇄신방안」 마련",
+      "date": "2026-11-27",
+      "url": "https://www.fsc.go.kr/no010101/88250",
+      "agency": "금융위"
+    },
+    {
+      "title": "시장상황점검회의 개최",
+      "date": "2026-11-27",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080084&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "「한중일 및 아세안+3 재무차관 및 중앙은행 부총재 회의」 참석 및 주요인사 면담 결과",
+      "date": "2026-11-27",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080066&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "공정거래위원회-한국공정거래조정원-한국규제학회 공동 학술대회 개최",
+      "date": "2026-11-27",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48289",
+      "agency": "공정위"
+    },
+    {
+      "title": "(주)리치빔의 불공정하도급거래행위 제재",
+      "date": "2026-11-27",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48288",
+      "agency": "공정위"
+    },
+    {
+      "title": "공정위‧조정원, 상생협력 모범사례 및 하도급대금 연동 우수사례 발표회 개최",
+      "date": "2026-11-27",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48287",
+      "agency": "공정위"
+    },
     {
       "title": "“다음 미션만 성공하면 수익금이 2배?” ☞ 나만 아는 ‘꿀알바’가 아닌 ‘팀미션사기‘ 입니다.",
       "date": "2026-11-26",
@@ -53,12 +107,6 @@
       "title": "포용금융 활성화를 위한 기획형 샌드박스 사업자 모집 개시",
       "date": "2026-11-26",
       "url": "https://www.fsc.go.kr/no010101/88235",
-      "agency": "금융위"
-    },
-    {
-      "title": "「주식회사 등의 외부감사에 관한 법률」위반 혐의에 대한 감리결과 조치 - 제21차 증권선물위원회(11.25.) 조치 의결",
-      "date": "2026-11-26",
-      "url": "https://www.fsc.go.kr/no010101/88230",
       "agency": "금융위"
     },
     {
@@ -110,18 +158,6 @@
       "agency": "공정위"
     },
     {
-      "title": "언론사 기자 등의 부정거래행위 등 불공정거래 행위에 대한 조치 의결(2건)",
-      "date": "2026-11-25",
-      "url": "https://www.fsc.go.kr/no010101/88228",
-      "agency": "금융위"
-    },
-    {
-      "title": "금융시장 위기 대비체계를 한층 더 강화하였습니다. - 자체정상화·부실정리계획(RRP)을 연계한 관계기관 합동 모의훈련 최초 실시",
-      "date": "2026-11-25",
-      "url": "https://www.fsc.go.kr/no010101/88224",
-      "agency": "금융위"
-    },
-    {
       "title": "이형일 부총리, 임금체계 개편 우수기업 방문",
       "date": "2026-11-25",
       "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080064&menuNo=4010100",
@@ -140,18 +176,6 @@
       "agency": "공정위"
     },
     {
-      "title": "2026 다자개발은행(MDB) 프로젝트 플라자 개최",
-      "date": "2026-11-24",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080029&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "「아세안+3 재무차관 및 중앙은행 부총재회의」 참석",
-      "date": "2026-11-24",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080035&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "26년 체육시설업 가격 등 표시의무 점검",
       "date": "2026-11-24",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48270",
@@ -164,33 +188,9 @@
       "agency": "공정위"
     },
     {
-      "title": "‘쉬었음’ 청년을 다시 내:일로… 청년일자리팀, 제2회 ‘국민 체감 대상’",
-      "date": "2026-11-23",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080028&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "㈜더캐리의 불공정하도급거래행위 제재",
       "date": "2026-11-23",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48267",
-      "agency": "공정위"
-    },
-    {
-      "title": "은행 및 상호저축은행 분야 불공정 약관 시정",
-      "date": "2026-11-23",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48266",
-      "agency": "공정위"
-    },
-    {
-      "title": "2026년 중소기업 간 하도급거래 모범업체 선정",
-      "date": "2026-11-20",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48262",
-      "agency": "공정위"
-    },
-    {
-      "title": "2025년 대리점 분야 공정거래협약 이행평가 결과 발표",
-      "date": "2026-11-20",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48261",
       "agency": "공정위"
     },
     {
