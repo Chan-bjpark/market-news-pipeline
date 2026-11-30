@@ -1,261 +1,19 @@
 {
-  "generated_at": "2026-11-29T22:11:17.898767+00:00",
+  "generated_at": "2026-11-30T22:11:12.307135+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 689,
+  "total_policy_articles": 686,
   "matched_funds_count": 3,
-  "unmatched_count": 262,
+  "unmatched_count": 257,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-01",
-      "last_updated": "2026-11-30",
-      "event_count": 424,
+      "first_seen": "2026-09-02",
+      "last_updated": "2026-12-01",
+      "event_count": 427,
       "timeline": [
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T00:00:00+00:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "재경부 깜짝 인사 속 국민성장펀드 일정 삐걱...자본시장 정책도 '개점휴업' 우려",
-          "summary": "",
-          "url": "https://www.investchosun.com/site/data/html_dir/2026/09/01/2026090180135.html",
-          "source_label": "인베스트조선"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T03:58:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "200억",
-          "title": "국민성장펀드, 경보제약에 200억 투자",
-          "summary": "앞서 국민성장펀드는 △지난 4월 비티젠에 850억원 규모의 저리대출 △5월 SK바이오사이언스에 3000억원의 저리대출 △6월 리가켐바이오에 2500억원의 직접투자를 결정했다. 바이오기업 중 저리대출로는 세 번째...",
-          "url": "https://www.mt.co.kr/thebio/2026/09/01/2026083119570830872",
-          "source_label": "머니투데이"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T06:01:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "9조2417억",
-          "title": "금융위 내년 예산 9조2417억원…‘청년미래적금’ 1조7000억원 편성",
-          "summary": "예산안에는 국민성장펀드와 청년미래적금 등 미래대응기금 사업 예산 3조5000억원, 불공정거래·회계부정... 인공지능(AI)·반도체 등 첨단전략산업에 투자하는 국민성장펀드에 재정 1조원을 투입한다. 재정이...",
-          "url": "https://biz.chosun.com/stock/finance/2026/09/01/RHBL5EMKKFEFDCLYWTPHTYJBBA/",
-          "source_label": "조선일보"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T06:10:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "8000억 원",
-          "title": "'K-NPU' 리벨·퓨리·딥엑스, 정부계약 시험대…독자 생존력 입증 변수",
-          "summary": "엣지 컴퓨팅 가속용 AI 추론 모듈'(DX-M1·DX-H1 시리즈) 등은 각각 최근 과학기술정보통신부의... 'K-NPU' 사업성 입증 경쟁…해외 데이터센터 공략 퓨리오사AI는 국민성장펀드와 민간 자금 기반의 8000억 원 안팎의...",
-          "url": "https://www.news1.kr/industry/sb-founded/6274704",
-          "source_label": "뉴스1"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T07:02:00+09:00",
-          "stage_code": "closed",
-          "stage_label": "결성 완료",
-          "amount": "5조",
-          "title": "[국민성장펀드] 5조 예상하던 1-2차 자펀드…11조 돈벼락 맞았다",
-          "summary": "민간 기관투자가의 출자 참여가 순조롭게 이어지면서 GP로 선정된 운용사 대부분이 펀드 결성 상한액인 하드캡 수준까지 자금을 확보한 것으로 파악됐다. 공적 출자금 1조3850억원에 민간 매칭 자금이 대거...",
-          "url": "https://dealsite.co.kr/articles/167810",
-          "source_label": "딜인사이트"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T08:08:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "8조",
-          "title": "'장기 인내자본' 다음은…국민성장펀드 2.8조 '엑시트 딜레마'",
-          "summary": "◇ RCPS부터 CB까지…2.83조 직접투자 국민성장펀드의 첫 직접투자는 AI 반도체 팹리스 업체인 리벨리온이었다. 지난 3월 총 6천억원 규모의 증자를 승인했고 이 가운데 첨단전략산업기금이 2천500억원을 전환상환우선주...",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4432747",
-          "source_label": "연합인포맥스"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T09:50:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "200조",
-          "title": "200조 국민성장펀드도 이제 시작인데…쏟아지는 ‘닮은꼴’ 정책펀드 [...",
-          "summary": "또 투자를 요청한 기업마다 자금이 필요한 시점이 제각각이라 집행까지 시차가 생길 순 있다. 문제는 국민성장펀드가 이제 막 걸음마를 떼고 있는데, 다른 정부 부처들이 비슷한 기능의 펀드와 기금을 경쟁적으로...",
-          "url": "https://www.mk.co.kr/article/12140988",
-          "source_label": "매일경제"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T11:42:00+09:00",
-          "stage_code": "size_confirmed",
-          "stage_label": "규모 확정",
-          "amount": "2조",
-          "title": "내년 금융위 예산 9.2조, 2배로…청년·미래 성장·서민 방점(종합)",
-          "summary": "합동의 국민성장펀드 자금을 AI, 반도체 등 첨단전략산업에 집중투자하게 될 전망이다. 국가 지역소멸... 이중 정부재정은 총 5274억 원(일반회계 828억 원+복권기금 4446억 원)을 투입한다. 코로나 시기 어려웠던...",
-          "url": "https://www.news1.kr/finance/general-finance/6275955",
-          "source_label": "뉴스1"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T11:44:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "[2027예산] 금융위 내년예산 9.2조원…청년·서민 지원, 성장잠재력 제고",
-          "summary": "첨단전략산업기금과 민간자금을 활용해 5년간 200조원 규모로 조성될 국민성장펀드에는 1조원이 배정됐다. 재정은 민간이 충분히 투자하지 못하는 사업에 투입돼 민간 참여를 보완한다. 이를 통해 인공지능(AI)...",
-          "url": "https://www.yna.co.kr/view/AKR20260831180100002?input=1195m",
-          "source_label": "연합뉴스"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T11:51:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "40조",
-          "title": "국민성장펀드 연 40조로 확대…미래산업에 돈줄 튼다",
-          "summary": "국민성장펀드는 지난해 12월 출범 후 8개월 만에 17조 9000억원의 자금공급을 승인했다. 구체적으로 △직접투자 2조 8000억원 △간접투자 1조 6000억원 △인프라 투자 6조 9000억원 △저리대출 6조 6000억원 등이다....",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03749046645575856&mediaCodeNo=257",
-          "source_label": "이데일리"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T11:52:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "금융위 내년 예산 9.2조 편성…성장투자·서민금융·청년 자산형성 확대...",
-          "summary": "우선 국민성장펀드에는 재정 1조원을 투입한다. 정부는 첨단전략산업기금과 민간자금을 함께 활용해 5년간 200조원 이상 규모의 국민성장펀드를 조성하고 있다. 내년부터 연간 운용 규모를 30조원에서 40조원으로...",
-          "url": "https://www.etoday.co.kr/news/view/2620202",
-          "source_label": "이투데이"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T11:53:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "3조",
-          "title": "3대 메가·AI에 21.3조…‘포스트 반도체’ 첨단전략에 41.4조[2027년 예산...",
-          "summary": "투입하고 국민성장펀드 등을 통해 1000억원 규모의 민간자본 투자를 유도한다. 피지컬 AI 예산은... 정부는 반도체 이후의 성장동력을 확보하기 위한 첨단전략산업 육성 예산을 올해 36조2000억원에서 내년...",
-          "url": "https://biz.heraldcorp.com/article/10858698",
-          "source_label": "헤럴드경제"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T11:58:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "1조",
-          "title": "국민성장펀드에 재정 1조원…우주항공 등 투자 대상 확대 [2027예산]",
-          "summary": "국민성장펀드는 출범 후 8개월 만에 31건, 17조9000억원 규모의 자금공급을 승인했다. 이 가운데 지방 공급 비중은 42.5%다. 투자 방식별로는 인프라 6조9000억원, 저리대출 6조6000억원, 직접투자 2조8000억원, 간접투자...",
-          "url": "https://www.etoday.co.kr/news/view/2620488",
-          "source_label": "이투데이"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T12:11:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "금융위 내년 예산 9.2조 '두배'…청년·서민에 쏟아붓는다",
-          "summary": "정부 재정을 마중물로 연기금·금융회사·개인 투자자 등의 자금을 끌어들여 인공지능(AI)과 반도체 등 첨단전략산업에 투자한다. 금융위는 국민성장펀드를 5년간 200조원 이상 규모로 조성·운영할 계획이다....",
-          "url": "https://news.bizwatch.co.kr/article/finance/2026/09/01/0006",
-          "source_label": "비즈워치"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T12:14:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "금융위, 내년 예산안 9.2조로 두 배 확대…서민·청년 지원 강화",
-          "summary": "우선 국민성장펀드에는 재정 1조원을 반영했다. 첨단전략산업기금과 민간자금을 활용해 향후 5년간 200조원 이상을 조성하고 인공지능(AI)과 반도체 등 첨단전략산업에 집중적으로 투자할 계획이다. 지역소멸 대응과...",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4432870",
-          "source_label": "연합인포맥스"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T12:18:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "금융위 내년 예산 2배 늘어난 9.2조…'성장·서민·청년'에 방점[2027 예...",
-          "summary": "국민성장펀드에 1조…첨단산업·지역투자 확대 우선 국민성장펀드에는 재정 1조원이 투입된다. 첨단전략산업기금과 재정이 마중물 역할을 하고 연기금과 민간금융 등 민간자금을 끌어들여 인공지능(AI), 반도체 등...",
-          "url": "https://www.newsis.com/view/NISX20260901_0003770415",
-          "source_label": "뉴시스"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T13:28:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "[2027 예산안] 금융위 9.2조 '2배 확대'…성장·취약계층·청년에 집중",
-          "summary": "공적자금상환기금 전출금(4조4000억원)을 제외하고도 국민성장펀드·청년미래적금 등이 포함된... 핵심은 첨단전략산업과 관련 생태계로 시중 자금을 유도하기 위한 '국민성장펀드' 마중물 예산 1조원이다. 정부는...",
-          "url": "https://www.newspim.com/news/view/20260901000034",
-          "source_label": "뉴스핌"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T13:31:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "금융위 예산 1년 새 두 배로…청년 지원에 2조원 투입",
-          "summary": "정부가 국민성장펀드에 1조원을 넣어 민간 투자를 유도하고, 5년간 200조원 이상의 자금을 AI와 반도체 등 첨단 전략 산업에 공급한다는 계획이다. 부동산 프로젝트 파이낸싱(PF) 사업장 정상화 지원에는 5000억원을...",
-          "url": "https://www.chosun.com/economy/stock-finance/2026/09/01/2UNJVVZA45DWZO5H64OJVLCRNM/",
-          "source_label": "조선일보"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T13:48:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "9조2417억",
-          "title": "금융위 내년 예산 9조2417억원…청년·서민금융 지원 확대",
-          "summary": "첨단산업 투자를 위한 국민성장펀드에는 재정 1조원을 투입한다. 정부 재정과 첨단전략산업기금을 마중물로 연기금과 금융회사 등 민간자금을 끌어들여 향후 5년간 200조원 이상을 공급할 계획이다. 내년부터...",
-          "url": "https://www.ajunews.com/view/20260901134625960",
-          "source_label": "아주경제"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T16:40:00+09:00",
-          "stage_code": "planning",
-          "stage_label": "조성 계획",
-          "amount": "200억원",
-          "title": "국민성장펀드 주목한 'ADC'…리가켐, R&D 집중 투자로 기술 가치 ↑",
-          "summary": "1일 업계에 따르면 국민성장펀드 기금운용위원회는 지난달 27일 ADC 전용 생산설비 신설을 추진하는 경보제약에 대한 200억원의 자금지원(저리대출)을 승인했다. 바이오 분야 네 번째 투자 사례다. 저리대출로는...",
-          "url": "https://www.mt.co.kr/thebio/2026/09/01/2026090116292146973",
-          "source_label": "머니투데이"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T16:42:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "40조",
-          "title": "'청년'에 방점 찍은 금융위 예산안…\"소득 많아도, 미래적금 가입 허용...",
-          "summary": "국민성장펀드 연 40조로 확대…미래산업에 돈줄 튼다 미래 성장 동력도 놓치지 않는다. 금융위는... 지원 대상은 반도체, 인공지능(AI) 등 기존 12개 첨단산업 분야에서 우주항공 등 신규 전략산업까지 넓힌다. 이번...",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04824886645575856&mediaCodeNo=257",
-          "source_label": "이데일리"
-        },
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T17:08:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "금융위 내년 예산 9.2조 ‘두 배’ 확대…서민·청년 지원 집중",
-          "summary": "금융위는 첨단전략산업에 투자하는 국민성장펀드에 재정 1조원을 투입한다. 첨단전략산업기금과 민간자금을 활용해 5년간 200조원 이상을 조성한다는 계획이다. 지역활성화투자펀드에는 500억원을 배정하고, 청년...",
-          "url": "https://www.g-enews.com/view.php?ud=202609011700257809e30fcb1ba8_1",
-          "source_label": "글로벌이코노믹"
-        },
         {
           "date": "2026-09-02",
           "published_at": "2026-09-02T07:02:00+09:00",
@@ -4677,29 +4435,293 @@
           "summary": "1조1000억원의 대출을 지원합니다. HD하이드로젠과 엔엑스쓰리게임즈에도 각각 4000억원과 950억원을 지원하기로 했습니다. 이번 결정으로 국민성장펀드의 올해 누적 지원 승인액은 28조3000억원에 달했으며 연간 목표인...",
           "url": "https://www.edaily.co.kr/News/Read?newsId=01246406645650968&mediaCodeNo=257",
           "source_label": "이데일리"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T10:48:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "“내년 국민성장펀드 노린다”…반도체·AI 매물 찾는 PEF",
+          "summary": "사모펀드(PEF) 운용사들이 반도체·인공지능(AI) 등 첨단산업 분야의 투자 실적(트랙레코드)을 쌓는 데 열을... 펀드 결성을 위한 ‘스펙 쌓기’ 수요까지 가세하면서 반도체·AI 등 특정 산업에 과도한 자금이 몰리고...",
+          "url": "https://www.hankyung.com/article/202611274781r",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T11:01:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2조",
+          "title": "현대차, 국민성장펀드서 2.2조 조달…\"전북 새만금사업 탄력받나\"",
+          "summary": "현대차그룹이 국민성장펀드 지원으로 전북 새만금 투자에 쓸 돈 2조2000억원을 마련했다. 새만금에... 출자금 4408억원은 현대차그룹 계열사가 2248억원(51%), 첨단전략산업기금이 2160억원(49%)을 댄다. 대출...",
+          "url": "https://www.newsis.com/view/NISX20261130_0003888270",
+          "source_label": "뉴시스"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T13:43:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "4000억",
+          "title": "HD하이드로젠, 국민성장펀드 수소 분야 1호…'4000억' 투자 유치",
+          "summary": "HD하이드로젠은 국민성장펀드의 수소 분야 첫 투자 대상으로 선정됐다고 30일 밝혔다. 투자 규모는 총 4000억원이다. 첨단전략산업기금과 민간투자자로부터 각각 2000억원을 조달해 제3자 배정 방식의 상환전환우선주...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02522326645650968&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T13:46:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "9703억",
+          "title": "[중화학 ON] 삼성중공업, 9703억 자사주 전량 소각 外",
+          "summary": "규모의 펀드를 운용하는 벤처캐피탈(VC)로, 최근 군산 AI 데이터센터 사업에 공동 업무집행조합원(Co-GP)... HD하이드로젠이 국민성장펀드의 수소 분야 첫 투자 대상으로 선정돼 총 4000억원을 유치한다....",
+          "url": "https://dealsite.co.kr/articles/173743",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T13:55:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "4000억",
+          "title": "HD하이드로젠, 국민성장펀드 ‘수소분야 1호’ 4000억 투자 유치",
+          "summary": "국민성장펀드의 첫 수소 분야 투자 대상으로 선정돼 4000억원을 조달하게 됐다고 밝혔다. 국민성장펀드는 국가 첨단전략산업 육성을 위해 조성한 민관 합동 금융 프로그램이다. 이에 따라첨단전략산업기금과...",
+          "url": "https://www.joongang.co.kr/article/25483171",
+          "source_label": "중앙일보"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T13:58:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "4000억원",
+          "title": "국민성장펀드 수소 첫 투자처는 HD하이드로젠…4천억 생산기반 구축",
+          "summary": "HD하이드로젠은 30일 국민성장펀드로부터 총 4000억원 규모의 투자를 유치한다고 밝혔다. 첨단전략산업기금과 민간투자자가 각각 2000억원씩 투자하며, HD하이드로젠은 제3자배정 방식으로 상환전환우선주(RCPS)를 발행할...",
+          "url": "https://www.etoday.co.kr/news/view/2654720",
+          "source_label": "이투데이"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T14:20:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "4000억",
+          "title": "HD하이드로젠, 국민성장펀드서 4000억 투자 유치...수소 분야 첫 투자 대...",
+          "summary": "HD하이드로젠은 국민성장펀드로부터 총 4000억원의 투자를 유치한다고 30일 밝혔다. 첨단전략산업기금과 민간투자자로부터 각각 2000억원을 조달하며, 제3자 배정 방식으로 상환전환우선주(RCPS)를 발행할 예정이다....",
+          "url": "https://www.ajunews.com/view/20261130133555885",
+          "source_label": "아주경제"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T14:27:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "4000억원",
+          "title": "HD하이드로젠, 국민성장펀드 수소 분야 1호 선정…4000억원 투자 유치",
+          "summary": "국민성장펀드는 국가 첨단전략산업 육성을 위해 조성된 민관 합동 금융 프로그램으로 혁신 기술을 보유한... 첨단전략산업기금과 민간투자자로부터 각각 2000억원을 조달해 제3자배정 방식의 상환전환우선주(RCPS)를...",
+          "url": "https://biz.heraldcorp.com/article/10954046",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T14:34:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "4000억원",
+          "title": "HD하이드로젠, 국민성장펀드 수소 분야 첫 선정... 4000억원 규모 투자 ...",
+          "summary": "30일 HD한국조선해양은 HD하이드로젠이 국민성장펀드의 수소 분야 투자 대상으로 선정됐다고 밝혔다. 투자 금액은 총 4000억원 규모로, 첨단전략산업기금과 민간 투자자로부터 각각 2000억원을 조달한다. 조달 방식은...",
+          "url": "https://biz.chosun.com/industry/company/2026/11/30/E46LR2UWBNEEDEAP4RLRZLCXRA/",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T14:37:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "4000억원",
+          "title": "HD하이드로젠, 국민성장펀드 수소 분야 '1호'…4000억원 투자 유치",
+          "summary": "HD하이드로젠은 국민성장펀드의 수소 분야 첫 투자 대상으로 선정됐다고 30일 밝혔다. 첨단전략산업기금과 민간투자자로부터 각각 2000억원을 조달해 제3자 배정 방식의 상환전환우선주(RCPS)를 발행할 예정이다. 이번에...",
+          "url": "https://view.asiae.co.kr/article/2026113014363968489",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T15:08:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "4000억원",
+          "title": "HD하이드로젠, 수소 분야 첫 국민성장펀드 투자 대상 선정",
+          "summary": "HD하이드로젠은 30일 국민성장펀드 수소 분야 투자 대상으로 선정됐다고 밝혔다. 투자 금액은 4000억원 규모다. 첨단전략산업기금과 민간투자자로부터 각각 2000억원을 조달해 제3자 배정 방식의 상환전환우선주를...",
+          "url": "https://www.khan.co.kr/article/202611301508001",
+          "source_label": "경향신문"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T15:26:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "4000억원",
+          "title": "HD하이드로젠, 국민성장펀드 수소 분야 1호…4000억원 투자 유치",
+          "summary": "HD하이드로젠이 국민성장펀드의 수소 분야 첫 투자 대상으로 선정됐다. HD하이드로젠은 4000억원을 조달해 수소연료전지 핵심 부품 생산능력을 확대한다. HD하이드로젠은 첨단전략산업기금과 민간 투자자로부터 각각...",
+          "url": "https://www.fnnews.com/news/202611301523118338",
+          "source_label": "파이낸셜뉴스"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T15:31:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "국민성장펀드 운용사 되겠다며…반도체·AI에 올인하는 사모펀드",
+          "summary": "사모펀드(PEF) 운용사들이 반도체·인공지능(AI) 등 첨단산업 분야의 투자 실적(트랙레코드)을 쌓는 데 열을... 펀드 결성을 위한 ‘스펙 쌓기’ 수요까지 가세하면서 반도체·AI 등 특정 산업에 과도한 자금이 몰리고...",
+          "url": "https://www.hankyung.com/article/2026113081811",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T15:38:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "HD하이드로젠, 국민성장펀드 수소 1호…4천억원 투자 유치",
+          "summary": "국민성장펀드는 국가 첨단전략산업 육성을 위해 조성된 민관 합동 금융 프로그램이다. HD하이드로젠은... 투자 금액은 총 4천억원으로 첨단전략산업기금과 민간투자자로부터 각각 2천억원을 조달해 제3자 배정 방식의...",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447265",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T16:02:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "4000억",
+          "title": "HD하이드로젠, 국민성장펀드서 4000억 투자 유치…연료전지 생산 확대",
+          "summary": "HD현대의 연료전지·수전해 전문기업인 HD하이드로젠은 국민성장펀드의 수소 분야 첫 투자 대상으로 선정됐다고 30일 밝혔다. 투자 규모는 총 4000억 원으로, 첨단전략산업기금과 민간투자자로부터 각각 2000억 원을...",
+          "url": "https://www.g-enews.com/view.php?ud=202611301549365084ea14faf6f5_1",
+          "source_label": "글로벌이코노믹"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T16:20:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "4000억원",
+          "title": "HD현대 수소연료전지 생산동력 확보 HD하이드로젠, 국민성장펀드 1호로",
+          "summary": "HD현대는 30일 \"투자 금액은 총 4000억원 규모로, 첨단전략산업기금과 민간투자자로부터 각각 2000억원을... 국민성장펀드는 국가 첨단전략산업 육성을 위해 조성된 민관 합동 금융 프로그램으로, 혁신 기술을 보유한 유망...",
+          "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=366823",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T16:36:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "2000억원",
+          "title": "'수소연료전지' HD하이드로젠, 국민성장펀드 수소 분야 1호 선정",
+          "summary": "HD하이드로젠은 국민성장펀드의 수소 분야 투자 대상으로 선정됐다고 30일 밝혔다. 첨단전략산업기금과 민간투자자로부터 각각 2000억원을 조달해 제3자배정 방식의 상환전환우선주를 발행할 예정이다. 이번에 확보한...",
+          "url": "https://www.hankyung.com/article/202611309610i",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T17:19:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "4000억원",
+          "title": "국민성장펀드 첫 수소 투자처는 HD하이드로젠…4000억원 확보",
+          "summary": "HD하이드로젠은 국민성장펀드의 수소 분야 첫 투자 대상으로 선정됐다고 30일 밝혔다. 투자 규모는 총 4000억원으로 첨단전략산업기금과 민간투자자가 각각 2000억원을 출자한다. 제3자 배정 방식으로 상환전환우선주...",
+          "url": "https://magazine.hankyung.com/business/article/202611309765b",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T17:22:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "국민성장펀드 수소분야 투자 1호는 'HD하이드로젠'",
+          "summary": "이번 투자안은 지난 26일 기금운용심의회에서 승인됐다. 국민성장펀드는 금융위원회가 주관해 정책자금과 민간자금을 함께 투입하는 금융 프로그램으로, 12개 첨단전략산업 가운데 수소 분야 투자는 이번이...",
+          "url": "https://www.mk.co.kr/article/12221870",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T19:02:00+09:00",
+          "stage_code": "gp_open",
+          "stage_label": "GP 모집",
+          "amount": "2조",
+          "title": "정기선의 마술…HD하이드로젠 설립 2년 '2.2조 유니콘'",
+          "summary": "앞서 지난 7월 에코프로파트너스와 컨소시엄을 구성해 국민성장펀드 2차 출자사업 지역전용 분야의 공동 위탁운용사(Co-GP)로 선정됐다. 국민성장펀드로부터 600억원의 출자금을 확보했으며, 군인공제회 등 외부 기관...",
+          "url": "https://dealsite.co.kr/articles/173737",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T20:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "40조",
+          "title": "내년 40조 푸는 국민성장펀드…투자처·수익성 확보 비상",
+          "summary": "올해만 해도 국민성장펀드가 일부 AI 반도체 기업의 실적에 비해 높은 몸값을 인정해주면서 대규모 투자에 나선 것을 두고 업계에서 적잖은 말이 나왔다. 저리대출 역시 자체적으로 자금을 조달할 수 있는 대기업에...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03939286645650968&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T20:37:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "4000억원",
+          "title": "HD하이드로젠, 수소 분야 첫 ‘국민성장펀드’ 투자 대상 선정",
+          "summary": "HD하이드로젠은 30일 국민성장펀드 수소 분야 투자 대상으로 선정됐다고 밝혔다. 투자 금액은 4000억원 규모다. 첨단전략산업기금과 민간투자자에게서 각각 2000억원을 조달해 제3자 배정 방식의 상환전환우선주를...",
+          "url": "https://www.khan.co.kr/article/202611302037015",
+          "source_label": "경향신문"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T21:56:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "10조6000억",
+          "title": "[미리보는 이데일리 신문] 님아, 그 별을 믿지 마오",
+          "summary": "남았다” △종합(국민성장펀드 투자 논란) - 첨단기금 절반, AI기업 두 곳에 ‘몰빵’… AI 고점론에 장밋빛 미래 흔들 - 투자처 찾기도 전… 투자 목표부터 1.5배 늘렸다 - 10조6000억 저리대출 지원, 中企에 공급된 건...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04106566645650968&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-11-30",
+          "published_at": "2026-11-30T22:10:28.828293+00:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "국민성장펀드에 증안펀드까지…금융권 자금 배분 셈법",
+          "summary": "",
+          "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202611301605365040107746",
+          "source_label": "더벨"
+        },
+        {
+          "date": "2026-12-01",
+          "published_at": "2026-12-01T07:02:00+09:00",
+          "stage_code": "gp_open",
+          "stage_label": "GP 모집",
+          "amount": null,
+          "title": "[Invest]'무방비' 상장사 CB 쓸어담은 국성펀·신기사…약세장 부메랑 우...",
+          "summary": "특히 8건에 국민성장펀드 사모투자신탁이 참여했고, 7건에는 올해 신설된 증권사·캐피탈·자산운용사가... 상장사 메자닌으로 자금이 쏠린 배경에는 공모 시장 위축과 투자 주체들의 자금 집행 압박이 맞물려 있다....",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080157.html",
+          "source_label": "인베스트조선"
         }
       ]
     },
     {
       "fund_name": "성장사다리펀드",
-      "current_stage_code": "closed",
-      "current_stage_label": "결성 완료",
-      "next_expected_event": "(완료)",
-      "first_seen": "2026-09-01",
+      "current_stage_code": "gp_open",
+      "current_stage_label": "GP 모집",
+      "next_expected_event": "뷰티콘테스트 / GP 심사",
+      "first_seen": "2026-11-11",
       "last_updated": "2026-11-11",
-      "event_count": 2,
+      "event_count": 1,
       "timeline": [
-        {
-          "date": "2026-09-01",
-          "published_at": "2026-09-01T07:02:00+09:00",
-          "stage_code": "closed",
-          "stage_label": "결성 완료",
-          "amount": "1000억",
-          "title": "[더벨]인라이트벤처스, 1000억 지역펀드 결성",
-          "summary": "위탁운용사(GP)로 선정돼 400억원을 확보했다. 추가로 한국성장금융 성장사다리펀드2 기후대응 자율제안 분야 출자사업을 따내면서 200억원을 추가했다. 여기에 금융기관, 지방자치단체, 민간기업 등이 출자자(LP)로...",
-          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202608310801382140102913",
-          "source_label": "더벨"
-        },
         {
           "date": "2026-11-11",
           "published_at": "2026-11-11T20:52:00+09:00",
@@ -4737,42 +4759,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-01",
-      "title": "수은, PE·VC에 3000억 출자…1.2조 펀드 조성",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/09/01/2026090180019.html",
-      "source_label": "인베스트조선"
-    },
-    {
-      "date": "2026-09-01",
-      "title": "中企 원활한 승계 돕는다…기보, 414억 원 규모 M&A 보증 제공",
-      "url": "https://www.sedaily.com/article/20085435",
-      "source_label": "서울경제"
-    },
-    {
-      "date": "2026-09-01",
-      "title": "\"타다 죽인 규제 걷어내겠다\"…중기장관의 데뷔 발언",
-      "url": "https://dealsite.co.kr/articles/168105",
-      "source_label": "딜인사이트"
-    },
-    {
-      "date": "2026-09-01",
-      "title": "[더벨]'모태펀드 강자' 토니인베, 바이아웃 데뷔전 치렀다",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202608271702470880108158",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-01",
-      "title": "산업은행 뉴욕, 북미 금융주선 키워 글로벌 수익 창출",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608250807502940105937",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-01",
-      "title": "산업은행 공격적 대출 영업에 증권사 일감 '증발'",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608191529343080108068",
-      "source_label": "더벨"
-    },
     {
       "date": "2026-09-02",
       "title": "한계기업 속출에 자본시장 '구원투수'로…구조조정 PEF 역할 '기대'",
@@ -5036,6 +5022,42 @@
       "title": "[K-금융 글로벌 전략 2026] [인도네시아] 부실 털어낸 KB뱅크, 이제 '진짜...",
       "url": "https://dealsite.co.kr/articles/169100",
       "source_label": "딜인사이트"
+    },
+    {
+      "date": "2026-09-18",
+      "title": "[Invest]은행·CP로 버티는 기업들…쌓인 회사채 물량, 내년 초 몰려온다",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/09/17/2026091780152.html",
+      "source_label": "인베스트조선"
+    },
+    {
+      "date": "2026-09-18",
+      "title": "[채권-마감] 강세 플래트닝…BOJ 금리인상·外人 폭풍매수",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4435708",
+      "source_label": "연합인포맥스"
+    },
+    {
+      "date": "2026-09-20",
+      "title": "앤트로픽, 'AI 신약' 연구 나서…샌프란시스코에 생물학 실험실 구축",
+      "url": "https://www.g-enews.com/view.php?ud=202609201040013512153ddfb15a_1",
+      "source_label": "글로벌이코노믹"
+    },
+    {
+      "date": "2026-09-20",
+      "title": "[단독] 기금 ‘위험관리’ 한도 초과…예금으로 逆머니무브",
+      "url": "https://www.sedaily.com/article/20093127",
+      "source_label": "서울경제"
+    },
+    {
+      "date": "2026-09-21",
+      "title": "은행계 VC, 직접투자 넘어 모펀드로 확장…벤처투자 '큰손' 부상",
+      "url": "https://www.news1.kr/industry/sb-founded/6295653",
+      "source_label": "뉴스1"
+    },
+    {
+      "date": "2026-09-21",
+      "title": "삼성, HBM 격차 37%p→17%p…하이닉스 턱밑 추격",
+      "url": "https://www.sedaily.com/article/20093318",
+      "source_label": "서울경제"
     }
   ]
 }

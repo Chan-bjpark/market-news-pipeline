@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:11:19.258141+00:00",
+  "generated_at": "2026-11-30T22:11:13.039704+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.10",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-11-29T22:11:19.258058+00:00",
+    "sheet_synced_at": "2026-11-30T22:11:13.039628+00:00",
     "approved_count": 38,
     "cumulative_amount": "22조1,618억원",
     "frontier_fund_amount": "9조2,085억원",
@@ -3708,6 +3708,308 @@
           "status_code": "committed",
           "status_label": "승인·확정",
           "url": "https://www.edaily.co.kr/News/Read?newsId=01246406645650968&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
+    {
+      "company_name": "처는",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "200억",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-08-15",
+      "last_seen": "2026-11-30",
+      "timeline": [
+        {
+          "date": "2026-08-15",
+          "event": "\"잘 키운 스타트업 美에 뺏길라\"…EU판 국민성장펀드 첫 투자처는?",
+          "methods": [],
+          "amount": "200억",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.mt.co.kr/future/2026/08/15/2026081410330832777",
+          "source": "머니투데이"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "국민성장펀드 수소 첫 투자처는 HD하이드로젠…4천억 생산기반 구축",
+          "methods": [
+            "출자"
+          ],
+          "amount": "4000억원",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.etoday.co.kr/news/view/2654720",
+          "source": "이투데이"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "국민성장펀드 첫 수소 투자처는 HD하이드로젠…4000억원 확보",
+          "methods": [
+            "출자"
+          ],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://magazine.hankyung.com/business/article/202611309765b",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "company_name": "현대차",
+      "sector": null,
+      "methods": [
+        "출자",
+        "대출"
+      ],
+      "amount": "2조2000억",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "event": "현대차, 국민성장펀드서 2.2조 조달…\"전북 새만금사업 탄력받나\"",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": "2조2000억",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.newsis.com/view/NISX20261130_0003888270",
+          "source": "뉴시스"
+        }
+      ]
+    },
+    {
+      "company_name": "HD하이드로젠",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "4000억원",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 국민성장펀드 수소 분야 1호…'4000억' 투자 유치",
+          "methods": [
+            "출자"
+          ],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02522326645650968&mediaCodeNo=257",
+          "source": "이데일리"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 국민성장펀드 ‘수소분야 1호’ 4000억 투자 유치",
+          "methods": [],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.joongang.co.kr/article/25483171",
+          "source": "중앙일보"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 국민성장펀드서 4000억 투자 유치...수소 분야 첫 투자 대...",
+          "methods": [
+            "출자"
+          ],
+          "amount": "4000억원",
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.ajunews.com/view/20261130133555885",
+          "source": "아주경제"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 국민성장펀드 수소 분야 1호 선정…4000억원 투자 유치",
+          "methods": [
+            "출자"
+          ],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://biz.heraldcorp.com/article/10954046",
+          "source": "헤럴드경제"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 국민성장펀드 수소 분야 첫 선정... 4000억원 규모 투자 ...",
+          "methods": [],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://biz.chosun.com/industry/company/2026/11/30/E46LR2UWBNEEDEAP4RLRZLCXRA/",
+          "source": "조선일보"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 국민성장펀드 수소 분야 '1호'…4000억원 투자 유치",
+          "methods": [
+            "출자"
+          ],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://view.asiae.co.kr/article/2026113014363968489",
+          "source": "아시아경제"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 수소 분야 첫 국민성장펀드 투자 대상 선정",
+          "methods": [
+            "출자"
+          ],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.khan.co.kr/article/202611301508001",
+          "source": "경향신문"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 국민성장펀드 수소 분야 1호…4000억원 투자 유치",
+          "methods": [],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.fnnews.com/news/202611301523118338",
+          "source": "파이낸셜뉴스"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 국민성장펀드서 4000억 투자 유치…연료전지 생산 확대",
+          "methods": [],
+          "amount": "4000억 원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.g-enews.com/view.php?ud=202611301549365084ea14faf6f5_1",
+          "source": "글로벌이코노믹"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "HD하이드로젠, 수소 분야 첫 ‘국민성장펀드’ 투자 대상 선정",
+          "methods": [
+            "출자"
+          ],
+          "amount": "4000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.khan.co.kr/article/202611302037015",
+          "source": "경향신문"
+        }
+      ]
+    },
+    {
+      "company_name": "삼성중공업",
+      "sector": null,
+      "methods": [],
+      "amount": "9703억",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "event": "[중화학 ON] 삼성중공업, 9703억 자사주 전량 소각 外",
+          "methods": [],
+          "amount": "9703억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://dealsite.co.kr/articles/173743",
+          "source": "딜인사이트"
+        }
+      ]
+    },
+    {
+      "company_name": "수소연료전지",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "2000억원",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "event": "'수소연료전지' HD하이드로젠, 국민성장펀드 수소 분야 1호 선정",
+          "methods": [
+            "출자"
+          ],
+          "amount": "2000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.hankyung.com/article/202611309610i",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "company_name": "처·",
+      "sector": null,
+      "methods": [
+        "대출"
+      ],
+      "amount": null,
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "event": "내년 40조 푸는 국민성장펀드…투자처·수익성 확보 비상",
+          "methods": [
+            "대출"
+          ],
+          "amount": null,
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03939286645650968&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
+    {
+      "company_name": "님아",
+      "sector": null,
+      "methods": [
+        "대출"
+      ],
+      "amount": "10조6000억",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "event": "[미리보는 이데일리 신문] 님아, 그 별을 믿지 마오",
+          "methods": [
+            "대출"
+          ],
+          "amount": "10조6000억",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04106566645650968&mediaCodeNo=257",
           "source": "이데일리"
         }
       ]
@@ -7418,28 +7720,6 @@
       ]
     },
     {
-      "company_name": "처는",
-      "sector": null,
-      "methods": [],
-      "amount": "200억",
-      "status_code": "mention",
-      "status_label": "관련 동향",
-      "first_seen": "2026-08-15",
-      "last_seen": "2026-08-15",
-      "timeline": [
-        {
-          "date": "2026-08-15",
-          "event": "\"잘 키운 스타트업 美에 뺏길라\"…EU판 국민성장펀드 첫 투자처는?",
-          "methods": [],
-          "amount": "200억",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.mt.co.kr/future/2026/08/15/2026081410330832777",
-          "source": "머니투데이"
-        }
-      ]
-    },
-    {
       "company_name": "위해",
       "sector": null,
       "methods": [
@@ -11000,54 +11280,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-10-28",
-      "title": "기동호 우리금융캐피탈 대표, 대손비·판관비 절감해 수익 하락 방어…...",
-      "url": "https://www.fntimes.com/html/view.php?ud=2026102816380425338a55064dd1_18",
-      "source": "한국금융신문"
-    },
-    {
-      "date": "2026-10-28",
-      "title": "[마켓인]\"귀한 몸 '테크 심사역' 모십니다\"...VC 인재확보전",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=05841686645617512&mediaCodeNo=257",
-      "source": "이데일리"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "[오늘의 주요일정]금융·증권(10월29일 목요일)",
-      "url": "https://www.newsis.com/view/NISX20261028_0003845161",
-      "source": "뉴시스"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "2차 국민참여성장펀드 6300억 굴린다…신진창 부위원장 “초기 수익률 ...",
-      "url": "https://biz.heraldcorp.com/article/10919311",
-      "source": "헤럴드경제"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "신진창 \"국민성장펀드, 단기 성과보다 긴 호흡\"…안전장치 강조",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4441951",
-      "source": "연합인포맥스"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "금융위 \"국민참여성장펀드 수익률 0.5%…장기적 관점서 평가해야\"",
-      "url": "https://www.newspim.com/news/view/20261029001267",
-      "source": "뉴스핌"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "국민성장펀드, 국내 최대 태양광 발전소에 1천억원…반도체 RE100 지원",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442016",
-      "source": "연합인포맥스"
-    },
-    {
-      "date": "2026-10-29",
-      "title": "국민성장펀드, 해남에 국내 최대 태양광발전소 짓는다",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=06350086645617840&mediaCodeNo=257",
-      "source": "이데일리"
-    },
-    {
       "date": "2026-10-29",
       "title": "국민성장펀드, 10월 1조원 규모 4건 승인…누적 22.3조원",
       "url": "https://www.ajunews.com/view/20261029181958057",
@@ -11598,8 +11830,56 @@
       "title": "국민성장펀드, 현대차·대한항공·두산 등에 4.3조 지원",
       "url": "https://view.asiae.co.kr/article/2026112917595063590",
       "source": "아시아경제"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "“내년 국민성장펀드 노린다”…반도체·AI 매물 찾는 PEF",
+      "url": "https://www.hankyung.com/article/202611274781r",
+      "source": "한국경제"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "국민성장펀드 운용사 되겠다며…반도체·AI에 올인하는 사모펀드",
+      "url": "https://www.hankyung.com/article/2026113081811",
+      "source": "한국경제"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "HD하이드로젠, 국민성장펀드 수소 1호…4천억원 투자 유치",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447265",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "HD현대 수소연료전지 생산동력 확보 HD하이드로젠, 국민성장펀드 1호로",
+      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=366823",
+      "source": "이데일리"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "국민성장펀드 수소분야 투자 1호는 'HD하이드로젠'",
+      "url": "https://www.mk.co.kr/article/12221870",
+      "source": "매일경제"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "정기선의 마술…HD하이드로젠 설립 2년 '2.2조 유니콘'",
+      "url": "https://dealsite.co.kr/articles/173737",
+      "source": "딜인사이트"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "국민성장펀드에 증안펀드까지…금융권 자금 배분 셈법",
+      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202611301605365040107746",
+      "source": "더벨"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "[Invest]'무방비' 상장사 CB 쓸어담은 국성펀·신기사…약세장 부메랑 우...",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/30/2026113080157.html",
+      "source": "인베스트조선"
     }
   ],
-  "matched_articles_this_run": 438,
+  "matched_articles_this_run": 440,
   "confirmed_deals_count": 16
 }

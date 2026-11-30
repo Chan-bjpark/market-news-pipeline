@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:11:30.578868+00:00",
+  "generated_at": "2026-11-30T22:11:24.956880+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,78 @@
     }
   },
   "releases": [
+    {
+      "title": "내년 5월부터 잠자는 카드포인트, 지역사랑상품권으로 바꿔 동네 상권서 쓴다",
+      "date": "2026-11-30",
+      "url": "https://www.fsc.go.kr/no010101/88269",
+      "agency": "금융위"
+    },
+    {
+      "title": "새도약기금, 채무자 상환능력 심사를 거쳐 장기연체채권 2.3조원(15.3만명) 소각",
+      "date": "2026-11-30",
+      "url": "https://www.fsc.go.kr/no010101/88268",
+      "agency": "금융위"
+    },
+    {
+      "title": "보험 광고에 대한 금융소비자보호법 위반 제재 조치 및 유의사항 안내",
+      "date": "2026-11-30",
+      "url": "https://www.fsc.go.kr/no010101/88267",
+      "agency": "금융위"
+    },
+    {
+      "title": "｢금융권 시장안정 긴급 점검회의｣ 개최",
+      "date": "2026-11-30",
+      "url": "https://www.fsc.go.kr/no010101/88266",
+      "agency": "금융위"
+    },
+    {
+      "title": "국민성장펀드가 AI 인프라, 미래항공 모빌리티, 수소 전지 등 분야를 적극 지원합니다.",
+      "date": "2026-11-30",
+      "url": "https://www.fsc.go.kr/no010101/88265",
+      "agency": "금융위"
+    },
+    {
+      "title": "2026 세제개편안 재경위 전체회의 통과",
+      "date": "2026-11-30",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080101&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "전략경제자문단 에너지분과 현장 방문",
+      "date": "2026-11-30",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080091&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "'26.10월 국세수입 동향",
+      "date": "2026-11-30",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080086&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "'26.10월 산업활동동향 및 평가",
+      "date": "2026-11-30",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080090&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "공정위·소비자원, 소비자의 인공지능(AI) 역량 진단조사 결과 발표",
+      "date": "2026-11-30",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48294",
+      "agency": "공정위"
+    },
+    {
+      "title": "환경성 표시광고 통합 가이드라인 배포",
+      "date": "2026-11-30",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48293",
+      "agency": "공정위"
+    },
+    {
+      "title": "기업결합의 신고요령 고시 개정 및 시행",
+      "date": "2026-11-30",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48292",
+      "agency": "공정위"
+    },
     {
       "title": "아세안+3 거시경제조사기구(AMRO) 2026 연례협의 실시",
       "date": "2026-11-29",
@@ -86,30 +158,6 @@
       "agency": "금융위"
     },
     {
-      "title": "이용은 편리하게, 보호는 두텁게선불전자지급수단을 개선하겠습니다",
-      "date": "2026-11-26",
-      "url": "https://www.fsc.go.kr/no010101/88238",
-      "agency": "금융위"
-    },
-    {
-      "title": "AI 친화적인 금융공공데이터를 추가로 개방합니다",
-      "date": "2026-11-26",
-      "url": "https://www.fsc.go.kr/no010101/88237",
-      "agency": "금융위"
-    },
-    {
-      "title": "보험 판매수수료의 과도한 경쟁을 억제하여 소비자의 보험료 부담을 낮추겠습니다.",
-      "date": "2026-11-26",
-      "url": "https://www.fsc.go.kr/no010101/88236",
-      "agency": "금융위"
-    },
-    {
-      "title": "포용금융 활성화를 위한 기획형 샌드박스 사업자 모집 개시",
-      "date": "2026-11-26",
-      "url": "https://www.fsc.go.kr/no010101/88235",
-      "agency": "금융위"
-    },
-    {
       "title": "개인투자용 국채 12월 발행 미실시",
       "date": "2026-11-26",
       "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080049&menuNo=4010100",
@@ -128,24 +176,6 @@
       "agency": "기재부"
     },
     {
-      "title": "[보도참고] 2026년 3/4분기 가계동향조사 결과",
-      "date": "2026-11-26",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080050&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "AI시대, 전략산업의 미래를 위한 정책과제 제안",
-      "date": "2026-11-26",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080058&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "권대영 1차관, 「월급방위대 TF」 2차 회의 개최",
-      "date": "2026-11-26",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080055&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "공정거래위원장, 중소기업 현장 소통 간담회",
       "date": "2026-11-26",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48279",
@@ -156,12 +186,6 @@
       "date": "2026-11-26",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48278",
       "agency": "공정위"
-    },
-    {
-      "title": "이형일 부총리, 임금체계 개편 우수기업 방문",
-      "date": "2026-11-25",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080064&menuNo=4010100",
-      "agency": "기재부"
     },
     {
       "title": "씨제이프레시웨이(주)의 부당한 고객유인행위 사건 심의 절차 개시",
@@ -176,33 +200,9 @@
       "agency": "공정위"
     },
     {
-      "title": "26년 체육시설업 가격 등 표시의무 점검",
-      "date": "2026-11-24",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48270",
-      "agency": "공정위"
-    },
-    {
-      "title": "2026년도 공정위·한국경쟁포럼·산업연구원 공동 심포지엄 개최",
-      "date": "2026-11-24",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48269",
-      "agency": "공정위"
-    },
-    {
-      "title": "㈜더캐리의 불공정하도급거래행위 제재",
-      "date": "2026-11-23",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48267",
-      "agency": "공정위"
-    },
-    {
       "title": "이억원 금융위원장, 메리츠지주 김용범 부회장과 만나 민간 자본시장 개혁기구 구성 및 운영방안 논의",
       "date": null,
       "url": "https://www.fsc.go.kr/no010101/88245",
-      "agency": "금융위"
-    },
-    {
-      "title": "건전성 규제, 금융 공급, 연체채권 관리체계를 종합적으로 정비해 일회성이 아닌, 지속가능한 포용금융을 실현하겠습니다.",
-      "date": null,
-      "url": "https://www.fsc.go.kr/no010101/88232",
       "agency": "금융위"
     }
   ]
