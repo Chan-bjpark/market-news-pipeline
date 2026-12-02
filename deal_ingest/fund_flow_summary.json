@@ -1,74 +1,19 @@
 {
-  "generated_at": "2026-12-01T22:11:04.258871+00:00",
+  "generated_at": "2026-12-02T22:11:12.075700+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 687,
+  "total_policy_articles": 695,
   "matched_funds_count": 3,
-  "unmatched_count": 252,
+  "unmatched_count": 254,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-02",
-      "last_updated": "2026-12-02",
-      "event_count": 433,
+      "first_seen": "2026-09-04",
+      "last_updated": "2026-12-03",
+      "event_count": 439,
       "timeline": [
-        {
-          "date": "2026-09-02",
-          "published_at": "2026-09-02T22:42:00+09:00",
-          "stage_code": "size_confirmed",
-          "stage_label": "규모 확정",
-          "amount": "1500억원",
-          "title": "국민성장펀드 업은 원익로보틱스, 신형 로봇핸드 출시",
-          "summary": "회사는 국민성장펀드 첨단전략산업기금 1500억원과 민간 투자자 2000억원 등 총 3500억원 규모의 투자 조달을 추진해 전북 완주에 로봇핸드 생산공장과 AX센터를 구축할 계획이다. 이를 통해 로봇핸드 양산 역량과 핵심부품...",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=05848246645576184&mediaCodeNo=257",
-          "source_label": "이데일리"
-        },
-        {
-          "date": "2026-09-03",
-          "published_at": "2026-09-03T07:02:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "[Invest]美 빅테크 AI 파트너로 부상한 GS…잉여 발전자산이 핵심인프라...",
-          "summary": "직접 컴퓨팅 거점을 구축할 유인이 점점 커지고 있다는 평이다. 투자업계 한 관계자는 \"유휴 전력에 고품질 데이터까지 패키지로 마련돼 있는데 국민성장펀드 등 국가 차원의 금융 지원까지 약속돼 있어서 매력이 크다...",
-          "url": "https://www.investchosun.com/site/data/html_dir/2026/09/02/2026090280201.html",
-          "source_label": "인베스트조선"
-        },
-        {
-          "date": "2026-09-03",
-          "published_at": "2026-09-03T16:08:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "금융위 일단 빠졌지만…'금융권 연쇄 지방이동' 촉각",
-          "summary": "정부가 산은에 국민성장펀드와 첨단전략산업기금 등 굵직한 역할을 맡겨놓고 지방 이전으로 조직을 다시 흔드는 것은 앞뒤가 맞지 않다는 것이다. 김현준 산은 노조위원장은 \"이재명 대통령도 후보 시절 서울을...",
-          "url": "https://news.bizwatch.co.kr/article/finance/2026/09/03/0022",
-          "source_label": "비즈워치"
-        },
-        {
-          "date": "2026-09-03",
-          "published_at": "2026-09-03T16:46:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "충북도, 추석 앞두고 은행·보증기관과 중기·소상공 금융 지원",
-          "summary": "충북도는 3일 한국은행, 수출입은행, NH농협, 신한은행, KB국민은행, 신용보증기금, 한국자산관리공사 등과... 도와 참여 기관들은 첨단전략산업 생태계 전반을 지원하는 정부의 '국민성장펀드'에 대해 도내 기업의...",
-          "url": "https://www.yna.co.kr/view/AKR20260903152200064?input=1195m",
-          "source_label": "연합뉴스"
-        },
-        {
-          "date": "2026-09-03",
-          "published_at": "2026-09-03T18:01:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2200억원",
-          "title": "우리은행, 민간 최초 국민성장펀드 딜 주도…K콘텐츠 ‘동반 성장’ 이...",
-          "summary": "3일 투자은행(IB) 업계에 따르면 국민성장펀드는 CJ 4D플렉스가 발행하는 2200억원 규모의 상환전환우선주(RCPS)에 투자할 예정이다. 구체적으로 우리금융그룹이 650억원, 첨단전략산업기금이 500억원을 투입한다. 민간...",
-          "url": "https://www.hankyung.com/article/202609032204r",
-          "source_label": "한국경제"
-        },
         {
           "date": "2026-09-04",
           "published_at": "2026-09-04T07:02:00+09:00",
@@ -4776,6 +4721,127 @@
           "summary": "특정 기능펀드는 유니콘 기업과 AI·반도체 기업을 비롯해 인수합병(M&A) 및 사업재편 대상 기업을 지원한다. 프리IPO 기업과 코스닥 상장 초기기업을 위한 펀드도 마련됐다. 비수도권 중소·중견기업에 투자하는...",
           "url": "https://www.mk.co.kr/article/12223505",
           "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T07:12:00+09:00",
+          "stage_code": "gp_open",
+          "stage_label": "GP 모집",
+          "amount": null,
+          "title": "국민성장펀드 먼저 따낸 VC 때문에…한투파 내부갈등",
+          "summary": "위탁운용사(GP)에 선정됐지만 내부에서 호사다마격 불협화음이 일고 있다. 벤처캐피탈(VC) 본부가 올해 먼저 국민성장펀드 출자금을 확보했는데, 이를 두고 장학성 상무가 이끄는 프라이빗에쿼티(PE) 본부의 불만이...",
+          "url": "https://dealsite.co.kr/articles/173766",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T07:34:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "2조",
+          "title": "국민성장펀드 블라인드펀드 7.2조 조기 결성…이달부터 투자 본격화",
+          "summary": "11월 말 기준 국민성장펀드 누적 승인액은 32조3700억원으로 올해 연간 목표치인 30조원을 돌파했다. 부문별로는 저리 대출이 10조6100억원으로 가장 많았다. 간접투자는 9조7600억원을 기록했다. 인프라투융자는...",
+          "url": "https://view.asiae.co.kr/article/2026120207342145851",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T07:46:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "[딜메이커] [국민성장 GP] 미래에셋-브레인 첫 베팅 LS전선…홍동희 300...",
+          "summary": "후속 투자 집행이다. 앞으로 반도체 후공정과 2차전지 분야에서 어떤 기업을 발굴하고, 어떤 방식으로 자금을 공급할지가 운용 역량을 가늠하는 기준이 될 전망이다. 홍 전무는 \"국민성장펀드 자펀드 운용사 중 펀드와...",
+          "url": "https://dealsite.co.kr/articles/173835",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T08:07:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "7조2000억",
+          "title": "국민성장펀드 정책펀드 7조2000억원 조성… 첨단산업 중소·중견기업 투...",
+          "summary": "직접투자와 저리 대출 등을 포함한 국민성장펀드 전체 누적 승인액은 11월 말 기준 32조3700억원으로 연간 목표인 30조원을 넘어섰다. 금융위는 12월 중 주요 사업을 추가로 승인할 계획이다. 내년에는 연간 승인...",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/12/02/OR35FYNFEVGY7P4C7HJNSDFRD4/",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T08:48:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "2조",
+          "title": "국민성장 블라인드 펀드, 7.2조 조기 결성…이달부터 집중 투자",
+          "summary": "국민성장펀드 첫해인 올해 간접투자 부문은 차별화된 방식으로 집행된다. 프로젝트펀드, 스케일업 전용펀드를 도입해 개별 건 투자금액의 대형화를 유도하는 한편, 2개 운용사를 선정하는 도전 리그를 통해 소형...",
+          "url": "https://www.ajunews.com/view/20261202084329938",
+          "source_label": "아주경제"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T08:54:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "2조",
+          "title": "국민성장펀드, 7.2조원 블라인드펀드 조성…투자 본격화",
+          "summary": "지난 10월 결성된 일부 펀드는 이미 투자를 시작했으며 대부분은 이달부터 본격적인 자금 집행에 나설... 국민참여성장펀드(1조3000억원)와 프로젝트펀드(1조2000억원)를 포함한 국민성장펀드 간접투자 부문 전체...",
+          "url": "https://www.ajunews.com/view/20261202084852984",
+          "source_label": "아주경제"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T15:14:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "5000억원",
+          "title": "글로벌 신약 확보전 휩쓰는 中....K바이오는 자금난에 '뒷걸음'",
+          "summary": "지난 6월 국민성장펀드는 항체약물접합체(ADC) 개발사 리가켐바이오에 대한 5000억원 규모의 투자안을 승인했다. 첨단전략산업기금이 2500억원을 투입하고, 나머지는 대주주와 국내 기관투자자가 조달하는 구조다....",
+          "url": "https://www.newspim.com/news/view/20261202000749",
+          "source_label": "뉴스핌"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T15:37:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "2조",
+          "title": "국민성장 정책성 펀드 7.2조 조기 조성...목표액 2배 육박",
+          "summary": "이 가운데 직접투자와 간접투자, 저리대출 부문이 올해 목표치를 조기에 초과 달성했다. 금융위는 \"이달에도 중요 사업을 추가로 승인할 계획\"이라며 \"국민성장펀드 내년도 승인 목표가 40조원으로 확대되고...",
+          "url": "https://www.fnnews.com/news/202612021533420147",
+          "source_label": "파이낸셜뉴스"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T17:28:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "[더벨][증안펀드 재가동] 국민성장펀드에 증안펀드까지…금융권 자금 배...",
+          "summary": "요건을 갖춘 국민성장펀드 관련 투자는 모험자본 공급 실적으로 잡힌다. 증권사별 추가 공급 규모를 계산하려면 국민성장펀드 확약액 중 실제 집행되는 금액과 실적 인정 범위를 함께 봐야 한다. 금융위가 공개한 올해...",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301605365040107746",
+          "source_label": "더벨"
+        },
+        {
+          "date": "2026-12-02",
+          "published_at": "2026-12-02T18:50:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "우량기업에 '안전 투자'…모험 잊은 국민성장펀드",
+          "summary": "국민성장펀드의 바이오기업 투자가 모험자본 공급이라는 당초 취지를 살리지 못하고 있다는 지적이... 투자자금의 빠른 집행을 위해 기업에 유리한 조건을 수용하고 있다는 목소리도 나온다. 씨어스는 전환가액을...",
+          "url": "https://www.hankyung.com/article/2026120254061",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-03",
+          "published_at": "2026-12-03T06:00:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "6000억 원",
+          "title": "막 오른 국민성장펀드 출자 경쟁…세컨더리 허용 ‘촉각’ [시그널]",
+          "summary": "1차 출자사업에서 인수합병(M&A) 리그 운용사로 선정된 웰투시인베스트먼트도 주요 금융사에서 자금을 조달하는 데 성공하면서 펀드 규모를 목표액의 2배인 6000억 원으로 키웠다. 여기에 대형 금융지주 간 모험자본...",
+          "url": "https://www.sedaily.com/article/20121808",
+          "source_label": "서울경제"
         }
       ]
     },
@@ -4825,30 +4891,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-03",
-      "title": "권형택 기보 이사장 \"중소벤처 성장 잇는 것이 기보 역할\"…경영워크숍...",
-      "url": "https://www.mt.co.kr/economy/2026/09/03/2026090315062240241",
-      "source_label": "머니투데이"
-    },
-    {
-      "date": "2026-09-03",
-      "title": "\"수출 호조, 기술 中企 성장으로 이어가는 것이 기보 역할\"",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=04359126645576512&mediaCodeNo=257",
-      "source_label": "이데일리"
-    },
-    {
-      "date": "2026-09-03",
-      "title": "기보, 메가프로젝트 연관 산업 육성·기관 체계 개편 논의",
-      "url": "https://www.sedaily.com/article/20086869",
-      "source_label": "서울경제"
-    },
-    {
-      "date": "2026-09-03",
-      "title": "\"수출 호조, 기술 中企 성장으로 이어가야\"...기보, 경영전략워크숍 개...",
-      "url": "https://www.fnnews.com/news/202609031615580203",
-      "source_label": "파이낸셜뉴스"
-    },
     {
       "date": "2026-09-07",
       "title": "[더벨][LP Radar] 농금원, 4차 출자 임박…조합 형태 제한 푼다",
@@ -5124,6 +5166,30 @@
       "title": "하나벤처스 하반기 민간모펀드, 23개 하우스 도전장",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4436372",
       "source_label": "연합인포맥스"
+    },
+    {
+      "date": "2026-09-25",
+      "title": "“우리 펀드에 돈 넣어주세요”…추석 이후 VC ‘조단위’ 출자금 쟁탈...",
+      "url": "https://www.hankyung.com/article/202609233630r",
+      "source_label": "한국경제"
+    },
+    {
+      "date": "2026-09-26",
+      "title": "5극3특 기술혁신펀드 GP, '마그나·NH벤처·이앤벤처·코리아에셋' 낙점",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4436533",
+      "source_label": "연합인포맥스"
+    },
+    {
+      "date": "2026-09-26",
+      "title": "\"돈잔치 할 때 아냐\"…삼전닉스 호황에 소환된 '이건희 승부수' [분석+]",
+      "url": "https://www.hankyung.com/article/2026092180476",
+      "source_label": "한국경제"
+    },
+    {
+      "date": "2026-09-27",
+      "title": "3000억 펀드 만들고 저리 대출까지…정책금융, 피지컬 AI에 돈 푼다",
+      "url": "https://www.mk.co.kr/article/12161774",
+      "source_label": "매일경제"
     }
   ]
 }

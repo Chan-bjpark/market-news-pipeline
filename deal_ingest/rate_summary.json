@@ -1,19 +1,15 @@
 {
-  "generated_at": "2026-12-01T22:10:57.583089+00:00",
+  "generated_at": "2026-12-02T22:11:04.033094+00:00",
   "items": {
     "CD(91일)": {
       "item_code": "010502000",
-      "latest_date": "2026-12-01",
-      "latest_value": 3.4,
-      "prev_day_date": "2026-11-30",
-      "vs_prev_day_bp": 0.0,
-      "prev_month_date": "2026-10-30",
+      "latest_date": "2026-12-02",
+      "latest_value": 3.42,
+      "prev_day_date": "2026-12-01",
+      "vs_prev_day_bp": 2.0,
+      "prev_month_date": "2026-11-02",
       "vs_prev_month_bp": 8.0,
       "recent_series": [
-        {
-          "date": "2026-11-11",
-          "value": 3.37
-        },
         {
           "date": "2026-11-12",
           "value": 3.37
@@ -69,26 +65,24 @@
         {
           "date": "2026-12-01",
           "value": 3.4
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.42
         }
       ],
       "source": "ECOS"
     },
     "국고채(3년)": {
-      "latest_date": "2026-11-30",
-      "latest_value": 3.674,
+      "latest_date": "2026-12-01",
+      "latest_value": 3.697,
       "isin": "KR103501GG62",
       "name": "국고03500-2906(26-5)",
-      "prev_day_date": "2026-11-27",
-      "vs_prev_day_bp": -1.3,
+      "prev_day_date": "2026-11-30",
+      "vs_prev_day_bp": 2.3,
       "prev_month_date": "2026-10-30",
-      "vs_prev_month_bp": -4.3,
+      "vs_prev_month_bp": -2.0,
       "recent_series": [
-        {
-          "date": "2026-11-10",
-          "value": 3.636,
-          "isin": "KR103501GG62",
-          "name": "국고03500-2906(26-5)"
-        },
         {
           "date": "2026-11-11",
           "value": 3.729,
@@ -172,26 +166,26 @@
           "value": 3.674,
           "isin": "KR103501GG62",
           "name": "국고03500-2906(26-5)"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.697,
+          "isin": "KR103501GG62",
+          "name": "국고03500-2906(26-5)"
         }
       ],
       "source": "KFP/KRX"
     },
     "국고채(10년)": {
-      "latest_date": "2026-11-30",
-      "latest_value": 3.839,
+      "latest_date": "2026-12-01",
+      "latest_value": 3.864,
       "isin": "KR103503GG60",
       "name": "국고04250-3606(26-6)",
-      "prev_day_date": "2026-11-27",
-      "vs_prev_day_bp": 0.4,
+      "prev_day_date": "2026-11-30",
+      "vs_prev_day_bp": 2.5,
       "prev_month_date": "2026-10-30",
-      "vs_prev_month_bp": -16.9,
+      "vs_prev_month_bp": -14.4,
       "recent_series": [
-        {
-          "date": "2026-11-10",
-          "value": 3.851,
-          "isin": "KR103503GG60",
-          "name": "국고04250-3606(26-6)"
-        },
         {
           "date": "2026-11-11",
           "value": 3.949,
@@ -275,22 +269,24 @@
           "value": 3.839,
           "isin": "KR103503GG60",
           "name": "국고04250-3606(26-6)"
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.864,
+          "isin": "KR103503GG60",
+          "name": "국고04250-3606(26-6)"
         }
       ],
       "source": "KFP/KRX"
     },
     "미국채(2년)": {
-      "latest_date": "2026-11-30",
-      "latest_value": 4.74,
-      "prev_day_date": "2026-11-27",
-      "vs_prev_day_bp": 5.0,
+      "latest_date": "2026-12-01",
+      "latest_value": 4.84,
+      "prev_day_date": "2026-11-30",
+      "vs_prev_day_bp": 10.0,
       "prev_month_date": "2026-10-30",
-      "vs_prev_month_bp": 18.0,
+      "vs_prev_month_bp": 28.0,
       "recent_series": [
-        {
-          "date": "2026-11-06",
-          "value": 4.51
-        },
         {
           "date": "2026-11-09",
           "value": 4.56
@@ -346,6 +342,10 @@
         {
           "date": "2026-11-30",
           "value": 4.74
+        },
+        {
+          "date": "2026-12-01",
+          "value": 4.84
         }
       ],
       "source": "FRED",
@@ -353,17 +353,13 @@
       "error": null
     },
     "미국채(10년)": {
-      "latest_date": "2026-11-30",
-      "latest_value": 4.93,
-      "prev_day_date": "2026-11-27",
-      "vs_prev_day_bp": -1.0,
+      "latest_date": "2026-12-01",
+      "latest_value": 5.06,
+      "prev_day_date": "2026-11-30",
+      "vs_prev_day_bp": 13.0,
       "prev_month_date": "2026-10-30",
-      "vs_prev_month_bp": -1.0,
+      "vs_prev_month_bp": 12.0,
       "recent_series": [
-        {
-          "date": "2026-11-06",
-          "value": 4.86
-        },
         {
           "date": "2026-11-09",
           "value": 4.88
@@ -419,6 +415,10 @@
         {
           "date": "2026-11-30",
           "value": 4.93
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.06
         }
       ],
       "source": "FRED",
@@ -502,30 +502,14 @@
       "series_id": "DEXKOUS"
     },
     "WTI유가": {
-      "latest_date": "2026-11-24",
-      "latest_value": 82.24,
-      "prev_day_date": "2026-11-23",
-      "vs_prev_day": 0.82,
-      "prev_month_date": "2026-10-23",
-      "vs_prev_month": -27.48,
+      "latest_date": "2026-12-01",
+      "latest_value": 86.72,
+      "prev_day_date": "2026-11-30",
+      "vs_prev_day": 3.95,
+      "prev_month_date": "2026-10-30",
+      "vs_prev_month": -20.84,
       "delta_unit": "USD",
       "recent_series": [
-        {
-          "date": "2026-11-04",
-          "value": 91.73
-        },
-        {
-          "date": "2026-11-05",
-          "value": 94.05
-        },
-        {
-          "date": "2026-11-06",
-          "value": 94.37
-        },
-        {
-          "date": "2026-11-09",
-          "value": 90.4
-        },
         {
           "date": "2026-11-10",
           "value": 89.62
@@ -569,6 +553,22 @@
         {
           "date": "2026-11-24",
           "value": 82.24
+        },
+        {
+          "date": "2026-11-25",
+          "value": 84.02
+        },
+        {
+          "date": "2026-11-27",
+          "value": 83.44
+        },
+        {
+          "date": "2026-11-30",
+          "value": 82.77
+        },
+        {
+          "date": "2026-12-01",
+          "value": 86.72
         }
       ],
       "unit": "USD",
@@ -578,7 +578,7 @@
   },
   "policy_rates": {
     "한국 기준금리": {
-      "latest_date": "2026-11-29",
+      "latest_date": "2026-12-02",
       "latest_value": 3.25,
       "last_change_date": "2026-11-26",
       "last_change_from": 3.0,
@@ -589,7 +589,7 @@
       "source": "ECOS"
     },
     "미국 기준금리": {
-      "latest_date": "2026-12-01",
+      "latest_date": "2026-12-02",
       "latest_value": 4.0,
       "last_change_date": "2026-09-17",
       "last_change_from": 3.75,

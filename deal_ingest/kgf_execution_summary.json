@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:11:05.676966+00:00",
+  "generated_at": "2026-12-02T22:11:12.814471+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-01T22:11:05.676866+00:00",
+    "sheet_synced_at": "2026-12-02T22:11:12.814380+00:00",
     "approved_count": 43,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -424,53 +424,7 @@
       }
     ]
   },
-  "new_approvals": [
-    {
-      "seq": 40,
-      "company": "현대차그룹(HMG AI팩토리)",
-      "sector": "AI데이터센터(새만금)",
-      "amount_num": 22041,
-      "amount": "2조2,041억원",
-      "method": "직접투자",
-      "date": "2026.11"
-    },
-    {
-      "seq": 41,
-      "company": "두산",
-      "sector": "반도체(CCL/동박적층판)",
-      "amount_num": 5300,
-      "amount": "5,300억원",
-      "method": "저리대출",
-      "date": "2026.11"
-    },
-    {
-      "seq": 42,
-      "company": "대한항공",
-      "sector": "미래항공모빌리티(UAM/무인기)",
-      "amount_num": 11000,
-      "amount": "1조1,000억원",
-      "method": "저리대출",
-      "date": "2026.11"
-    },
-    {
-      "seq": 43,
-      "company": "HD하이드로젠",
-      "sector": "수소연료전지",
-      "amount_num": 4000,
-      "amount": "4,000억원",
-      "method": "직접투자",
-      "date": "2026.11"
-    },
-    {
-      "seq": 44,
-      "company": "엔엑스쓰리게임즈(NX3Games)",
-      "sector": "K-게임/콘텐츠",
-      "amount_num": 950,
-      "amount": "950억원",
-      "method": "간접투자",
-      "date": "2026.11"
-    }
-  ],
+  "new_approvals": [],
   "undisclosed_count": 0,
   "confirmed_deals": [
     {
@@ -3756,6 +3710,32 @@
   ],
   "news_discovered": [
     {
+      "company_name": "촉각",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "6000억 원",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "event": "막 오른 국민성장펀드 출자 경쟁…세컨더리 허용 ‘촉각’ [시그널]",
+          "methods": [
+            "출자"
+          ],
+          "amount": "6000억 원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.sedaily.com/article/20121808",
+          "source": "서울경제"
+        }
+      ]
+    },
+    {
       "company_name": "탄력",
       "sector": null,
       "methods": [],
@@ -3835,11 +3815,13 @@
       "company_name": "본격화",
       "sector": null,
       "methods": [
-        "출자"
+        "출자",
+        "대출",
+        "인프라투자"
       ],
       "amount": "2조",
-      "status_code": "mention",
-      "status_label": "관련 동향",
+      "status_code": "committed",
+      "status_label": "승인·확정",
       "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "timeline": [
@@ -3864,6 +3846,51 @@
           "status_label": "관련 동향",
           "url": "https://www.mk.co.kr/article/12223505",
           "source": "매일경제"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "국민성장펀드 블라인드펀드 7.2조 조기 결성…이달부터 투자 본격화",
+          "methods": [
+            "대출",
+            "인프라투자"
+          ],
+          "amount": "10조6100억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://view.asiae.co.kr/article/2026120207342145851",
+          "source": "아시아경제"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "국민성장펀드, 7.2조원 블라인드펀드 조성…투자 본격화",
+          "methods": [],
+          "amount": "2조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.ajunews.com/view/20261202084852984",
+          "source": "아주경제"
+        }
+      ]
+    },
+    {
+      "company_name": "뒷걸음",
+      "sector": null,
+      "methods": [],
+      "amount": "5000억원",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "timeline": [
+        {
+          "date": "2026-12-02",
+          "event": "글로벌 신약 확보전 휩쓰는 中....K바이오는 자금난에 '뒷걸음'",
+          "methods": [],
+          "amount": "5000억원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.newspim.com/news/view/20261202000749",
+          "source": "뉴스핌"
         }
       ]
     },
@@ -11473,48 +11500,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-10-30",
-      "title": "[더벨][thebell note] AUM이 말해주지 않는 것",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202610271028587040106180",
-      "source": "더벨"
-    },
-    {
-      "date": "2026-11-01",
-      "title": "한국성장금융 조직개편...'펀드 출자·사후관리' 분리 [fn마켓워치]",
-      "url": "https://www.fnnews.com/news/202611011255307026",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "“국민성장펀드로 생산 인프라 구축…대만보다 취약한 반도체 후공정 생...",
-      "url": "https://www.sedaily.com/article/20108829",
-      "source": "서울경제"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "[Invest]\"내년엔 구주도 사달라\"…국민성장펀드 문 두드리는 PEF들",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/10/30/2026103080131.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "5극3특 소재 중소·중견기업에 3년 간 4조5000억 ‘생산적 금융’ 공급",
-      "url": "https://biz.heraldcorp.com/article/10922744",
-      "source": "헤럴드경제"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "원청 부실 때 납품업체 상환부담 없앤다…은행 상환청구권 폐지",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4442537",
-      "source": "연합인포맥스"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "국민성장펀드 200조로 늘려놓고…투자계획은 150조",
-      "url": "https://www.hankyung.com/article/2026110210651",
-      "source": "한국경제"
-    },
-    {
       "date": "2026-11-03",
       "title": "연말 북클로징 앞둔 은행권…국민성장펀드 실적에 12월 PF까지 염두",
       "url": "https://www.investchosun.com/site/data/html_dir/2026/11/03/2026110380108.html",
@@ -12071,8 +12056,50 @@
       "title": "국민성장펀드 정책성펀드, 7.2조 규모로 조기 결성",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01344806645674584&mediaCodeNo=257",
       "source": "이데일리"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "국민성장펀드 먼저 따낸 VC 때문에…한투파 내부갈등",
+      "url": "https://dealsite.co.kr/articles/173766",
+      "source": "딜인사이트"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "[딜메이커] [국민성장 GP] 미래에셋-브레인 첫 베팅 LS전선…홍동희 300...",
+      "url": "https://dealsite.co.kr/articles/173835",
+      "source": "딜인사이트"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "국민성장펀드 정책펀드 7조2000억원 조성… 첨단산업 중소·중견기업 투...",
+      "url": "https://www.chosun.com/economy/stock-finance/2026/12/02/OR35FYNFEVGY7P4C7HJNSDFRD4/",
+      "source": "조선일보"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "국민성장 블라인드 펀드, 7.2조 조기 결성…이달부터 집중 투자",
+      "url": "https://www.ajunews.com/view/20261202084329938",
+      "source": "아주경제"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "국민성장 정책성 펀드 7.2조 조기 조성...목표액 2배 육박",
+      "url": "https://www.fnnews.com/news/202612021533420147",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "[더벨][증안펀드 재가동] 국민성장펀드에 증안펀드까지…금융권 자금 배...",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301605365040107746",
+      "source": "더벨"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "우량기업에 '안전 투자'…모험 잊은 국민성장펀드",
+      "url": "https://www.hankyung.com/article/2026120254061",
+      "source": "한국경제"
     }
   ],
-  "matched_articles_this_run": 445,
+  "matched_articles_this_run": 451,
   "confirmed_deals_count": 16
 }
