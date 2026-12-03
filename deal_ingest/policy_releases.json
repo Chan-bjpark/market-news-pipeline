@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:11:23.722671+00:00",
+  "generated_at": "2026-12-03T22:11:30.554175+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,60 @@
     }
   },
   "releases": [
+    {
+      "title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
+      "date": "2026-12-03",
+      "url": "https://www.fsc.go.kr/no010101/88309",
+      "agency": "금융위"
+    },
+    {
+      "title": "2027회계연도 금융위원회 소관 예산 9.6조원 수준 확정",
+      "date": "2026-12-03",
+      "url": "https://www.fsc.go.kr/no010101/88308",
+      "agency": "금융위"
+    },
+    {
+      "title": "한국형 녹색채권 지침서(가이드라인) 개정, 발행 여건 개선하고 투자자 신뢰도 높인다",
+      "date": "2026-12-03",
+      "url": "https://www.fsc.go.kr/no010101/88304",
+      "agency": "금융위"
+    },
+    {
+      "title": "‘청년 모두를 위한 재무상담’의 금융권 상담 지점 수를 대폭 확대합니다.",
+      "date": "2026-12-03",
+      "url": "https://www.fsc.go.kr/no010101/88302",
+      "agency": "금융위"
+    },
+    {
+      "title": "범부처 민생안정지원단, 소공인 지원 현장 방문",
+      "date": "2026-12-03",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080125&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "[보도참고] 중소기업 및 소상공인 관련 달라지는 조세제도",
+      "date": "2026-12-03",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080140&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "[보도참고] 2026년 가계금융복지조사 주요내용 및 시사점",
+      "date": "2026-12-03",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080133&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "「외국환거래법」 일부개정법률 등 시행",
+      "date": "2026-12-03",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080120&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "제31회 소비자의 날 기념식 개최",
+      "date": "2026-12-03",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48311",
+      "agency": "공정위"
+    },
     {
       "title": "가상자산시장 시세조종 혐의자 수사기관 통보 - 제21차 금융위원회 정례회의(‘26.12.2.) 의결",
       "date": "2026-12-02",
@@ -53,12 +107,6 @@
       "title": "우리 전기차 산업의 글로벌 도약 지원",
       "date": "2026-12-02",
       "url": "https://www.fsc.go.kr/no010101/88291",
-      "agency": "금융위"
-    },
-    {
-      "title": "국민성장펀드 간접투자 부문 정책성(블라인드) 펀드의 결성이 일단락되어 투자를 본격 개시합니다.",
-      "date": "2026-12-02",
-      "url": "https://www.fsc.go.kr/no010101/88289",
       "agency": "금융위"
     },
     {
@@ -98,36 +146,6 @@
       "agency": "기재부"
     },
     {
-      "title": "AI와 금융이 서로의 성장동력이 되는선순환 구조를 만들어 나가겠습니다. - 「AI와 금융이 만드는 새로운 미래를 위한 간담회」 개최",
-      "date": "2026-12-01",
-      "url": "https://www.fsc.go.kr/no010101/88286",
-      "agency": "금융위"
-    },
-    {
-      "title": "합병 등 기업조직개편의 공정성을 제고하기 위한 「자본시장법 시행령」 개정안 국무회의 의결(12.1)",
-      "date": "2026-12-01",
-      "url": "https://www.fsc.go.kr/no010101/88283",
-      "agency": "금융위"
-    },
-    {
-      "title": "온라인을 통한 신종 미신고 가상자산 영업에 적극 대응하겠습니다. - FIU, 12.1(화) 「신종 가상자산 영업행위 대응 관련 민간 전문가 간담회」 개최",
-      "date": "2026-12-01",
-      "url": "https://www.fsc.go.kr/no010101/88280",
-      "agency": "금융위"
-    },
-    {
-      "title": "몰라서 못 찾은 퇴직연금, 아직 1,710억원이 남아 있습니다!",
-      "date": "2026-12-01",
-      "url": "https://www.fsc.go.kr/no010101/88279",
-      "agency": "금융위"
-    },
-    {
-      "title": "한일 양자간 통화스왑 연장 계약 체결",
-      "date": "2026-12-01",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080102&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "교실에서 싹트는 ‘공정’한 미래… 한국공정거래조정원, 전국 교사 대상 연수 실시",
       "date": "2026-12-01",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48304",
@@ -150,24 +168,6 @@
       "date": "2026-12-01",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48297",
       "agency": "공정위"
-    },
-    {
-      "title": "2026 세제개편안 재경위 전체회의 통과",
-      "date": "2026-11-30",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080101&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "전략경제자문단 에너지분과 현장 방문",
-      "date": "2026-11-30",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080091&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "'26.10월 국세수입 동향",
-      "date": "2026-11-30",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080086&menuNo=4010100",
-      "agency": "기재부"
     },
     {
       "title": "공정위·소비자원, 소비자의 인공지능(AI) 역량 진단조사 결과 발표",
@@ -200,10 +200,10 @@
       "agency": "공정위"
     },
     {
-      "title": "공정위‧조정원, 상생협력 모범사례 및 하도급대금 연동 우수사례 발표회 개최",
-      "date": "2026-11-27",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48287",
-      "agency": "공정위"
+      "title": "대전환위 보도참고 > > 자본시장 대전환위원회 출범, 글로벌 스탠더드에 부합하고 우리 경제 위상에 걸맞는 자본시장 도약 계기 마련",
+      "date": null,
+      "url": "https://www.fsc.go.kr/no010101/88306",
+      "agency": "금융위"
     }
   ]
 }

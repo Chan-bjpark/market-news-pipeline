@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:11:23.844801+00:00",
+  "generated_at": "2026-12-03T22:11:30.619016+00:00",
   "model": "claude-haiku-4-5-20251001",
   "candidates": 35,
   "ok": false,
@@ -8,5 +8,5 @@
   "pe_moves": [],
   "for_sale": [],
   "market_signals": [],
-  "reason": "Claude 호출 실패: HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdfZdw2Lt9wdFKxsd94o\"}"
+  "reason": "Claude 호출 실패: HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfZP4nkUBBDEnt8ZBZHb\"}"
 }
