@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:11:18.452755+00:00",
+  "generated_at": "2026-12-06T22:11:19.408702+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-03T22:11:18.452662+00:00",
+    "sheet_synced_at": "2026-12-06T22:11:19.408606+00:00",
     "approved_count": 43,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -3734,40 +3734,116 @@
   ],
   "news_discovered": [
     {
-      "company_name": "촉각",
+      "company_name": "고심",
       "sector": null,
       "methods": [
         "출자"
       ],
-      "amount": "6000억 원",
-      "status_code": "committed",
-      "status_label": "승인·확정",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "amount": "1조",
+      "status_code": "review",
+      "status_label": "검토단계",
+      "first_seen": "2026-04-23",
+      "last_seen": "2026-12-06",
       "timeline": [
         {
-          "date": "2026-12-03",
-          "event": "막 오른 국민성장펀드 출자 경쟁…세컨더리 허용 ‘촉각’ [시그널]",
+          "date": "2026-04-23",
+          "event": "국민성장펀드 PEF 출자 시작했는데…빡빡한 일정에 '고심'",
           "methods": [
             "출자"
           ],
-          "amount": "6000억 원",
+          "amount": null,
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.etoday.co.kr/news/view/2578523",
+          "source": "이투데이"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "국민성장펀드 수혈에도 투자처 고심 깊은 PEF",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.mk.co.kr/article/12227256",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "company_name": "대한항공",
+      "sector": null,
+      "methods": [
+        "대출"
+      ],
+      "amount": "5조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "timeline": [
+        {
+          "date": "2026-12-05",
+          "event": "대한항공, 방산사업 확대 속도…1.5조 투자로 항공우주 경쟁력 강화",
+          "methods": [
+            "대출"
+          ],
+          "amount": "5조",
           "status_code": "committed",
           "status_label": "승인·확정",
-          "url": "https://www.sedaily.com/article/20121808",
-          "source": "서울경제"
+          "url": "https://www.g-enews.com/view.php?ud=20261204153616826ea14faf6f5_1",
+          "source": "글로벌이코노믹"
+        },
+        {
+          "date": "2026-12-06",
+          "event": "대한항공, 방산사업 성장축 부상…항공우주 매출 1조원 돌파 눈앞",
+          "methods": [
+            "대출"
+          ],
+          "amount": "1조5189억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.hankyung.com/article/202612062090g",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "company_name": "재편",
+      "sector": null,
+      "methods": [
+        "대출"
+      ],
+      "amount": "1조 3000억",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "timeline": [
+        {
+          "date": "2026-12-05",
+          "event": "[디스플레이 투자 재편] LG디스플레이 증설 철회…삼성디스플레이 마이...",
+          "methods": [
+            "대출"
+          ],
+          "amount": "1조 3000억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.g-enews.com/view.php?ud=202612051122466839fbbec65dfb_1",
+          "source": "글로벌이코노믹"
         }
       ]
     },
     {
       "company_name": "스틱인베스트먼트",
       "sector": null,
-      "methods": [],
+      "methods": [
+        "출자"
+      ],
       "amount": "1조",
       "status_code": "committed",
       "status_label": "승인·확정",
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "timeline": [
         {
           "date": "2026-11-13",
@@ -3808,6 +3884,44 @@
           "status_label": "관련 동향",
           "url": "https://www.yna.co.kr/view/AKR20261203167000008?input=1195m",
           "source": "연합뉴스"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "스틱인베스트먼트, 1조 규모 'K스케일업 펀드' 결성",
+          "methods": [
+            "출자"
+          ],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.mt.co.kr/stock/2026/12/04/2026120415384666766",
+          "source": "머니투데이"
+        }
+      ]
+    },
+    {
+      "company_name": "촉각",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "6000억 원",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "event": "막 오른 국민성장펀드 출자 경쟁…세컨더리 허용 ‘촉각’ [시그널]",
+          "methods": [
+            "출자"
+          ],
+          "amount": "6000억 원",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.sedaily.com/article/20121808",
+          "source": "서울경제"
         }
       ]
     },
@@ -11618,77 +11732,9 @@
           "source": "더벨"
         }
       ]
-    },
-    {
-      "company_name": "고심",
-      "sector": null,
-      "methods": [
-        "출자"
-      ],
-      "amount": null,
-      "status_code": "review",
-      "status_label": "검토단계",
-      "first_seen": "2026-04-23",
-      "last_seen": "2026-04-23",
-      "timeline": [
-        {
-          "date": "2026-04-23",
-          "event": "국민성장펀드 PEF 출자 시작했는데…빡빡한 일정에 '고심'",
-          "methods": [
-            "출자"
-          ],
-          "amount": null,
-          "status_code": "review",
-          "status_label": "검토단계",
-          "url": "https://www.etoday.co.kr/news/view/2578523",
-          "source": "이투데이"
-        }
-      ]
     }
   ],
   "candidates": [
-    {
-      "date": "2026-11-05",
-      "title": "CDMO·백신·혈액제제…국민성장펀드, 바이오 지원 8000억 돌파",
-      "url": "https://biz.heraldcorp.com/article/10926847",
-      "source": "헤럴드경제"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "국민성장펀드 없는 게 낫다?…독자 펀딩 '착착' 성공하는 PEF들",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/06/2026110680029.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "국민성장펀드도 참여한 LIG D&A 5300억 투자…7개월 늦춰진 이유는",
-      "url": "https://magazine.hankyung.com/business/article/202611061629b",
-      "source": "한국경제"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "연말 북클로징 앞둔 은행권…국민성장펀드 실적에 12월 PF까지 염두",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/09/2026110980170.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "[Invest]돈 풀겠다는데 손사래…기업들은 국민성장펀드가 달갑지 않다",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/09/2026110980172.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "[단독]연 40조 확충한다는 국민성장펀드, 국회 심사에 30조 목표로 제출",
-      "url": "https://www.joongang.co.kr/article/25477406",
-      "source": "중앙일보"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "주가 반토막난 LIG D&A… 디인베·IMM인베, 5000억 투자 또 연기",
-      "url": "https://biz.chosun.com/stock/market_trend/2026/11/11/JQFYJAQSAJH2NHRMWRMF7GLZBA/",
-      "source": "조선일보"
-    },
     {
       "date": "2026-11-12",
       "title": "함영주號 하나금융, 탄소집약도 19.6% 개선…공급망 등 금융배출량 6.6%...",
@@ -12246,8 +12292,50 @@
       "title": "금융위, 내년도 예산 2배 증가한 '9.6조원'...서민금융 등 지원 확대",
       "url": "https://www.fnnews.com/news/202612031700110578",
       "source": "파이낸셜뉴스"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "모험자본 7조 풀리는데 출구는 좁다…AI 기업가치 과열 우려",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448010",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "\"국민성장펀드로 모험자본 공급↑… 회수시장 활성화해야\"-메리츠",
+      "url": "https://www.mt.co.kr/stock/2026/12/04/2026120408083676131",
+      "source": "머니투데이"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "대한항공 방산 날개다나…항공우주 매출 1조원 돌파 눈앞",
+      "url": "https://www.yna.co.kr/view/AKR20261205031500003?input=1195m",
+      "source": "연합뉴스"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "[투데이 窓]유니콘 다음 계단이 없다",
+      "url": "https://www.mt.co.kr/opinion/2026/12/07/2026120413392578927",
+      "source": "머니투데이"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "AI로 향하는 뭉칫돈…국민성장펀드가 바꿀 벤처투자 지형",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448191",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "대한항공 방산·항공제조 부문 매출 첫 1조 원 눈앞",
+      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367109",
+      "source": "이데일리"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "2조 넘게 쏟고도 커지는 청구서…KDB생명에 발목 잡힌 산은",
+      "url": "https://dealsite.co.kr/articles/173805",
+      "source": "딜인사이트"
     }
   ],
-  "matched_articles_this_run": 466,
+  "matched_articles_this_run": 465,
   "confirmed_deals_count": 16
 }

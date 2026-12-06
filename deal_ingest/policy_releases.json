@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:11:30.554175+00:00",
+  "generated_at": "2026-12-06T22:11:31.367465+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,36 @@
     }
   },
   "releases": [
+    {
+      "title": "금융위원회 인사보도(사무처장)",
+      "date": "2026-12-04",
+      "url": "https://www.fsc.go.kr/no010101/88313",
+      "agency": "금융위"
+    },
+    {
+      "title": "[보도참고] 경제협력개발기구, 12월 경제전망 발표",
+      "date": "2026-12-04",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080151&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "교실·지역 현장에서 빛난 교육 우수사례 선정, '2026 대한민국 경제교육대상' 시상",
+      "date": "2026-12-04",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080139&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "2027 재정경제부 소관 예산 39.0조원 확정",
+      "date": "2026-12-04",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080143&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "스포츠레저 업종 표준대리점계약서 제정",
+      "date": "2026-12-04",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48314",
+      "agency": "공정위"
+    },
     {
       "title": "청년미래적금 2차 가입기간 운영 결과 - 2차 가입기간 신청자 68.8만명 중 41.4만명 최종 계좌 개설",
       "date": "2026-12-03",
@@ -104,12 +134,6 @@
       "agency": "금융위"
     },
     {
-      "title": "우리 전기차 산업의 글로벌 도약 지원",
-      "date": "2026-12-02",
-      "url": "https://www.fsc.go.kr/no010101/88291",
-      "agency": "금융위"
-    },
-    {
       "title": "'26.11월 소비자물가 동향",
       "date": "2026-12-02",
       "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080117&menuNo=4010100",
@@ -125,24 +149,6 @@
       "title": "산업 경쟁력 강화 및 민생 안정을 위해 내년도 할당관세 추진",
       "date": "2026-12-02",
       "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080110&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "[보도참고] 정부, 정년연장 특위 법안 발의 결정 존중",
-      "date": "2026-12-02",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080130&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "비상경제장관회의 개최",
-      "date": "2026-12-02",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080112&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "「전기차 산업 경쟁력 강화방안」 발표",
-      "date": "2026-12-02",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080111&menuNo=4010100",
       "agency": "기재부"
     },
     {
@@ -191,12 +197,6 @@
       "title": "공정거래위원회-한국공정거래조정원-한국규제학회 공동 학술대회 개최",
       "date": "2026-11-27",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48289",
-      "agency": "공정위"
-    },
-    {
-      "title": "(주)리치빔의 불공정하도급거래행위 제재",
-      "date": "2026-11-27",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48288",
       "agency": "공정위"
     },
     {
