@@ -1,52 +1,19 @@
 {
-  "generated_at": "2026-12-06T22:11:18.520686+00:00",
+  "generated_at": "2026-12-07T22:11:17.824912+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 718,
+  "total_policy_articles": 736,
   "matched_funds_count": 3,
-  "unmatched_count": 263,
+  "unmatched_count": 267,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-08",
-      "last_updated": "2026-12-07",
-      "event_count": 453,
+      "first_seen": "2026-09-09",
+      "last_updated": "2026-12-08",
+      "event_count": 467,
       "timeline": [
-        {
-          "date": "2026-09-08",
-          "published_at": "2026-09-08T06:02:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조",
-          "title": "순이익 2조 새 역사…한투 이끄는 CEO 군단",
-          "summary": "사모투자합자회사(PEF)를 운용하고 있다. 올해 한투파트너스는 국민성장펀드 중형리그 선정을 통해 5800억... 규모의 투자를, ESG(환경·사회·지배구조) 관련 산업에 총 52건, 3조1200억 원의 투자를 집행했다. 향후 국내외...",
-          "url": "https://magazine.hankyung.com/money/article/202608188102c",
-          "source_label": "한국경제"
-        },
-        {
-          "date": "2026-09-08",
-          "published_at": "2026-09-08T06:31:00+09:00",
-          "stage_code": "size_confirmed",
-          "stage_label": "규모 확정",
-          "amount": "2200억원",
-          "title": "'오디세이' 보려고 웃돈까지…주가 24% 폭등한 '이 종목' [종목+]",
-          "summary": "금융위원회는 지난달 27일 국민성장펀드 기금운용심의회를 열고 CJ 4D플렉스 지분투자(RCPS)를 승인했다. CJ 4D플렉스는 프로젝트펀드 등을 활용해 총 2200억원을 RCPS 방식으로 조달한다. 이 가운데...",
-          "url": "https://www.hankyung.com/article/2026090790926",
-          "source_label": "한국경제"
-        },
-        {
-          "date": "2026-09-08",
-          "published_at": "2026-09-08T07:59:00+09:00",
-          "stage_code": "lp_commit",
-          "stage_label": "LP 출자 확정",
-          "amount": null,
-          "title": "[PE는 지금] AI인프라로 쏠리는 '사모펀드 뭉칫돈'…데이터센터·에너지...",
-          "summary": "투입하는 국민성장펀드는 이미 전남 신안우이 해상풍력 발전사업, 삼성전자 평택 P5(5공장), 스마일게이트 데이터센터, 네이버 데이터센터(DC) 증설 지원을 확정한 바 있다. PE 자금에 중요한 역할을 하는 출자자(LP)도...",
-          "url": "https://view.asiae.co.kr/article/2026090409390916714",
-          "source_label": "아시아경제"
-        },
         {
           "date": "2026-09-09",
           "published_at": "2026-09-09T06:10:00+09:00",
@@ -4867,6 +4834,17 @@
         },
         {
           "date": "2026-12-04",
+          "published_at": "2026-12-04T00:00:00+00:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "성과와 한계 교차한 국민성장펀드, 더 커지는 2년차에도 동력 유지할까",
+          "summary": "",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480172.html",
+          "source_label": "인베스트조선"
+        },
+        {
+          "date": "2026-12-04",
           "published_at": "2026-12-04T08:30:00+09:00",
           "stage_code": "uncategorized",
           "stage_label": "단계 미상",
@@ -4996,6 +4974,182 @@
           "summary": "추가 출자액 전액에 기존 위험가중치가 적용된다는 가정에서다. 위험가중치가 100%인 기업대출과... 추가 출자 부담은 더욱 뼈아프다. 산은은 올해부터 2030년까지 150조원 규모로 운용되는 국민성장펀드의 핵심...",
           "url": "https://dealsite.co.kr/articles/173805",
           "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T08:01:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "8조3100억",
+          "title": "[K팝 종주국의 빈 무대⑯]2034년 복합돔, 2064년에도 K팝 무대 되려면",
+          "summary": "지난달 말 기준 국민성장펀드의 전체 인프라 투융자 승인액은 8조3100억원이다. 공연장 사업에도 정책금융을 활용할 수 있도록 장기 투자에 적합한 대출기간과 상환조건을 검토할 필요가 있다. 김강수 한국개발연구원(KDI)...",
+          "url": "https://view.asiae.co.kr/article/2026120517495514762",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T10:25:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "150조",
+          "title": "대한상의 “정책금융 발판 삼아 첨단산업 민간 투자 확대”",
+          "summary": "최근 정부는 첨단전략산업 육성을 위해 ‘향후 5년간 150조원 규모’로 국민성장펀드 조성을 추진하고 있다. 산업은행이 운용하는 첨단전략산업기금 75조원과 금융회사·연기금 등 민간자금 75조원으로 구성된다. 지원...",
+          "url": "https://biz.chosun.com/industry/company/2026/12/07/ZCG565PE6BE5FOUIWVYPVYU32M/",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T12:00:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "9조",
+          "title": "AI·반도체 창업기업 대출도 면책특례…145.9조원 규모 확대",
+          "summary": "지난 3월 국민성장펀드에 면책을 적용한 데 이어 모태펀드 등 정책성펀드에 직·간접적으로 참여하는... 정책성펀드와의 공동 지분투자뿐 아니라 간접투자펀드의 출자자(LP) 참여, 인프라 사업 공동 투·융자, 저리대출...",
+          "url": "https://www.newsis.com/view/NISX20261207_0003898317",
+          "source_label": "뉴시스"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T12:01:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "정책성 펀드 통한 투·융자 업무도 국민성장펀드 준해 면책",
+          "summary": "앞으로 정책성 펀드에 참여하는 금융회사는 투자나 융자 시 손실이 발생하더라도 고의나 중과실이 아니면... 나더라도 집행 과정에서 위법·고의·중과실이 없다면 책임을 묻지 않는다. 국민성장펀드와 마찬가지로 정부...",
+          "url": "https://biz.heraldcorp.com/article/10961271",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T12:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "신산업 창업기업 대출ㆍ모태펀드 투자도 면책⋯금융권 제재 부담 낮춘다",
+          "summary": "대한 대출까지 적용 범위가 넓어진다. 일반 창업기업에 대한 융자는 이번 면책 특례 대상에서 제외된다. 정책성펀드에 대한 면책 범위도 확대한다. 3월 국민성장펀드에 면책을 적용한 데 이어 모태펀드와 금융위...",
+          "url": "https://www.etoday.co.kr/news/view/2657600",
+          "source_label": "이투데이"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T12:02:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "AI·반도체 스타트업 대출 후 문제생겨도 금융사 제재 안한다",
+          "summary": "대한 대출을 제재 면책특례 대상에 추가한다. 국민성장펀드에 이어 모태펀드 등 정책성펀드에 금융회사가... 조성한 펀드와 정책성펀드의 자펀드도 대상이다. 정책성펀드와 같은 기업이나 프로젝트에 공동 출자하거나...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02200886645676224&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T13:51:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "442조",
+          "title": "신산업 대출·정책펀드 투자 면책 확대…442조원 제재 부담 던다",
+          "summary": "분야의 대출까지 적용 범위를 넓혔다. 정책성 펀드에 참여하는 금융회사의 투자·융자업무에도 면책을 적용한다. 올해 3월 국민성장펀드에 면책을 적용한 데 이어 모태펀드 등으로 대상을 확대하는 것이다. 자펀드를...",
+          "url": "https://view.asiae.co.kr/article/2026120713514439689",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T14:06:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "금융위, 생산적 금융 면책 확대…부실 부담 던다",
+          "summary": "지난 3월 국민성장펀드에 적용한 면책특례도 모태펀드 등 정책성펀드 전반으로 확대한다. 공동 지분투자와 인프라 투·융자, 저리 공동대출 등이 대상이다. 금융회사가 별도로 조성한 펀드도 정책성펀드 지원 기업...",
+          "url": "https://www.ajunews.com/view/20261207133316491",
+          "source_label": "아주경제"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T15:13:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "AI 기업에 돈 빌려줬다 떼여도 은행 책임 안 묻는다",
+          "summary": "기업에 대출을 내줬다가 부실이 발생하더라도 위법 행위나 고의·중과실이 없다면 제재받지 않는다. 정책성 펀드에 직·간접적으로 참여하는 금융회사의 투자·융자 업무 전반에도 면책을 적용한다. 그동안 국민성장펀드...",
+          "url": "https://www.mk.co.kr/article/12227807",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T15:17:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "441조",
+          "title": "\"441조원, 실패해도 괜찮아\"...금융위, 신산업 대출·정책펀드 투자 면책...",
+          "summary": "신산업 대출로도 범위를 확대했다. 펀드 부문은 올해 3월 면책이 적용된 국민성장펀드에서 모태펀드 등으로... 추진하는 펀드는 빠진다. 구체적으로는 금융회사가 정책성 펀드와 기업·프로젝트에 함께 출자하거나 해당...",
+          "url": "https://www.fnnews.com/news/202612071425035872",
+          "source_label": "파이낸셜뉴스"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T17:31:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2조 2000억",
+          "title": "수십조 투자 AIDC 경쟁에…구조화 금융 활용 확산 [시그널]",
+          "summary": "재출자하기로 했다. 아울러 6270억 원 규모의 프로젝트파이낸싱(PF)도 추진할 계획이다. 여기에 금융사... 이 회사가 GPU를 사들여 계열사에 대여하고 이용료로 대출을 갚는 구조다. 국민성장펀드가 약 2조 2000억 원을...",
+          "url": "https://www.sedaily.com/article/20123721",
+          "source_label": "서울경제"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T18:34:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "230억",
+          "title": "IBK국민성장펀드, 초장기 기술투자에 230억 출자",
+          "summary": "산은·우리운용 선정 GP 대상 매칭 출자…최장 15년 운용·내년 3월 결성 목표 IBK 국민성장펀드 1호가... 기관전용 사모펀드(PEF), 창업·벤처전문 사모펀드, 신기술사업투자조합, 벤처투자조합 등이 출자 대상 투자기구다....",
+          "url": "https://dealsite.co.kr/articles/174252",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T18:43:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "7조",
+          "title": "국민성장펀드 7조 흥행의 그늘…앵커 없는 하우스는 돈줄 말랐다[마켓인...",
+          "summary": "다른 기관투자가들도 앵커를 확보해 결성이 확실한 운용사로 몰리고 있다. 출자를 약정해도 펀드 결성이 늦어지거나 무산되면 자금 집행 계획이 틀어지기 때문이다. 아주IB투자는 국민성장펀드 GP에 선정된 뒤 KIF에...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03890086645676224&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T19:34:00+09:00",
+          "stage_code": "planning",
+          "stage_label": "조성 계획",
+          "amount": "5조 8500억",
+          "title": "정책자금으로 몸집 키운 VC…투자처 찾아 삼만리",
+          "summary": "올해 4월 발표된 국민성장펀드 간접투자 분야 정책성 펀드의 전체 조성 계획 규모는 5조 8500억원이다. 이를... 아는 벤처빌더나 자문사를 통해 알짜 스타트업을 탐색한 뒤 투자를 집행하는 경우도 있다\"고 분위기를 전했다.",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03949126645676224&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-07",
+          "published_at": "2026-12-07T21:01:00+09:00",
+          "stage_code": "gp_open",
+          "stage_label": "GP 모집",
+          "amount": "5조",
+          "title": "AI만 봤었는데..넘치는 돈에 투자지형 바뀐다",
+          "summary": "지난 7월 2차까지 위탁운용사(GP) 선정이 마무리된 국민성장펀드 간접투자분야 정책성 펀드는 총 5조... 의무투자 비율, 투자기간 등 일정한 조건을 충족해야 한다. 운용사 입장에서는 정해진 기간 내에 자금을 집행함과...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04116406645676224&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T06:02:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "4조",
+          "title": "“AI·반도체는 위험”... 국민성장펀드 4조 받은 PE업계, 메자닌 발굴 ...",
+          "summary": "국민성장펀드 출자금을 확보한 사모펀드(PEF) 운용사들이 첫 투자처 발굴에 나섰다. 다만 높은 수익률을... PEF 운용사 7곳이 결성한 펀드 규모는 3조9675억원이다. 자문업계 관계자는 “기업이 메자닌을 발행하면...",
+          "url": "https://biz.chosun.com/stock/market_trend/2026/12/08/XAHWK2XMZ5HCZPMRLHIO2BBBO4/",
+          "source_label": "조선일보"
         }
       ]
     },
@@ -5045,24 +5199,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-08",
-      "title": "한국성장금융, '문무' 투자로 K-콘텐츠 투자 방식 다변화",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202609081016090040107486",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-08",
-      "title": "성장금융, '핀테크 스타트업 1대 1 투자밋업' 참가기업 모집",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608271448357280108561",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-08",
-      "title": "장상익 대표 체제 1기, 성장금융 이사회 정비 마무리",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608270935041960108854",
-      "source_label": "더벨"
-    },
     {
       "date": "2026-09-09",
       "title": "창업주 떠나도 기업은 남았다…폐업 막는 제3자 승계 [자본시장이 그리...",
@@ -5344,6 +5480,24 @@
       "title": "기보, 실리콘밸리서 K-벤처 미국 진출 지원… ‘K-벤처 글로벌 마켓 커...",
       "url": "https://www.g-enews.com/view.php?ud=202609280815345121bb91c46fcd_1",
       "source_label": "글로벌이코노믹"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "기보, 실리콘밸리서 ‘K-벤처 글로벌 마켓 커넥트’ 개최...K-스타트업 ...",
+      "url": "https://www.etoday.co.kr/news/view/2629837",
+      "source_label": "이투데이"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "기보, 실리콘밸리서 'K-벤처 글로벌 마켓 커넥트' 개최",
+      "url": "https://www.ajunews.com/view/20260928103635342",
+      "source_label": "아주경제"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "\"주식 태운다고 회사가 더 버나?\"…자사주 소각의 '착시'",
+      "url": "https://www.mt.co.kr/stock/2026/09/29/2026092809345512308",
+      "source_label": "머니투데이"
     }
   ]
 }

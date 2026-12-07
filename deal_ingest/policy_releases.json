@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:11:31.367465+00:00",
+  "generated_at": "2026-12-07T22:11:30.717950+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,54 @@
     }
   },
   "releases": [
+    {
+      "title": "新산업 창업지원·모태펀드 등 정책성펀드 면책으로 생산적 금융 및 청년 창업 지원",
+      "date": "2026-12-07",
+      "url": "https://www.fsc.go.kr/no010101/88318",
+      "agency": "금융위"
+    },
+    {
+      "title": "대전환위 보도참고 > > 다올투자증권 지분거래 관련 자본시장대전환위원회 입장",
+      "date": "2026-12-07",
+      "url": "https://www.fsc.go.kr/no010101/88317",
+      "agency": "금융위"
+    },
+    {
+      "title": "2026년 12월 물가연동국고채 종목별 연동계수",
+      "date": "2026-12-07",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080159&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "국제탄소시장 투자포럼에서 온실가스 감축사업 발굴과 투자 기회 모색",
+      "date": "2026-12-07",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080152&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "AI 활용 부정행위 방지 가이드라인 배포, 공공기관 채용시험 대응 강화",
+      "date": "2026-12-07",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080158&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "공정위, 경제협력개발기구(OECD) 경쟁위원회 12월 정기회의 참석",
+      "date": "2026-12-07",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48320",
+      "agency": "공정위"
+    },
+    {
+      "title": "전자상거래 등에서의 상품 등의 정보제공에 관한 고시｣ 개정안 행정예고",
+      "date": "2026-12-07",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48319",
+      "agency": "공정위"
+    },
+    {
+      "title": "전동 모션데스크 7종 품질 비교정보 제공",
+      "date": "2026-12-07",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48318",
+      "agency": "공정위"
+    },
     {
       "title": "금융위원회 인사보도(사무처장)",
       "date": "2026-12-04",
@@ -122,36 +170,6 @@
       "agency": "금융위"
     },
     {
-      "title": "합동대응단, 미공개 M&A정보 이용 수백억대 부당이득 취득집단 적발",
-      "date": "2026-12-02",
-      "url": "https://www.fsc.go.kr/no010101/88294",
-      "agency": "금융위"
-    },
-    {
-      "title": "｢채권·자금시장 안정프로그램｣ 관련 관계기관 회의 개최",
-      "date": "2026-12-02",
-      "url": "https://www.fsc.go.kr/no010101/88293",
-      "agency": "금융위"
-    },
-    {
-      "title": "'26.11월 소비자물가 동향",
-      "date": "2026-12-02",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080117&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "물가관계차관회의 개최",
-      "date": "2026-12-02",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080113&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "산업 경쟁력 강화 및 민생 안정을 위해 내년도 할당관세 추진",
-      "date": "2026-12-02",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080110&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "교실에서 싹트는 ‘공정’한 미래… 한국공정거래조정원, 전국 교사 대상 연수 실시",
       "date": "2026-12-01",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48304",
@@ -179,24 +197,6 @@
       "title": "공정위·소비자원, 소비자의 인공지능(AI) 역량 진단조사 결과 발표",
       "date": "2026-11-30",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48294",
-      "agency": "공정위"
-    },
-    {
-      "title": "환경성 표시광고 통합 가이드라인 배포",
-      "date": "2026-11-30",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48293",
-      "agency": "공정위"
-    },
-    {
-      "title": "기업결합의 신고요령 고시 개정 및 시행",
-      "date": "2026-11-30",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48292",
-      "agency": "공정위"
-    },
-    {
-      "title": "공정거래위원회-한국공정거래조정원-한국규제학회 공동 학술대회 개최",
-      "date": "2026-11-27",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48289",
       "agency": "공정위"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:11:19.408702+00:00",
+  "generated_at": "2026-12-07T22:11:18.751957+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-06T22:11:19.408606+00:00",
+    "sheet_synced_at": "2026-12-07T22:11:18.751865+00:00",
     "approved_count": 43,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -3733,6 +3733,144 @@
     }
   ],
   "news_discovered": [
+    {
+      "company_name": "면책",
+      "sector": null,
+      "methods": [
+        "대출",
+        "출자"
+      ],
+      "amount": null,
+      "status_code": "review",
+      "status_label": "검토단계",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "event": "신산업 대출·정책펀드 투자 면책 확대…442조원 제재 부담 던다",
+          "methods": [
+            "대출"
+          ],
+          "amount": null,
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://view.asiae.co.kr/article/2026120713514439689",
+          "source": "아시아경제"
+        },
+        {
+          "date": "2026-12-07",
+          "event": "\"441조원, 실패해도 괜찮아\"...금융위, 신산업 대출·정책펀드 투자 면책...",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": null,
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.fnnews.com/news/202612071425035872",
+          "source": "파이낸셜뉴스"
+        }
+      ]
+    },
+    {
+      "company_name": "AIDC",
+      "sector": null,
+      "methods": [
+        "출자",
+        "대출"
+      ],
+      "amount": "2조 2000억",
+      "status_code": "review",
+      "status_label": "검토단계",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "event": "수십조 투자 AIDC 경쟁에…구조화 금융 활용 확산 [시그널]",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": "2조 2000억",
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.sedaily.com/article/20123721",
+          "source": "서울경제"
+        }
+      ]
+    },
+    {
+      "company_name": "초장기 기술투자",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "230억",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "event": "IBK국민성장펀드, 초장기 기술투자에 230억 출자",
+          "methods": [
+            "출자"
+          ],
+          "amount": "230억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://dealsite.co.kr/articles/174252",
+          "source": "딜인사이트"
+        }
+      ]
+    },
+    {
+      "company_name": "찾아",
+      "sector": null,
+      "methods": [],
+      "amount": "5조 8500억",
+      "status_code": "review",
+      "status_label": "검토단계",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "event": "정책자금으로 몸집 키운 VC…투자처 찾아 삼만리",
+          "methods": [],
+          "amount": "5조 8500억",
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03949126645676224&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
+    {
+      "company_name": "지형",
+      "sector": null,
+      "methods": [],
+      "amount": "5조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "event": "AI만 봤었는데..넘치는 돈에 투자지형 바뀐다",
+          "methods": [],
+          "amount": "5조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04116406645676224&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
     {
       "company_name": "고심",
       "sector": null,
@@ -11736,72 +11874,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-11-12",
-      "title": "함영주號 하나금융, 탄소집약도 19.6% 개선…공급망 등 금융배출량 6.6%...",
-      "url": "https://www.fntimes.com/html/view.php?ud=2026111118044779995e6e69892f_18",
-      "source": "한국금융신문"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "“지방 정책자금 공급 차질 없이“… 대구서 두번째 ‘정책금융 동행’",
-      "url": "https://biz.chosun.com/stock/finance/2026/11/12/UEEFUOQGLZFQJNKYMEC3M4VTCU/",
-      "source": "조선일보"
-    },
-    {
-      "date": "2026-11-12",
-      "title": "[단독] 국민성장펀드 사무국도 예산안 재탕…재정 투입 규모도 못 정해",
-      "url": "https://www.joongang.co.kr/article/25478041",
-      "source": "중앙일보"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "[더벨][반도체 테스트 소부장 점검] CXMT 납품 앞둔 테크윙, 삼성 의존도...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611121538506080108417",
-      "source": "더벨"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "벤처투자 훈풍에도 주가는 제자리…상장 VC 주가 관리 '험난'",
-      "url": "https://www.hankyung.com/article/202611135551r",
-      "source": "한국경제"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "해외 핵심광물 직접투자 5년 만에 재개 추진…자원안보기금 신설",
-      "url": "https://www.ajunews.com/view/20261116134824194",
-      "source": "아주경제"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "\"단일기업 1000억원 지원시 보고하라\"…산은법 개정 추진",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03342326645646376&mediaCodeNo=257",
-      "source": "이데일리"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "SK·LG 등 대기업, 올들어 회사채 12조 순상환",
-      "url": "https://www.hankyung.com/article/2026111601541",
-      "source": "한국경제"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "자본에서 수익으로, 생산적금융·WM·디지털자산 ‘3대 축’ 넓힌다 [정...",
-      "url": "https://www.fntimes.com/html/view.php?ud=2026111617581265255e6e69892f_18",
-      "source": "한국금융신문"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "국민성장펀드, 첫해부터 삐걱…삼성전자도 대출 승인액 20% 그쳐",
-      "url": "https://www.hani.co.kr/arti/economy/finance/1287680.html",
-      "source": "한겨레"
-    },
-    {
-      "date": "2026-11-17",
-      "title": "[단독] 국민성장펀드 '핵심광물 1호'는 포스코인터",
-      "url": "https://www.mk.co.kr/article/12211486",
-      "source": "매일경제"
-    },
-    {
       "date": "2026-11-18",
       "title": "이재명의 새 10조 금융사…실패한 정금공과 다른 세 가지",
       "url": "https://dealsite.co.kr/articles/172866",
@@ -12295,6 +12367,12 @@
     },
     {
       "date": "2026-12-04",
+      "title": "성과와 한계 교차한 국민성장펀드, 더 커지는 2년차에도 동력 유지할까",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480172.html",
+      "source": "인베스트조선"
+    },
+    {
+      "date": "2026-12-04",
       "title": "모험자본 7조 풀리는데 출구는 좁다…AI 기업가치 과열 우려",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448010",
       "source": "연합인포맥스"
@@ -12334,8 +12412,68 @@
       "title": "2조 넘게 쏟고도 커지는 청구서…KDB생명에 발목 잡힌 산은",
       "url": "https://dealsite.co.kr/articles/173805",
       "source": "딜인사이트"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "[K팝 종주국의 빈 무대⑯]2034년 복합돔, 2064년에도 K팝 무대 되려면",
+      "url": "https://view.asiae.co.kr/article/2026120517495514762",
+      "source": "아시아경제"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "대한상의 “정책금융 발판 삼아 첨단산업 민간 투자 확대”",
+      "url": "https://biz.chosun.com/industry/company/2026/12/07/ZCG565PE6BE5FOUIWVYPVYU32M/",
+      "source": "조선일보"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "AI·반도체 창업기업 대출도 면책특례…145.9조원 규모 확대",
+      "url": "https://www.newsis.com/view/NISX20261207_0003898317",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "정책성 펀드 통한 투·융자 업무도 국민성장펀드 준해 면책",
+      "url": "https://biz.heraldcorp.com/article/10961271",
+      "source": "헤럴드경제"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "AI·반도체 스타트업 대출 후 문제생겨도 금융사 제재 안한다",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02200886645676224&mediaCodeNo=257",
+      "source": "이데일리"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "신산업 창업기업 대출ㆍ모태펀드 투자도 면책⋯금융권 제재 부담 낮춘다",
+      "url": "https://www.etoday.co.kr/news/view/2657600",
+      "source": "이투데이"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "금융위, 생산적 금융 면책 확대…부실 부담 던다",
+      "url": "https://www.ajunews.com/view/20261207133316491",
+      "source": "아주경제"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "AI 기업에 돈 빌려줬다 떼여도 은행 책임 안 묻는다",
+      "url": "https://www.mk.co.kr/article/12227807",
+      "source": "매일경제"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "국민성장펀드 7조 흥행의 그늘…앵커 없는 하우스는 돈줄 말랐다[마켓인...",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03890086645676224&mediaCodeNo=257",
+      "source": "이데일리"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "“AI·반도체는 위험”... 국민성장펀드 4조 받은 PE업계, 메자닌 발굴 ...",
+      "url": "https://biz.chosun.com/stock/market_trend/2026/12/08/XAHWK2XMZ5HCZPMRLHIO2BBBO4/",
+      "source": "조선일보"
     }
   ],
-  "matched_articles_this_run": 465,
+  "matched_articles_this_run": 476,
   "confirmed_deals_count": 16
 }
