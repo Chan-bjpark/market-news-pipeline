@@ -1,74 +1,19 @@
 {
-  "generated_at": "2026-12-07T22:11:17.824912+00:00",
+  "generated_at": "2026-12-08T22:13:09.160478+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 736,
+  "total_policy_articles": 744,
   "matched_funds_count": 3,
-  "unmatched_count": 267,
+  "unmatched_count": 278,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-09",
-      "last_updated": "2026-12-08",
-      "event_count": 467,
+      "first_seen": "2026-09-10",
+      "last_updated": "2026-12-09",
+      "event_count": 464,
       "timeline": [
-        {
-          "date": "2026-09-09",
-          "published_at": "2026-09-09T06:10:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "증시 반등에 1차 수익률 -3.7%→-1%대…2차 국민성장펀드 흥행 이어갈까",
-          "summary": "금융권에서는 2차 상품의 흥행뿐 아니라 향후 국민참여성장펀드가 안착하기 위해서는 결국 실제 운용 성과를 보여주는 것이 중요하다고 보고 있다. 금융위는 만기가 5년인 장기 상품인 데다 아직 투자 집행 초기...",
-          "url": "https://www.news1.kr/finance/general-finance/6283778",
-          "source_label": "뉴스1"
-        },
-        {
-          "date": "2026-09-09",
-          "published_at": "2026-09-09T08:02:00+09:00",
-          "stage_code": "gp_selected",
-          "stage_label": "운용사 선정",
-          "amount": null,
-          "title": "[국민성장펀드] [초장기] 가점 기대한 증권사·VC 연합…16년 공동운용이...",
-          "summary": "(Co-GP)이 이번 출자사업의 최대 변수로 떠올랐다. 금융당국의 가점 혜택을 노린 증권사의 진입과 VC의... 금융위는 발표 당시 이들 증권사의 모험자본 공급을 유도하기 위해 국민성장펀드 일부 운용사 선정에 가점을...",
-          "url": "https://dealsite.co.kr/articles/168554",
-          "source_label": "딜인사이트"
-        },
-        {
-          "date": "2026-09-09",
-          "published_at": "2026-09-09T08:22:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "11조",
-          "title": "[충정로에서] 넘쳐나는 정책펀드, 부풀어 오르는 기업 가치",
-          "summary": "오는 10월 시장에 동시 출격하는 국민성장펀드 간접투자 1·2차 자펀드가 꼭 그런 상황에 놓여 있다. 이들 자펀드의 전체 규모는 11조원에 달한다. 11조원이 당장 한꺼번에 기업에 집행되는 것은 아니지만, 막대한 자금을...",
-          "url": "https://dealsite.co.kr/articles/168604",
-          "source_label": "딜인사이트"
-        },
-        {
-          "date": "2026-09-09",
-          "published_at": "2026-09-09T14:00:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "BS그룹, KB금융그룹과 '생산적 금융' 업무협약…전략적 협력체계 구축",
-          "summary": "센터와 5.4GW 규모의 재생에너지 집적화단지가 조성될 예정이다. KB금융그룹은 생산적 금융 확대 기조 아래 첨단전략산업과 이를 뒷받침하는 핵심 인프라 분야에 대한 금융지원을 적극 확대하고 있다. 국민성장펀드의...",
-          "url": "https://www.mt.co.kr/estate/2026/09/10/2026090913112736256",
-          "source_label": "머니투데이"
-        },
-        {
-          "date": "2026-09-09",
-          "published_at": "2026-09-09T14:37:00+09:00",
-          "stage_code": "planning",
-          "stage_label": "조성 계획",
-          "amount": null,
-          "title": "BS그룹·KB금융그룹 손 잡는다…전략적 협력체계 구축",
-          "summary": "데이터센터 투자 계획을 발표한 바 있다. KB금융그룹은 생산적금융 확대를 위해 첨단전략산업과 핵심 인프라 분야에 대한 금융지원을 확대하고 있다. 국민성장펀드의 첫 투자처인 신안우이해상풍력발전사업의...",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03768726645578480&mediaCodeNo=257",
-          "source_label": "이데일리"
-        },
         {
           "date": "2026-09-10",
           "published_at": "2026-09-10T07:02:00+09:00",
@@ -5150,6 +5095,28 @@
           "summary": "국민성장펀드 출자금을 확보한 사모펀드(PEF) 운용사들이 첫 투자처 발굴에 나섰다. 다만 높은 수익률을... PEF 운용사 7곳이 결성한 펀드 규모는 3조9675억원이다. 자문업계 관계자는 “기업이 메자닌을 발행하면...",
           "url": "https://biz.chosun.com/stock/market_trend/2026/12/08/XAHWK2XMZ5HCZPMRLHIO2BBBO4/",
           "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-08",
+          "published_at": "2026-12-08T16:42:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "1조1",
+          "title": "대한항공·HD현대重 수출함정용 무인기 공동개발",
+          "summary": "국민성장펀드 기금운용심의회는 지난달 26일 대한항공의 미래항공 모빌리티 플랫폼 구축 사업에 1조1천억원 대출을 지원하기로 했다. 부천 R&D센터(1조3,038억원)와 부산 무인기 생산시설 증설(2,151억원) 등 총 1조5...",
+          "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367247",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-09",
+          "published_at": "2026-12-09T07:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "[더벨][thebell desk] 블랙스톤엔 있고 국민성장펀드엔 없는 것",
+          "summary": "직접·간접투자, 인프라 투·융자, 저리대출로 짜인 메뉴판에 물질 단위 투자라는 선택지가 애초에 없는 것도 사실이다. 그렇다면 국민성장펀드가 마음만 먹으면 블랙스톤처럼 할 수 있을까. 수천억원의 정책자금을 걸...",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041715124160104730",
+          "source_label": "더벨"
         }
       ]
     },
@@ -5199,12 +5166,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-09",
-      "title": "창업주 떠나도 기업은 남았다…폐업 막는 제3자 승계 [자본시장이 그리...",
-      "url": "https://www.etoday.co.kr/news/view/2623146",
-      "source_label": "이투데이"
-    },
     {
       "date": "2026-09-10",
       "title": "[더벨]팍스톤, 'K-음료 수출기업' 금강B&F에 500억 투자 완료",
@@ -5498,6 +5459,12 @@
       "title": "\"주식 태운다고 회사가 더 버나?\"…자사주 소각의 '착시'",
       "url": "https://www.mt.co.kr/stock/2026/09/29/2026092809345512308",
       "source_label": "머니투데이"
+    },
+    {
+      "date": "2026-09-28",
+      "title": "국성펀·국민연금 이어 우본까지…대형 VC에 LP 자금 중첩",
+      "url": "https://dealsite.co.kr/articles/169632",
+      "source_label": "딜인사이트"
     }
   ]
 }

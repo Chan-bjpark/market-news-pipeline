@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:11:30.717950+00:00",
+  "generated_at": "2026-12-08T22:13:19.872967+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -26,6 +26,36 @@
   },
   "releases": [
     {
+      "title": "「투자성 상품 설명 가이드라인」 마련",
+      "date": "2026-12-08",
+      "url": "https://www.fsc.go.kr/no010101/88323",
+      "agency": "금융위"
+    },
+    {
+      "title": "「해외경제정보드림」, 연 방문자 2천만 명 돌파",
+      "date": "2026-12-08",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080172&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "제13회 「KTB(Korea Treasury Bond)) 국제 컨퍼런스」 개최",
+      "date": "2026-12-08",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080160&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "시디즈(주)의 부당한 판매장려금 미지급 등 위반행위 제재",
+      "date": "2026-12-08",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48323",
+      "agency": "공정위"
+    },
+    {
+      "title": "2026년 공시대상기업집단 지배구조 현황 분석·공개",
+      "date": "2026-12-08",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48322",
+      "agency": "공정위"
+    },
+    {
       "title": "新산업 창업지원·모태펀드 등 정책성펀드 면책으로 생산적 금융 및 청년 창업 지원",
       "date": "2026-12-07",
       "url": "https://www.fsc.go.kr/no010101/88318",
@@ -47,6 +77,12 @@
       "title": "국제탄소시장 투자포럼에서 온실가스 감축사업 발굴과 투자 기회 모색",
       "date": "2026-12-07",
       "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080152&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "제10회 한-중남미 무역·혁신 포럼 개최",
+      "date": "2026-12-07",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080166&menuNo=4010100",
       "agency": "기재부"
     },
     {
@@ -134,24 +170,6 @@
       "agency": "기재부"
     },
     {
-      "title": "[보도참고] 중소기업 및 소상공인 관련 달라지는 조세제도",
-      "date": "2026-12-03",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080140&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "[보도참고] 2026년 가계금융복지조사 주요내용 및 시사점",
-      "date": "2026-12-03",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080133&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "「외국환거래법」 일부개정법률 등 시행",
-      "date": "2026-12-03",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080120&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "제31회 소비자의 날 기념식 개최",
       "date": "2026-12-03",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48311",
@@ -161,12 +179,6 @@
       "title": "가상자산시장 시세조종 혐의자 수사기관 통보 - 제21차 금융위원회 정례회의(‘26.12.2.) 의결",
       "date": "2026-12-02",
       "url": "https://www.fsc.go.kr/no010101/88297",
-      "agency": "금융위"
-    },
-    {
-      "title": "12.2일부터 여전업권 최초로 사잇돌대출이 출시됩니다.",
-      "date": "2026-12-02",
-      "url": "https://www.fsc.go.kr/no010101/88295",
       "agency": "금융위"
     },
     {
@@ -185,18 +197,6 @@
       "title": "가맹 생태계 체질개선 방안 대토론회 개최",
       "date": "2026-12-01",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48298",
-      "agency": "공정위"
-    },
-    {
-      "title": "㈜시몬스의 대리점법 등 위반행위 제재",
-      "date": "2026-12-01",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48297",
-      "agency": "공정위"
-    },
-    {
-      "title": "공정위·소비자원, 소비자의 인공지능(AI) 역량 진단조사 결과 발표",
-      "date": "2026-11-30",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48294",
       "agency": "공정위"
     },
     {

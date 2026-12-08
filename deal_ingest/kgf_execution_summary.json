@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:11:18.751957+00:00",
+  "generated_at": "2026-12-08T22:13:10.299116+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,8 +9,8 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-07T22:11:18.751865+00:00",
-    "approved_count": 43,
+    "sheet_synced_at": "2026-12-08T22:13:10.299032+00:00",
+    "approved_count": 44,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
     "breakdown": {
@@ -27,12 +27,12 @@
         "amount": "8조3,078억원"
       },
       "low_interest_loan": {
-        "count": 27,
-        "amount": "10조7,640억원"
+        "count": 28,
+        "amount": "10조9,740억원"
       }
     },
     "participatory_fund_committed": "7,200억원",
-    "identified_count": 43,
+    "identified_count": 44,
     "undisclosed_count": 0,
     "deals": [
       {
@@ -378,6 +378,15 @@
         "date": "2026.10"
       },
       {
+        "seq": 39,
+        "company": "녹십자(GC녹십자)",
+        "sector": "바이오(혈액제제)",
+        "amount_num": 2100,
+        "amount": "2,100억원",
+        "method": "저리대출",
+        "date": "2026.10"
+      },
+      {
         "seq": 40,
         "company": "현대차그룹(HMG AI팩토리)",
         "sector": "AI데이터센터(새만금)",
@@ -424,7 +433,17 @@
       }
     ]
   },
-  "new_approvals": [],
+  "new_approvals": [
+    {
+      "seq": 39,
+      "company": "녹십자(GC녹십자)",
+      "sector": "바이오(혈액제제)",
+      "amount_num": 2100,
+      "amount": "2,100억원",
+      "method": "저리대출",
+      "date": "2026.10"
+    }
+  ],
   "undisclosed_count": 0,
   "confirmed_deals": [
     {
@@ -11874,18 +11893,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-11-18",
-      "title": "이재명의 새 10조 금융사…실패한 정금공과 다른 세 가지",
-      "url": "https://dealsite.co.kr/articles/172866",
-      "source": "딜인사이트"
-    },
-    {
-      "date": "2026-11-18",
-      "title": "[37th SRE][Worst]CJ CGV, 순위 내려갔으나…”하향 압력 여전\"",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02364886645647032&mediaCodeNo=257",
-      "source": "이데일리"
-    },
-    {
       "date": "2026-11-19",
       "title": "국민성장펀드 쏠림에…PEF 운용사들 \"은행 돈 받기가 하늘의 별 따기\"",
       "url": "https://www.investchosun.com/site/data/html_dir/2026/11/19/2026111980123.html",
@@ -12472,8 +12479,20 @@
       "title": "“AI·반도체는 위험”... 국민성장펀드 4조 받은 PE업계, 메자닌 발굴 ...",
       "url": "https://biz.chosun.com/stock/market_trend/2026/12/08/XAHWK2XMZ5HCZPMRLHIO2BBBO4/",
       "source": "조선일보"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "대한항공·HD현대重 수출함정용 무인기 공동개발",
+      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367247",
+      "source": "이데일리"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "[더벨][thebell desk] 블랙스톤엔 있고 국민성장펀드엔 없는 것",
+      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041715124160104730",
+      "source": "더벨"
     }
   ],
-  "matched_articles_this_run": 476,
+  "matched_articles_this_run": 473,
   "confirmed_deals_count": 16
 }
