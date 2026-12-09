@@ -1,41 +1,19 @@
 {
-  "generated_at": "2026-12-08T22:13:09.160478+00:00",
+  "generated_at": "2026-12-09T22:11:17.873963+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 744,
+  "total_policy_articles": 741,
   "matched_funds_count": 3,
-  "unmatched_count": 278,
+  "unmatched_count": 272,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-10",
-      "last_updated": "2026-12-09",
-      "event_count": 464,
+      "first_seen": "2026-09-11",
+      "last_updated": "2026-12-10",
+      "event_count": 467,
       "timeline": [
-        {
-          "date": "2026-09-10",
-          "published_at": "2026-09-10T07:02:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "2조5000억",
-          "title": "[Invest]배당, 기금에 전기요금까지…모두의 돈주머니 된 삼성전자",
-          "summary": "2조5000억원 규모 평택 5공장 저리 대출은 국민성장펀드의 성공을 위해 회사가 이자 부담을 감수하고 써주는 형태에 가깝다. 자회사 삼성SDS가 주도하는 국가 AI컴퓨팅센터 사업도 이와 비슷하다. 대미 투자 논의 과정에선...",
-          "url": "https://www.investchosun.com/site/data/html_dir/2026/09/09/2026090980125.html",
-          "source_label": "인베스트조선"
-        },
-        {
-          "date": "2026-09-10",
-          "published_at": "2026-09-10T07:50:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "150조",
-          "title": "국민성장펀드가 픽한 제약·바이오 살펴보니…'안정성' 방점",
-          "summary": "지난해 9월 출범한 국민성장펀드는 첨단전략산업에 투자하는 150조원 규모의 정책펀드다. 민간과 공공이 재원을 절반씩 부담해 직접투자와 간접투자, 인프라 투자·융자, 초저리대출 등의 방식으로 기업을 지원한다....",
-          "url": "https://news.bizwatch.co.kr/article/healthcare/2026/09/07/0025",
-          "source_label": "비즈워치"
-        },
         {
           "date": "2026-09-11",
           "published_at": "2026-09-11T08:28:00+09:00",
@@ -5117,6 +5095,61 @@
           "summary": "직접·간접투자, 인프라 투·융자, 저리대출로 짜인 메뉴판에 물질 단위 투자라는 선택지가 애초에 없는 것도 사실이다. 그렇다면 국민성장펀드가 마음만 먹으면 블랙스톤처럼 할 수 있을까. 수천억원의 정책자금을 걸...",
           "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041715124160104730",
           "source_label": "더벨"
+        },
+        {
+          "date": "2026-12-09",
+          "published_at": "2026-12-09T16:48:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1200억",
+          "title": "반년 만에 원금 깨진 국민성장펀드 1호… 정부 재정 1200억 손실액은 ‘...",
+          "summary": "국민성장펀드(국민참여성장펀드) 1호가 설정 반년 만에 원금 아래로 내려왔다. 같은 기간 코스피와 코스닥이 각각 37.7%, 29.4% 급락한 것과 비교하면 현재까지 기준가에 반영된 손실은 3%대에 그쳤다. 하지만 투자금...",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/09/TRESFK3KKJAI3EQJH2T5WEIWUM/",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T04:54:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "[마켓인]\"돈이 없는 게 아닌데\"…연기금 출자 확대에 속앓는 운용사들",
+          "summary": "국민성장펀드 등 굵직한 정책자금이 시장에 유입되면서 운용사들의 투자 여력은 이전보다 커졌지만 엑시트... 내에 투자재원을 소진해야 하는 운용사들이 투자 기준을 낮추면서까지 자금 집행에 나설 수 있다. 쉽게 말해...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01203766645677208&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T07:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "150조",
+          "title": "[Invest]정부·여당이 만든 이분법적 '룰'…자본시장이 정치화됐다",
+          "summary": "증안펀드는 투자자 보호와 급락 방어 안전판 ▲150조~200조원 규모의 국민성장펀드는 딥테크 마중물이라고... 공정위와 정부는 국적 차별 없는 적법 집행이며 국내 1위 업체 과징금이 더 컸다고 반박한다. 하지만 미...",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980078.html",
+          "source_label": "인베스트조선"
+        },
+        {
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T07:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조1000억",
+          "title": "[더벨][K-DEX 2026] 우기홍 부회장 \"대한항공 무인기, 글로벌 경쟁력 보...",
+          "summary": "국민성장펀드 기금운용심의회는 지난달 26일 대한항공의 미래항공 모빌리티 플랫폼 구축 사업에 1조1000억원의 대출을 지원하기로 했다. 무인기 활용은 민간 분야로도 넓어지고 있다. 대한항공은 미국 방산 기업...",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612081336210840107115",
+          "source_label": "더벨"
+        },
+        {
+          "date": "2026-12-10",
+          "published_at": "2026-12-10T07:02:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "1조1000억",
+          "title": "대한항공, ‘피지컬 AI’로 무인기 사업 확장",
+          "summary": "금융위원회에 따르면 대한항공의 ‘미래항공 모빌리티 플랫폼 구축 사업’은 11월 26일 국민성장펀드 기금운용심의회에서 1조1000억 원 규모의 대출 지원을 승인받았다. 이 사업은 총 1조5189억 원을 투입해 AI 기반...",
+          "url": "https://weekly.donga.com/3/all/11/6495142/1",
+          "source_label": "동아일보"
         }
       ]
     },
@@ -5166,48 +5199,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-10",
-      "title": "[더벨]팍스톤, 'K-음료 수출기업' 금강B&F에 500억 투자 완료",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202609080934476360107783",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "[더벨][LP Radar] 한국성장금융, '문무' 투자로 K-콘텐츠 투자 방식 다변...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202609081016090040107486",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "유안타證 “증권주, 바닥은 왔지만 반등은 아직…5개사 목표가 줄하향”",
-      "url": "https://www.etoday.co.kr/news/view/2623804",
-      "source_label": "이투데이"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "한국벤처투자, 프랑스 투자은행과 맞손…한·불 공동출자 확대",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202609100933375880106525",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "한국벤처투자, 내부출신 부기관장 역할 대폭 강화",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202609081614140320103183",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "한국벤처투자, 내부출신 부대표 시대 열었다",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608280920597680106691",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-10",
-      "title": "04.[한은 통신보고서] \"서울 외곽·경기 집값 높은 오름세…금융불균형 누증\"",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4434273",
-      "source_label": "연합인포맥스"
-    },
     {
       "date": "2026-09-11",
       "title": "[K-금융 글로벌 전략 2026] [인도네시아] ‘몸집’ 대신 ‘발품’ 택한 ...",
@@ -5465,6 +5456,48 @@
       "title": "국성펀·국민연금 이어 우본까지…대형 VC에 LP 자금 중첩",
       "url": "https://dealsite.co.kr/articles/169632",
       "source_label": "딜인사이트"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "중앙일보 인수 ‘유력 후보’라는 글로벌세아… 업계 평가는 글쎄",
+      "url": "https://biz.chosun.com/stock/market_trend/2026/09/29/32C2RRCVX5BCVI2ZXDKS2THT3I/",
+      "source_label": "조선일보"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "주식 태웠는데, 주가 15% '뚝' 차게 식었다...'진짜' 밸류업의 조건은",
+      "url": "https://www.mt.co.kr/stock/2026/09/29/2026092818010061228",
+      "source_label": "머니투데이"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "“폐기율 25%를 6%로… AI 반품 검수 ‘리터놀’, 지식재산 스타트업 최...",
+      "url": "https://www.mk.co.kr/article/12163691",
+      "source_label": "매일경제"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "KVIC LP성장펀드 2차…해외진출 투자 GP에 300억",
+      "url": "https://dealsite.co.kr/articles/169834",
+      "source_label": "딜인사이트"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "[Invest]AI인프라 아니면 K-소비재…'검증된 자산'만 온기 도는 M&A 시장",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/09/29/2026092980150.html",
+      "source_label": "인베스트조선"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "[현장의 시각] 초과세수로 빚 갚는 대만, 쓸 곳부터 찾는 한국",
+      "url": "https://biz.chosun.com/opinion/leader_column/2026/09/30/TRZ2OKK6RNETVCFFGQZTJVJ2II/",
+      "source_label": "조선일보"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "‘위고비’ 노보홀딩스, 서울전선 투자자로 나서",
+      "url": "https://www.mk.co.kr/article/12164881",
+      "source_label": "매일경제"
     }
   ]
 }

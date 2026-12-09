@@ -1,30 +1,230 @@
 {
-  "generated_at": "2026-12-08T22:11:00.547420+00:00",
+  "generated_at": "2026-12-09T22:11:10.265389+00:00",
   "items": {
     "CD(91일)": {
-      "error": "HTTPSConnectionPool(host='ecos.bok.or.kr', port=443): Max retries exceeded with url: /api/StatisticSearch/6NN0C8NO6UC58JEGUUSH/json/kr/1/1000/817Y002/D/20260909/20261208/010502000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ecos.bok.or.kr', port=443) at 0x7387b04a4320>, 'Connection to ecos.bok.or.kr timed out. (connect timeout=20)'))",
+      "item_code": "010502000",
+      "latest_date": "2026-12-09",
+      "latest_value": 3.41,
+      "prev_day_date": "2026-12-08",
+      "vs_prev_day_bp": 0.0,
+      "prev_month_date": "2026-11-09",
+      "vs_prev_month_bp": 5.0,
+      "recent_series": [
+        {
+          "date": "2026-11-19",
+          "value": 3.38
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.39
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.39
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.39
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.39
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.4
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.4
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.4
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.4
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.42
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.41
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.41
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.41
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.41
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.41
+        }
+      ],
       "source": "ECOS"
     },
     "국고채(3년)": {
-      "error": "HTTPSConnectionPool(host='ecos.bok.or.kr', port=443): Max retries exceeded with url: /api/StatisticSearch/6NN0C8NO6UC58JEGUUSH/json/kr/1/1000/817Y002/D/20260909/20261208/010200000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ecos.bok.or.kr', port=443) at 0x7387b057c2f0>, 'Connection to ecos.bok.or.kr timed out. (connect timeout=20)'))",
+      "item_code": "010200000",
+      "latest_date": "2026-12-09",
+      "latest_value": 3.64,
+      "prev_day_date": "2026-12-08",
+      "vs_prev_day_bp": -4.2,
+      "prev_month_date": "2026-11-09",
+      "vs_prev_month_bp": 0.1,
+      "recent_series": [
+        {
+          "date": "2026-11-19",
+          "value": 3.716
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.642
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.623
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.64
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.583
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.622
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.685
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.674
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.693
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.739
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.766
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.741
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.704
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.682
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.64
+        }
+      ],
       "source": "ECOS"
     },
     "국고채(10년)": {
-      "error": "HTTPSConnectionPool(host='ecos.bok.or.kr', port=443): Max retries exceeded with url: /api/StatisticSearch/6NN0C8NO6UC58JEGUUSH/json/kr/1/1000/817Y002/D/20260909/20261208/010210000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ecos.bok.or.kr', port=443) at 0x7387b057cc80>, 'Connection to ecos.bok.or.kr timed out. (connect timeout=20)'))",
+      "item_code": "010210000",
+      "latest_date": "2026-12-09",
+      "latest_value": 3.776,
+      "prev_day_date": "2026-12-08",
+      "vs_prev_day_bp": -6.7,
+      "prev_month_date": "2026-11-09",
+      "vs_prev_month_bp": -8.7,
+      "recent_series": [
+        {
+          "date": "2026-11-19",
+          "value": 3.942
+        },
+        {
+          "date": "2026-11-20",
+          "value": 3.857
+        },
+        {
+          "date": "2026-11-23",
+          "value": 3.827
+        },
+        {
+          "date": "2026-11-24",
+          "value": 3.819
+        },
+        {
+          "date": "2026-11-25",
+          "value": 3.761
+        },
+        {
+          "date": "2026-11-26",
+          "value": 3.79
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.832
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.841
+        },
+        {
+          "date": "2026-12-01",
+          "value": 3.86
+        },
+        {
+          "date": "2026-12-02",
+          "value": 3.93
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.956
+        },
+        {
+          "date": "2026-12-04",
+          "value": 3.929
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.878
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.843
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.776
+        }
+      ],
       "source": "ECOS"
     },
     "미국채(2년)": {
-      "latest_date": "2026-12-07",
-      "latest_value": 4.79,
-      "prev_day_date": "2026-12-04",
-      "vs_prev_day_bp": 0.0,
+      "latest_date": "2026-12-08",
+      "latest_value": 4.83,
+      "prev_day_date": "2026-12-07",
+      "vs_prev_day_bp": 4.0,
       "prev_month_date": "2026-11-06",
-      "vs_prev_month_bp": 28.0,
+      "vs_prev_month_bp": 32.0,
       "recent_series": [
-        {
-          "date": "2026-11-16",
-          "value": 4.83
-        },
         {
           "date": "2026-11-17",
           "value": 4.8
@@ -80,6 +280,10 @@
         {
           "date": "2026-12-07",
           "value": 4.79
+        },
+        {
+          "date": "2026-12-08",
+          "value": 4.83
         }
       ],
       "source": "FRED",
@@ -87,17 +291,13 @@
       "error": null
     },
     "미국채(10년)": {
-      "latest_date": "2026-12-07",
+      "latest_date": "2026-12-08",
       "latest_value": 5.01,
-      "prev_day_date": "2026-12-04",
+      "prev_day_date": "2026-12-07",
       "vs_prev_day_bp": 0.0,
       "prev_month_date": "2026-11-06",
       "vs_prev_month_bp": 15.0,
       "recent_series": [
-        {
-          "date": "2026-11-16",
-          "value": 5.12
-        },
         {
           "date": "2026-11-17",
           "value": 5.1
@@ -152,6 +352,10 @@
         },
         {
           "date": "2026-12-07",
+          "value": 5.01
+        },
+        {
+          "date": "2026-12-08",
           "value": 5.01
         }
       ],
@@ -236,34 +440,14 @@
       "series_id": "DEXKOUS"
     },
     "WTI유가": {
-      "latest_date": "2026-12-01",
-      "latest_value": 86.72,
-      "prev_day_date": "2026-11-30",
-      "vs_prev_day": 3.95,
-      "prev_month_date": "2026-10-30",
-      "vs_prev_month": -20.84,
+      "latest_date": "2026-12-08",
+      "latest_value": 84.21,
+      "prev_day_date": "2026-12-07",
+      "vs_prev_day": 0.63,
+      "prev_month_date": "2026-11-06",
+      "vs_prev_month": -10.16,
       "delta_unit": "USD",
       "recent_series": [
-        {
-          "date": "2026-11-10",
-          "value": 89.62
-        },
-        {
-          "date": "2026-11-11",
-          "value": 89.62
-        },
-        {
-          "date": "2026-11-12",
-          "value": 92.3
-        },
-        {
-          "date": "2026-11-13",
-          "value": 91.96
-        },
-        {
-          "date": "2026-11-16",
-          "value": 89.24
-        },
         {
           "date": "2026-11-17",
           "value": 89.53
@@ -303,6 +487,26 @@
         {
           "date": "2026-12-01",
           "value": 86.72
+        },
+        {
+          "date": "2026-12-02",
+          "value": 87.39
+        },
+        {
+          "date": "2026-12-03",
+          "value": 84.71
+        },
+        {
+          "date": "2026-12-04",
+          "value": 85.15
+        },
+        {
+          "date": "2026-12-07",
+          "value": 83.58
+        },
+        {
+          "date": "2026-12-08",
+          "value": 84.21
         }
       ],
       "unit": "USD",
@@ -312,10 +516,18 @@
   },
   "policy_rates": {
     "한국 기준금리": {
-      "error": "HTTPSConnectionPool(host='ecos.bok.or.kr', port=443): Max retries exceeded with url: /api/StatisticSearch/6NN0C8NO6UC58JEGUUSH/json/kr/1/1000/722Y001/D/20251208/20261208/0101000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='ecos.bok.or.kr', port=443) at 0x7387b052b770>, 'Connection to ecos.bok.or.kr timed out. (connect timeout=20)'))"
+      "latest_date": "2026-12-07",
+      "latest_value": 3.25,
+      "last_change_date": "2026-11-26",
+      "last_change_from": 3.0,
+      "direction": "인상",
+      "next_meeting": null,
+      "last_meeting": "2026-11-26",
+      "meeting_direction": "인상",
+      "source": "ECOS"
     },
     "미국 기준금리": {
-      "latest_date": "2026-12-08",
+      "latest_date": "2026-12-09",
       "latest_value": 4.0,
       "last_change_date": "2026-09-17",
       "last_change_from": 3.75,
