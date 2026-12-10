@@ -1,28 +1,28 @@
 {
-  "run_at_utc": "2026-12-09T22:11:35.386290+00:00",
-  "run_at_kst": "2026-12-10 07:11:35 KST",
-  "fetched_total": 969,
-  "new_total": 237,
+  "run_at_utc": "2026-12-10T22:11:21.241893+00:00",
+  "run_at_kst": "2026-12-11 07:11:21 KST",
+  "fetched_total": 951,
+  "new_total": 243,
   "status": "ok",
   "exit_code": 0,
   "files": {
     "recent_briefing.json": {
       "valid": true,
-      "size": 535055,
+      "size": 551711,
       "error": null,
-      "generated_at": "2026-12-09T22:11:10.243783+00:00"
+      "generated_at": "2026-12-10T22:11:00.817574+00:00"
     },
     "rate_summary.json": {
       "valid": true,
-      "size": 11387,
+      "size": 11391,
       "error": null,
-      "generated_at": "2026-12-09T22:11:10.265389+00:00"
+      "generated_at": "2026-12-10T22:11:00.836974+00:00"
     },
     "fund_flow_summary.json": {
       "valid": true,
-      "size": 360221,
+      "size": 377461,
       "error": null,
-      "generated_at": "2026-12-09T22:11:17.873963+00:00"
+      "generated_at": "2026-12-10T22:11:06.644860+00:00"
     }
   }
 }

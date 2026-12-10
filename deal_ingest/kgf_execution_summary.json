@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:11:18.879303+00:00",
+  "generated_at": "2026-12-10T22:11:07.652909+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-09T22:11:18.879203+00:00",
+    "sheet_synced_at": "2026-12-10T22:11:07.652824+00:00",
     "approved_count": 44,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -1164,6 +1164,16 @@
           "status_label": "승인·확정",
           "url": "https://view.asiae.co.kr/article/2026112713392727358",
           "source": "아시아경제"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "해외 투자자, 한국 스타트업 투자 건수 줄이고 금액은 늘렸다",
+          "methods": [],
+          "amount": null,
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.hankyung.com/article/202612102317r",
+          "source": "한국경제"
         }
       ]
     },
@@ -3788,6 +3798,98 @@
           "status_label": "승인·확정",
           "url": "https://weekly.donga.com/3/all/11/6495142/1",
           "source": "동아일보"
+        }
+      ]
+    },
+    {
+      "company_name": "한다",
+      "sector": null,
+      "methods": [
+        "대출"
+      ],
+      "amount": "1조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-06-26",
+      "last_seen": "2026-12-10",
+      "timeline": [
+        {
+          "date": "2026-06-26",
+          "event": "국민성장펀드, 리가켐바이오·LIG D&A에 1조 투자한다",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.hankyung.com/article/202606269413i",
+          "source": "한국경제"
+        },
+        {
+          "date": "2026-12-10",
+          "event": "국민성장펀드, 해외 창업기업·광산에도 투자한다",
+          "methods": [
+            "대출"
+          ],
+          "amount": "15조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.hankyung.com/article/202612101305i",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "company_name": "메가",
+      "sector": null,
+      "methods": [
+        "대출",
+        "인프라투자"
+      ],
+      "amount": "15조",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "event": "국민성장펀드 ‘메가’→‘주력’ 프로젝트로… 3차에는 AI 보안·핵심광...",
+          "methods": [
+            "대출",
+            "인프라투자"
+          ],
+          "amount": "15조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/10/DO3U6WAHQVHO7KDEWJQA4IVCII/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "company_name": "강화",
+      "sector": null,
+      "methods": [
+        "대출",
+        "인프라투자"
+      ],
+      "amount": null,
+      "status_code": "review",
+      "status_label": "검토단계",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "event": "국민성장펀드, 내년 40조원으로 확대… 피지컬AI·로봇 투자 강화",
+          "methods": [
+            "대출",
+            "인프라투자"
+          ],
+          "amount": null,
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003053",
+          "source": "조선일보"
         }
       ]
     },
@@ -10536,28 +10638,6 @@
       ]
     },
     {
-      "company_name": "한다",
-      "sector": null,
-      "methods": [],
-      "amount": "1조",
-      "status_code": "committed",
-      "status_label": "승인·확정",
-      "first_seen": "2026-06-26",
-      "last_seen": "2026-06-26",
-      "timeline": [
-        {
-          "date": "2026-06-26",
-          "event": "국민성장펀드, 리가켐바이오·LIG D&A에 1조 투자한다",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://www.hankyung.com/article/202606269413i",
-          "source": "한국경제"
-        }
-      ]
-    },
-    {
       "company_name": "K방산·바이오",
       "sector": null,
       "methods": [],
@@ -11894,126 +11974,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-11-23",
-      "title": "CJ포디플렉스, 국민성장펀드만으론 역부족…민간투자 확보 난항",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/23/2026112380121.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "연말 인사시즌 앞둔 은행권, 국민성장펀드 막바지 실적 쌓기 분주",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/23/2026112380133.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "이재근號 KB금융 ‘출항ʼ…비은행 강화·생산적금융 ‘관건ʼ [이재근號...",
-      "url": "https://www.fntimes.com/html/view.php?ud=202611202241099886dd55077bc2_18",
-      "source": "한국금융신문"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "[Invest]1차 발행 안끝났는데…엘앤에프, 재차 대규모 CB 발행 검토",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/20/2026112080100.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "[Invest]8.9조 풀려도 회수 막힌 VC·IB…'기관 수급' 빠진 대통령 처방",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/22/2026112280038.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "[더벨][thebell Forum | PMI 포럼 2026] \"내년 출자 규모 확대\"…금융기관...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611191603141840109073",
-      "source": "더벨"
-    },
-    {
-      "date": "2026-11-23",
-      "title": "서학개미 하반기 68조 원 손실, SOXL 집중이 화근",
-      "url": "https://www.sedaily.com/article/20117601",
-      "source": "서울경제"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "[Invest]국민성장펀드 쏠림에…PEF 운용사들 \"은행 돈 받기가 하늘의 별...",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/23/2026112380130.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "권대영 떠나자 무주공산 KSTP…400억 모아놓고 공회전",
-      "url": "https://dealsite.co.kr/articles/173241",
-      "source": "딜인사이트"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "두산 16% 급등…장중 20% 넘게 올라 [종목NOW]",
-      "url": "https://www.fnnews.com/news/202611240912330760",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "“딥테크 기업가치 얼마죠?”…VC들, 전문 심사역 찾아나선다",
-      "url": "https://www.mk.co.kr/article/12216944",
-      "source": "매일경제"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "금융위, 국민성장펀드 연내 30조 공급 달성 전망…내년 40조원으로 확대",
-      "url": "https://www.newsis.com/view/NISX20261124_0003880976",
-      "source": "뉴시스"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "국민성장펀드 내년 40조원으로 확대…우주항공·양자도 지원 추진",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03142246645649000&mediaCodeNo=257",
-      "source": "이데일리"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "150조 정책금융 공급 목표치 초과 달성…국민성장펀드 40조로 확대",
-      "url": "https://biz.chosun.com/stock/finance/2026/11/24/EGT64YN2FJAL3NLQF7I7N23TOA/",
-      "source": "조선일보"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "국민성장펀드 내년 40조원으로 확대…우주항공·양자 지원 추진",
-      "url": "https://www.ajunews.com/view/20261124143128269",
-      "source": "아주경제"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "국민성장펀드 올해 30조원 달성 전망…내년 40조원으로 확대",
-      "url": "https://www.yna.co.kr/view/AKR20261124122800002?input=1195m",
-      "source": "연합뉴스"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "“내년 40조 쏟는다” 정부 반도체·AI 정조준",
-      "url": "https://magazine.hankyung.com/business/article/202611246883b",
-      "source": "한국경제"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "국민성장펀드 내년 40조원으로 확대…우주항공·양자 지원 추진",
-      "url": "https://www.etoday.co.kr/news/view/2652312",
-      "source": "이투데이"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "국민성장펀드 내년 40조원으로 확대…우주항공·양자 지원 추진",
-      "url": "https://biz.heraldcorp.com/article/10947663",
-      "source": "헤럴드경제"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "국민성장펀드 올해 30조원 달성 전망…내년엔 40조원으로 확대",
-      "url": "https://www.joongang.co.kr/article/25481519",
-      "source": "중앙일보"
-    },
-    {
       "date": "2026-11-24",
       "title": "딥테크 전문 심사역 채용 늘리는 VC",
       "url": "https://www.mk.co.kr/article/12217225",
@@ -12492,8 +12452,128 @@
       "title": "[Invest]정부·여당이 만든 이분법적 '룰'…자본시장이 정치화됐다",
       "url": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980078.html",
       "source": "인베스트조선"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드, 내년 40조 지원..피지컬 AI·로봇 프로젝트에 투자",
+      "url": "https://www.mt.co.kr/finance/2026/12/10/2026121009220696198",
+      "source": "머니투데이"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드 AI 산업 육성·미래차 투자 확대…'3차 주력프로젝트' 발...",
+      "url": "https://www.newsis.com/view/NISX20261210_0003903182",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드, 내년 40조원 공급…우주항공·양자산업까지 지원 확대",
+      "url": "https://www.newspim.com/news/view/20261210000329",
+      "source": "뉴스핌"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드, AI 보안·핵심광물·미래차 등 6대 분야 지원",
+      "url": "https://www.yna.co.kr/view/AKR20261210073000002?input=1195m",
+      "source": "연합뉴스"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드 내년 40조 투자…피지컬AI·로봇·AI보안 3차 프로젝트",
+      "url": "https://www.news1.kr/finance/general-finance/6382174",
+      "source": "뉴스1"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드 내년 40조원 공급…해외 창업기업·광산 투자도 검토",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02492806645677208&mediaCodeNo=257",
+      "source": "이데일리"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "출범 1년 국민성장펀드…내년 40조 공급·AI 보안 육성",
+      "url": "https://www.ajunews.com/view/20261210100605240",
+      "source": "아주경제"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "이억원 \"국민성장펀드 내년 40조원으로 확대⋯피지컬 AI 중점 지원\"",
+      "url": "https://www.etoday.co.kr/news/view/2659232",
+      "source": "이투데이"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "이억원 금융위원장 “국민성장펀드 내년 지원규모 40조…우주항공·양자...",
+      "url": "https://biz.heraldcorp.com/article/10965193",
+      "source": "헤럴드경제"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "이억원 금융위원장 “국민성장펀드 내년 지원 40조로 확대”",
+      "url": "https://biz.heraldcorp.com/article/10965414",
+      "source": "헤럴드경제"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드 1주년…서정진 \"내년엔 중소·중견 키워야\"(종합)",
+      "url": "https://www.news1.kr/finance/general-finance/6382497",
+      "source": "뉴스1"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "내년에 40조원 푸는 국민성장펀드…피지컬 AI·핵심광물 등 6대 분야 선...",
+      "url": "https://www.mk.co.kr/article/12230915",
+      "source": "매일경제"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "李정부 국민성장펀드, 내년 '반도체→로봇·피지컬 AI' 투자축 이동",
+      "url": "https://www.fnnews.com/news/202612101253143556",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드로 원펀드 판 키웠다… 에이티넘, VC 첫 ‘1조 펀드’ 결성",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/10/M3YN6XJBIJELXG2GSFV5QINRHM/",
+      "source": "조선일보"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드 내년 40조 공급…우주항공·양자산업도 지원",
+      "url": "https://dealsite.co.kr/articles/174442",
+      "source": "딜인사이트"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드 출범 1년⋯서정진 \"내년엔 중소ㆍ중견기업 지원 확대해야...",
+      "url": "https://www.etoday.co.kr/news/view/2659444",
+      "source": "이투데이"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "국민성장펀드 내년 40조로…피지컬 AI·핵심광물에 투자",
+      "url": "https://www.khan.co.kr/article/202612101749001",
+      "source": "경향신문"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "내년엔 피지컬 AI가 핵심… 국민성장펀드 40兆 투입한다",
+      "url": "https://www.fnnews.com/news/202612101828223079",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "국민성장펀드 출범 1년...외형 성장 넘어 '성과 입증' 과제",
+      "url": "https://www.newspim.com/news/view/20261210001102",
+      "source": "뉴스핌"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "[Invest]성과와 한계 교차한 국민성장펀드, 더 커지는 2년차에도 동력 유...",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080130.html",
+      "source": "인베스트조선"
     }
   ],
-  "matched_articles_this_run": 476,
+  "matched_articles_this_run": 499,
   "confirmed_deals_count": 16
 }
