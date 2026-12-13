@@ -1,96 +1,19 @@
 {
-  "generated_at": "2026-12-10T22:11:06.644860+00:00",
+  "generated_at": "2026-12-13T22:11:03.958944+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 764,
+  "total_policy_articles": 759,
   "matched_funds_count": 3,
-  "unmatched_count": 272,
+  "unmatched_count": 269,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-12",
-      "last_updated": "2026-12-11",
-      "event_count": 490,
+      "first_seen": "2026-09-15",
+      "last_updated": "2026-12-14",
+      "event_count": 488,
       "timeline": [
-        {
-          "date": "2026-09-12",
-          "published_at": "2026-09-12T06:03:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "다음주 금융당국 일정",
-          "summary": "(배포시) -국민성장펀드, 9월 기금운용심의회 개최 및 승인결과(배포시) △18일(금) -2026년 8월 외국인 증권투자 동향(06:00) -한국 금융정보분석원과 타지키스탄 국립은행 금융정보분석원간의 금융정보교환 협력...",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=01577686645579464&mediaCodeNo=257",
-          "source_label": "이데일리"
-        },
-        {
-          "date": "2026-09-12",
-          "published_at": "2026-09-12T08:02:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "[다음주 한국은행 및 금융위·금감원 일정]",
-          "summary": "(배포시) ※국민성장펀드, 9월 기금운용심의회 개최 및 승인결과(배포시) *9월 18일(금) ▲10:30 위원장 주간업무회의(정부서울청사) ▲10:30 부위원장 주간업무회의(정부서울청사) ※한국 금융정보분석원과...",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4434550",
-          "source_label": "연합인포맥스"
-        },
-        {
-          "date": "2026-09-12",
-          "published_at": "2026-09-12T17:00:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "이번주 국내 주요 금융일정(9.14~9.18)",
-          "summary": "금융위원회, 국민성장펀드, 9월 기금운용심의회 개최 및 승인결과(배포시) 금융감독원, 금융감독원, 금융소비자보호 성과 대국민 보고대회 개최(14시) 금융감독원,청소년에서 군 장병까지, 도박문제 예방·치유...",
-          "url": "https://www.newspim.com/news/view/20260911000945",
-          "source_label": "뉴스핌"
-        },
-        {
-          "date": "2026-09-13",
-          "published_at": "2026-09-13T15:58:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "150조",
-          "title": "'생산적 금융' 앞세운 이억원 1년…'부동산 절연'은 시험대",
-          "summary": "정부는 국민성장펀드 규모를 당초 150조원에서 200조원으로 확대했고 반도체·인공지능(AI)·바이오 등 첨단산업과 혁신기업에 대한 자금 공급을 늘리고 있다. 금융지주와 은행권에도 기업금융과 전략산업 투자 확대를...",
-          "url": "https://www.ajunews.com/view/20260913152117329",
-          "source_label": "아주경제"
-        },
-        {
-          "date": "2026-09-14",
-          "published_at": "2026-09-14T00:02:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "30억",
-          "title": "정성재 BNK벤처투자 대표, 부울경 혁신기업 스케일업 페달 [VC 2026 하반기...",
-          "summary": "BNK벤처투자 관계자는 \"퓨리오사AI는 국민성장펀드의 같은 라운드인 시리즈D에 30억 투자를 완료했다\"라며... 연계한 투자로 전략펀드로 집행한 케이스\"라고 말했다. ‘BNK부산 혁신 스케일업 벤처펀드’를 통해...",
-          "url": "https://www.fntimes.com/html/view.php?ud=202609120020482839dd55077bc2_18",
-          "source_label": "한국금융신문"
-        },
-        {
-          "date": "2026-09-14",
-          "published_at": "2026-09-14T07:30:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "3000억원",
-          "title": "SK바사, 국민성장펀드로 R&D 부담 줄어…흑자전환 정조준",
-          "summary": "SK바사, R&D 투자 비중 23.9%로 높아 SK바이오사이언스는 지난 5월 국민성장펀드를 통해 3000억원 규모의 장기·저리 정책자금 지원을 확정받았다. 지원 기간은 10년이며, 재원은 첨단전략산업기금 2500억원과 산업은행...",
-          "url": "https://news.bizwatch.co.kr/article/healthcare/2026/09/11/0029",
-          "source_label": "비즈워치"
-        },
-        {
-          "date": "2026-09-14",
-          "published_at": "2026-09-14T18:01:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "이억원號 1년 … 생산·포용금융 싹틔웠다",
-          "summary": "규모 국민성장펀드를 출범시켰고, 은행 등 금융기관이 부동산 담보 위주의 주택담보대출보다 기업대출에 집중하도록 유도했다. 첨단산업 이해를 위한 공부에 매진하는 한편 지방 전략산업에 대한 금융 지원을 위해...",
-          "url": "https://www.mk.co.kr/article/12152435",
-          "source_label": "매일경제"
-        },
         {
           "date": "2026-09-15",
           "published_at": "2026-09-15T00:00:00+00:00",
@@ -5403,6 +5326,61 @@
           "summary": "인프라투융자를 제외한 직접·간접투자, 저리대출 분야에서 목표를 넘겼다. 이달 추가 승인 가능성을... 금융지주들이 위험가중치 혜택을 받는 국민성장펀드 쪽 출자에 집중하면서 대부분 운용사(GP)가 결성 한도를 꽉 채워...",
           "url": "https://www.investchosun.com/site/data/html_dir/2026/12/10/2026121080130.html",
           "source_label": "인베스트조선"
+        },
+        {
+          "date": "2026-12-11",
+          "published_at": "2026-12-11T13:02:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "40조",
+          "title": "'정부·산은' 끌고 '민간' 밀고…40조 국민성장펀드, 금융권 비중 확대 ...",
+          "summary": "지원 방식별로는 저리대출이 10조6000억원으로 가장 많았으며 간접투자 9조7000억원, 인프라 투·융자... 올해 3월 국민성장펀드에 참여하는 금융기관의 출자·융자 업무에 대해 고의·중과실 등을 제외한 면책특례를...",
+          "url": "https://www.fntimes.com/html/view.php?ud=2026121017414287095e6e69892f_18",
+          "source_label": "한국금융신문"
+        },
+        {
+          "date": "2026-12-11",
+          "published_at": "2026-12-11T13:03:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "7307억원",
+          "title": "\"VC·PE 경계 허문다\"…타임폴리오캐피탈, 기업 성장 전 주기 투자",
+          "summary": "말까지 펀드 38개, 7307억원을 결성했다. 누적 투자액은 6137억원(193건)이다. 투자금 1105억원을 집행한 43건의... 타임폴리오캐피탈은 국민성장펀드 초장기기술투자펀드의 공동 운용사(Co-GP)로 선정됐다. 두 회사는...",
+          "url": "https://www.hankyung.com/article/202612102244r",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-11",
+          "published_at": "2026-12-11T18:08:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "32조4",
+          "title": "[사설] 출범 1년 국민성장펀드, 대기업·반도체 쏠림 바로잡아야",
+          "summary": "국민성장펀드는 지난 11월까지 개별 사업 44건 승인 등 모두 32조4천억원의 지원을 결정했다. 연간 목표인 30조원을 넘긴 규모다. 출범 초기부터 사업 발굴과 지원에 속도를 냈다는 뜻이다. 프로그램별로는 저리대출이...",
+          "url": "https://www.hani.co.kr/arti/opinion/editorial/1291669.html",
+          "source_label": "한겨레"
+        },
+        {
+          "date": "2026-12-13",
+          "published_at": "2026-12-13T09:00:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "300억원",
+          "title": "4대 금융 VC 수장 모두 재신임…벤처펀드 성장 속 안정에 방점",
+          "summary": "김 대표는 첫 블라인드 사모펀드(PEF) 결성에 이어 해외 기업 투자용 글로벌펀드(300억원), 국민성장펀드 블라인드 펀드 GP 등을 통해 성과를 낸 점을 인정받은 모양새다. 김 대표는 2023년부터 우리벤처파트너스를...",
+          "url": "https://www.mt.co.kr/future/2026/12/14/2026121016474672459",
+          "source_label": "머니투데이"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T04:00:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "300억원",
+          "title": "4대 금융 'VC 수장' 모두 재신임",
+          "summary": "김 대표는 첫 블라인드 PEF(사모펀드) 결성에 이어 해외기업 투자용 글로벌펀드(300억원), 국민성장펀드 블라인드 펀드 GP 등을 통해 성과를 낸 점을 인정받은 모양새다. 업계 관계자는 \"은행 등 주요 계열사에서...",
+          "url": "https://www.mt.co.kr/finance/2026/12/14/2026121319182766855",
+          "source_label": "머니투데이"
         }
       ]
     },
@@ -5452,36 +5430,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-12",
-      "title": "‘사업 키운 뒤 엑시트’ 창업가의 로망…완전히 손 떼기보다 함께 키워...",
-      "url": "https://www.joongang.co.kr/article/25461233",
-      "source_label": "중앙일보"
-    },
-    {
-      "date": "2026-09-13",
-      "title": "김성환 한투증권 사장 \"글로벌 금융사가 가장 일하고 싶은 파트너 될 것...",
-      "url": "https://www.newspim.com/news/view/20260912000018",
-      "source_label": "뉴스핌"
-    },
-    {
-      "date": "2026-09-14",
-      "title": "45년간 '자산 396배·매출 112배' 키운 김승연 한화 회장",
-      "url": "https://magazine.hankyung.com/business/article/202609077945b",
-      "source_label": "한국경제"
-    },
-    {
-      "date": "2026-09-14",
-      "title": "한국 자본으로 美 AI·테크 투자…미국 벤처 큰손들이 몰려왔다",
-      "url": "https://www.mk.co.kr/article/12152117",
-      "source_label": "매일경제"
-    },
-    {
-      "date": "2026-09-14",
-      "title": "연준 금리인상 기정사실화에…원화 채권시장도 ‘긴장감 고조’",
-      "url": "https://www.etoday.co.kr/news/view/2625379",
-      "source_label": "이투데이"
-    },
     {
       "date": "2026-09-15",
       "title": "산업은행, 영국 넥세온에 베팅…신규 주주로 합류",
@@ -5751,6 +5699,36 @@
       "title": "기보, 실리콘밸리 지점장 이종혁 신임 전무로 선임…\"북미 경험 이식\"",
       "url": "https://www.news1.kr/industry/sb-founded/6306934",
       "source_label": "뉴스1"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "10월 은행채 발행 이어지겠지만…\"9월보다 공급부담 완화 전망\"",
+      "url": "https://www.yna.co.kr/view/AKR20261001030400008?input=1195m",
+      "source_label": "연합뉴스"
+    },
+    {
+      "date": "2026-10-02",
+      "title": "SG PE, 정책자금 잇단 확보…'밸류업' 앞세워 블라인드펀드 결성 속도",
+      "url": "https://www.etoday.co.kr/news/view/2631222",
+      "source_label": "이투데이"
+    },
+    {
+      "date": "2026-10-04",
+      "title": "AI 의존도 커진 韓수출…해외자산은 충격 때 버팀목 될까",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4437716",
+      "source_label": "연합인포맥스"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "메리츠증권 \"증권사 3분기 순익 72% 급감…우려는 선반영\"",
+      "url": "https://www.yna.co.kr/view/AKR20261006027700008?input=1195m",
+      "source_label": "연합뉴스"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "스타트업 투자 10조 회복…AI 반도체·바이오 견인",
+      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=364173",
+      "source_label": "이데일리"
     }
   ]
 }
