@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-13T22:11:22.299747+00:00",
+  "generated_at": "2026-12-14T22:11:27.403502+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
     "금융위": {
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='www.fsc.go.kr', port=443): Max retries exceeded with url: /no010101 (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of proto"
+      "ok": true,
+      "count": 10,
+      "fetched": 10
     },
     "기재부": {
       "ok": true,
@@ -25,6 +26,24 @@
   },
   "releases": [
     {
+      "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내 - FIU, 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정",
+      "date": "2026-12-14",
+      "url": "https://www.fsc.go.kr/no010101/88365",
+      "agency": "금융위"
+    },
+    {
+      "title": "공정위원장, 경제협력개발기구(OECD) 경쟁위원회 부의장 2년 연속 선출",
+      "date": "2026-12-14",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48347",
+      "agency": "공정위"
+    },
+    {
+      "title": "마이스터건설㈜, 하도급대금 미지급행위 제재",
+      "date": "2026-12-14",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48346",
+      "agency": "공정위"
+    },
+    {
       "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
       "date": "2026-12-13",
       "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080223&menuNo=4010100",
@@ -37,16 +56,52 @@
       "agency": "기재부"
     },
     {
-      "title": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
+      "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.",
       "date": "2026-12-11",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080213&menuNo=4010100",
-      "agency": "기재부"
+      "url": "https://www.fsc.go.kr/no010101/88352",
+      "agency": "금융위"
     },
     {
       "title": "2026년 소비자중심경영(CCM) 지정확인서 수여 및 우수기업 포상",
       "date": "2026-12-11",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48340",
       "agency": "공정위"
+    },
+    {
+      "title": "대전환위 보도참고 > > 자본시장 대전환위원회 국회와의 소통 본격화 - 자본시장 대전환 방향에 대한 공감대 형성 및 국회와의 소통협업 의지 공유",
+      "date": "2026-12-10",
+      "url": "https://www.fsc.go.kr/no010101/88348",
+      "agency": "금융위"
+    },
+    {
+      "title": "주택공급 통합지원센터 개소‧민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
+      "date": "2026-12-10",
+      "url": "https://www.fsc.go.kr/no010101/88344",
+      "agency": "금융위"
+    },
+    {
+      "title": "전금업·온투업 등 중소 금융사가 최근 심화되는 침해위협에 효과적으로 대응토록 보안규율과 지원제도를 획기적으로 개선하겠습니다.",
+      "date": "2026-12-10",
+      "url": "https://www.fsc.go.kr/no010101/88342",
+      "agency": "금융위"
+    },
+    {
+      "title": "2026년 11월 가계대출 동향(잠정) 및 ｢가계부채 점검회의｣ 개최",
+      "date": "2026-12-10",
+      "url": "https://www.fsc.go.kr/no010101/88341",
+      "agency": "금융위"
+    },
+    {
+      "title": "대전환위 보도참고 > > 자본시장 대전환위원회 국제자문단(IAC) 위원 위촉 관련 정정드립니다.",
+      "date": "2026-12-10",
+      "url": "https://www.fsc.go.kr/no010101/88334",
+      "agency": "금융위"
+    },
+    {
+      "title": "사업보고서 등에 대한 조사·감리결과 조치 - 제22차 증권선물위원회(’26.12.9.) 조치 의결",
+      "date": "2026-12-10",
+      "url": "https://www.fsc.go.kr/no010101/88332",
+      "agency": "금융위"
     },
     {
       "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
@@ -91,6 +146,12 @@
       "agency": "공정위"
     },
     {
+      "title": "상장폐지 등 회피 목적의 부정거래행위에 대한 조치 - 제22차 증권선물위원회(12.9.) 의결",
+      "date": "2026-12-09",
+      "url": "https://www.fsc.go.kr/no010101/88331",
+      "agency": "금융위"
+    },
+    {
       "title": "KSP 업계 라운드 테이블 개최",
       "date": "2026-12-09",
       "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080190&menuNo=4010100",
@@ -100,6 +161,12 @@
       "title": "우리 청년 5명, 글로벌 기후 금융 무대에 진출",
       "date": "2026-12-09",
       "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080193&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "경제협력개발기구(OECD) 고위급 투자위원회의 참석 및 주요인사 면담",
+      "date": "2026-12-09",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080176&menuNo=4010100",
       "agency": "기재부"
     },
     {
@@ -133,16 +200,10 @@
       "agency": "공정위"
     },
     {
-      "title": "전동 모션데스크 7종 품질 비교정보 제공",
-      "date": "2026-12-07",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48318",
-      "agency": "공정위"
-    },
-    {
-      "title": "스포츠레저 업종 표준대리점계약서 제정",
-      "date": "2026-12-04",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48314",
-      "agency": "공정위"
+      "title": "국민성장펀드 출범 1주년을 맞아 1년간 성과를 점검하고, 2027년도 운용방향과 3차 주력 프로젝트를 논의하였습니다.",
+      "date": null,
+      "url": "https://www.fsc.go.kr/no010101/88337",
+      "agency": "금융위"
     }
   ]
 }

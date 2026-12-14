@@ -1,85 +1,19 @@
 {
-  "generated_at": "2026-12-13T22:11:03.958944+00:00",
+  "generated_at": "2026-12-14T22:11:14.173173+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 759,
+  "total_policy_articles": 763,
   "matched_funds_count": 3,
-  "unmatched_count": 269,
+  "unmatched_count": 270,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-15",
-      "last_updated": "2026-12-14",
-      "event_count": 488,
+      "first_seen": "2026-09-16",
+      "last_updated": "2026-12-15",
+      "event_count": 491,
       "timeline": [
-        {
-          "date": "2026-09-15",
-          "published_at": "2026-09-15T00:00:00+00:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "증권사들, 국민성장펀드 2차는 '조용히'…증시도 관심도 '시들'",
-          "summary": "",
-          "url": "https://www.investchosun.com/site/data/html_dir/2026/09/15/2026091580122.html",
-          "source_label": "인베스트조선"
-        },
-        {
-          "date": "2026-09-15",
-          "published_at": "2026-09-15T06:00:00+09:00",
-          "stage_code": "lp_commit",
-          "stage_label": "LP 출자 확정",
-          "amount": "1250조",
-          "title": "금융권 '생산적 금융' 총력전…5년간 1250조→1560조로 확대",
-          "summary": "앞서 금융위는 지난 3월 국민성장펀드와 공동으로 기업에 투자하거나 정책성펀드에 출자한 금융사에 대해... 신한금융은 올해 7월 말까지 기업대출 증가분 5조9000억원 가운데 4조7000억원을 생산적 금융 관련 대출로...",
-          "url": "https://www.mt.co.kr/finance/2026/09/15/2026091416364715014",
-          "source_label": "머니투데이"
-        },
-        {
-          "date": "2026-09-15",
-          "published_at": "2026-09-15T11:34:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "“국민성장펀드, LNG발전소 투자 배제해야…ESG 원칙 마련 필요”",
-          "summary": "/KBF 국민성장펀드는 정부가 AI·반도체 등 첨단전략산업과 관련 생태계에 대규모 자금을 공급하기 위해... 네덜란드 공무원연금(ABP), 뉴욕시 퇴직연금, 유럽투자은행(EIB) 등 해외 공적 연기금과 금융기관이 화석연료...",
-          "url": "https://futurechosun.com/?p=160253",
-          "source_label": "조선일보"
-        },
-        {
-          "date": "2026-09-15",
-          "published_at": "2026-09-15T14:02:00+09:00",
-          "stage_code": "size_confirmed",
-          "stage_label": "규모 확정",
-          "amount": "75조",
-          "title": "기후단체들 \"국민성장펀드, 화석연료 투자 배제한 ESG 원칙 제정해야”",
-          "summary": "국민성장펀드는 첨단전략산업기금 75조원과 국민·민간 금융권 자금을 결합해 올해 7월 총 200조원 규모로 확대 편성됐다. 제1차 메가 프로젝트 7건에는 반도체 클러스터에 전력과 열을 공급하기 위한 신규 LNG 발전소...",
-          "url": "https://www.etoday.co.kr/news/view/2625739",
-          "source_label": "이투데이"
-        },
-        {
-          "date": "2026-09-15",
-          "published_at": "2026-09-15T14:22:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "충북도 \"바이오 등 국민성장펀드 기업 발굴해 연계\"",
-          "summary": "충북도가 국민성장펀드를 활용한 첨단전략산업 육성에 나선다. 도는 15일 '충북 국민성장펀드 추진단' 회의를... 산업은행·중소기업은행·수출입은행 등 정책금융기관과 NH농협은행·신한은행·KB국민은행·기술보증기금 등...",
-          "url": "https://www.newsis.com/view/NISX20260915_0003790278",
-          "source_label": "뉴시스"
-        },
-        {
-          "date": "2026-09-15",
-          "published_at": "2026-09-15T17:10:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "국민성장펀드 지원 기업 발굴…충북도, 협의체 가동",
-          "summary": "국민성장펀드 금융지원 실무를 담당하는 산업은행은 국민성장펀드 지원 현황과 지원 전략을 설명했다. 펀드 저리 대출 승인을 받은 도내 반도체 기업 심텍의 사례 공유도 이어졌다. 펀드 활용을 희망하는 도내 중소기업의...",
-          "url": "https://www.news1.kr/local/sejong-chungbuk/6291465",
-          "source_label": "뉴스1"
-        },
         {
           "date": "2026-09-16",
           "published_at": "2026-09-16T00:00:00+00:00",
@@ -5381,6 +5315,105 @@
           "summary": "김 대표는 첫 블라인드 PEF(사모펀드) 결성에 이어 해외기업 투자용 글로벌펀드(300억원), 국민성장펀드 블라인드 펀드 GP 등을 통해 성과를 낸 점을 인정받은 모양새다. 업계 관계자는 \"은행 등 주요 계열사에서...",
           "url": "https://www.mt.co.kr/finance/2026/12/14/2026121319182766855",
           "source_label": "머니투데이"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T08:26:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "[기자수첩] 숫자에 취한 국민성장펀드",
+          "summary": "국민성장펀드 GP들이 펀드를 만드는 동안 다른 한쪽에선 모태펀드 GP에 선정되고도 민간 출자자(LP)를... 지난 10월 중순에야 운용사가 선정된 탓에 연말을 앞두고 기관 LP들의 출자 여력이 바닥난 상태에서 자금 모집에...",
+          "url": "https://dealsite.co.kr/articles/174487",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T10:32:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "800억",
+          "title": "[더벨][피지티 IPO] 증설 800억 조달 밑그림…고객사·정책금융 '분산'",
+          "summary": "국민성장펀드 첨단전략산업기금은 국가첨단전략산업에 속한 기업의 신규 시설투자를 지원한다. 피지티가 속한 이차전지 소재 업종이 여기에 포함된다. 아울러 비수도권 기업은 우대를 받는다. 피지티는 이와...",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111719430080101447",
+          "source_label": "더벨"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T11:24:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "우리금융, 생산적·포용금융 올해 목표 149% 달성",
+          "summary": "투자 부문을 살펴보면 국민성장펀드와 연계해 신안우이 해상풍력 발전사업, 삼성전자 평택 반도체... 또한 은행·증권·보험 등 계열사가 함께 자금을 출자하는 그룹 공동펀드 투자를 활성화할 예정이다. 포용금융은...",
+          "url": "https://view.asiae.co.kr/article/2026121410095415446",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T13:32:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "8조",
+          "title": "우리금융, 올해 생산적·포용금융 37.8조 공급…연간 목표 149%",
+          "summary": "투자 부문에서는 국민성장펀드와 연계해 신안우이 해상풍력 발전사업, 삼성전자 평택 반도체 생산시설... 이미 결성한 생산적 금융 펀드의 투자 여력도 적극 활용해 우량 투자처 발굴과 자금 집행에 속도를 낼...",
+          "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367486",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T14:28:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "우리금융, 내년 지역·중소기업 지원 확대…생산적 금융 실물경제 연결",
+          "summary": "기존에 결성한 생산적 금융 펀드의 투자 여력도 활용해 우량 투자처를 발굴하고 자금 집행에 속도를 낼... 올해 생산적 금융은 첨단산업과 기업의 설비 투자 등에 집중됐다. 우리금융은 국민성장펀드와 연계해 신안우이...",
+          "url": "https://www.g-enews.com/view.php?ud=202612141114446059cd0bfacc1c_1",
+          "source_label": "글로벌이코노믹"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T15:30:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "글로벌 큰손, K딥테크에 뭉칫돈",
+          "summary": "국민성장펀드의 직접투자를 받은 리벨리온과 퓨리오사AI, 업스테이지 등 3개 기업이 올해 유치한... 해외 투자자가 단독으로 자금을 집행하기보다 여러 투자자와 함께 대형 라운드에 참여하는 경향이 강해진 결과다....",
+          "url": "https://www.hankyung.com/article/2026121478661",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T15:33:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "8조",
+          "title": "우리금융, 올해 생산적·포용금융 37.8조 공급…\"年 목표 149% 달성\"",
+          "summary": "투자 부문에서는 국민성장펀드와 연계해 신안우이 해상풍력 발전사업, 삼성전자 평택 반도체 생산시설... 이미 결성한 생산적 금융 펀드의 투자 여력도 적극 활용해 우량 투자처 발굴과 자금 집행에 속도를 낼...",
+          "url": "https://www.mt.co.kr/finance/2026/12/15/2026121414461672712",
+          "source_label": "머니투데이"
+        },
+        {
+          "date": "2026-12-14",
+          "published_at": "2026-12-14T16:49:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "8조",
+          "title": "우리금융, 생산적·포용금융 올해 37.8조 공급…임종룡 회장 “실질적 ...",
+          "summary": "이미 결성한 생산적 금융 펀드의 투자 여력도 적극 활용해 우량 투자처 발굴과 자금 집행에 속도를 낼... 우리금융은 이 기업이 보유한 글로벌 상영기술과 미래 성장 가능성에 주목해 국민성장펀드 투자를 선제적으로...",
+          "url": "https://biz.heraldcorp.com/article/10969058",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-15",
+          "published_at": "2026-12-15T07:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조1000억",
+          "title": "[더벨][대한항공 부산 항공우주 대전환] 체계사업 키운 항공우주, 숙제...",
+          "summary": "국민성장펀드 기금운용심의회는 지난달 26일 대한항공의 미래항공 모빌리티 플랫폼 구축 사업에 1조1000억원 규모의 대출을 지원하기로 했다. 부천에서는 연구시설 부지 확보도 진행하고 있다. 대한항공은 부천...",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612102318113680101878",
+          "source_label": "더벨"
         }
       ]
     },
@@ -5430,18 +5463,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-15",
-      "title": "산업은행, 영국 넥세온에 베팅…신규 주주로 합류",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202609020726575860106618",
-      "source_label": "더벨"
-    },
-    {
-      "date": "2026-09-15",
-      "title": "산업은행, 4월 이후 매달 자본금 확충…1.1조 조달",
-      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202609011444328680101018",
-      "source_label": "더벨"
-    },
     {
       "date": "2026-09-16",
       "title": "[코인 품는 증권사]①여의도·코인판 '짝짓기'…'남은 빗썸' 누구 품에",
@@ -5729,6 +5750,18 @@
       "title": "스타트업 투자 10조 회복…AI 반도체·바이오 견인",
       "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=364173",
       "source_label": "이데일리"
+    },
+    {
+      "date": "2026-10-06",
+      "title": "\"中企 '후계자 부재' 리스크\"…기보, '한국형 M&A거래소' 정책 연구 돌입",
+      "url": "https://www.news1.kr/industry/general-industry/6311263",
+      "source_label": "뉴스1"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "정치권으로 간 한진그룹 현안…3개의 키워드는 'LCC·산은·경영권'",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/10/07/2026100780142.html",
+      "source_label": "인베스트조선"
     }
   ]
 }
