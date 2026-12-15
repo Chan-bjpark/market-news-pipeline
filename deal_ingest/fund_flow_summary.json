@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T22:11:14.173173+00:00",
+  "generated_at": "2026-12-15T22:11:18.266531+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 763,
+  "total_policy_articles": 767,
   "matched_funds_count": 3,
   "unmatched_count": 270,
   "funds": [
@@ -10,32 +10,10 @@
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-16",
-      "last_updated": "2026-12-15",
-      "event_count": 491,
+      "first_seen": "2026-09-17",
+      "last_updated": "2026-12-16",
+      "event_count": 493,
       "timeline": [
-        {
-          "date": "2026-09-16",
-          "published_at": "2026-09-16T00:00:00+00:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "증권사들, 국민성장펀드 2차는 '조용히'…증시도 관심도 '시들'",
-          "summary": "",
-          "url": "https://www.investchosun.com/site/data/html_dir/2026/09/16/2026091680125.html",
-          "source_label": "인베스트조선"
-        },
-        {
-          "date": "2026-09-16",
-          "published_at": "2026-09-16T07:02:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "9조",
-          "title": "박상진號 산업은행 1년, 성장산업 17.9조 지원·한계사업 1.38조 재편 ‘...",
-          "summary": "국민성장펀드는 승인액을 실제 투자와 대출 집행으로 얼마나 빠르게 연결하느냐가 관건이고, 대산·여수에 이어 울산 등 추가 석유화학 사업재편을 성사시켜야 한다. HMM도 대표적인 미완 과제다. 박 회장은 지난 2월...",
-          "url": "https://www.fntimes.com/html/view.php?ud=2026091516200799865e6e69892f_18",
-          "source_label": "한국금융신문"
-        },
         {
           "date": "2026-09-17",
           "published_at": "2026-09-17T05:00:00+09:00",
@@ -5414,17 +5392,61 @@
           "summary": "국민성장펀드 기금운용심의회는 지난달 26일 대한항공의 미래항공 모빌리티 플랫폼 구축 사업에 1조1000억원 규모의 대출을 지원하기로 했다. 부천에서는 연구시설 부지 확보도 진행하고 있다. 대한항공은 부천...",
           "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612102318113680101878",
           "source_label": "더벨"
+        },
+        {
+          "date": "2026-12-15",
+          "published_at": "2026-12-15T08:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "10조",
+          "title": "[국민성장펀드] 10조원 증액에도 저리대출 동결…중기 몫 확대 과제",
+          "summary": "이 가운데 저리대출은 신규 설비투자와 장비 구매, 연구개발(R&D) 자금을 국고채 금리 수준으로 공급해 기업의 금융비용을 직접 낮춰주는 핵심 수단이다. 구체적으로 내년도 부문별 공급 목표를 보면 직접투자는 올해...",
+          "url": "https://dealsite.co.kr/articles/174570",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-15",
+          "published_at": "2026-12-15T11:03:00+09:00",
+          "stage_code": "gp_open",
+          "stage_label": "GP 모집",
+          "amount": "10조",
+          "title": "VC \"내년 AI 투자 성숙해질 것\"…로보틱스, 바이오, 보안 등으로 확산 예...",
+          "summary": "(10조원) △저리대출(10조원) 등으로 나뉜다. VC 업계의 이목이 집중된 분야는 민간 전문 운용사의 선구안을 활용해 펀드를 조성하는 ‘간접투자’ 부문이다. 국민성장펀드 위탁운용사(GP)로 선정되면 민간 출자자(LP)...",
+          "url": "https://www.hankyung.com/article/202612114712r",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-15",
+          "published_at": "2026-12-15T17:14:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "정책자금 쏟아진 한 해…국민성장펀드發 투자 지형 재편",
+          "summary": "관련 업계 한 관계자는 \"아무리 유리한 출자 조건을 내걸더라도 운용사들이 수익을 내지 못하면 민간 투자자들의 재출자를 기대하기 어렵다\"며 \"자금 공급에 치중된 정책 방향을 기업공개(IPO)와 인수합병(M&A) 등...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04247606645678848&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-16",
+          "published_at": "2026-12-16T07:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "[국민성장펀드] 공급목표 상향에 기금채도 확대…산은, 추가 출연 변수...",
+          "summary": "정부가 원리금 상환을 보증하는 기금채를 발행해 국고채에 준하는 낮은 금리로 자금을 조달하고 이를 첨단산업 관련 기업에 대한 투자와 대출 등에 활용한다. 기존 은행계정에 적용되는 건전성 규제의 제약을 덜...",
+          "url": "https://dealsite.co.kr/articles/174654",
+          "source_label": "딜인사이트"
         }
       ]
     },
     {
       "fund_name": "성장사다리펀드",
-      "current_stage_code": "gp_open",
-      "current_stage_label": "GP 모집",
-      "next_expected_event": "뷰티콘테스트 / GP 심사",
+      "current_stage_code": "gp_selected",
+      "current_stage_label": "운용사 선정",
+      "next_expected_event": "펀드 결성 완료",
       "first_seen": "2026-11-11",
-      "last_updated": "2026-11-11",
-      "event_count": 1,
+      "last_updated": "2026-12-15",
+      "event_count": 3,
       "timeline": [
         {
           "date": "2026-11-11",
@@ -5436,6 +5458,28 @@
           "summary": "위탁운용사(GP) 1곳을 선정할 계획이다. 11일 한국벤처투자는 2026년 11월 모태펀드 특허계정 수시 출자사업... 모태펀드가 62억5000만원, 공동 출자자인 성장사다리펀드2가 187억5000만원을 각각 출자한다. 두 기관의 출자금...",
           "url": "https://dealsite.co.kr/articles/172594",
           "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-15",
+          "published_at": "2026-12-15T22:10:38.499708+00:00",
+          "stage_code": "gp_selected",
+          "stage_label": "운용사 선정",
+          "amount": null,
+          "title": "킹고투자-신한캐피탈, 성장사다리펀드2 딥테크 GP 선정",
+          "summary": "",
+          "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202612141745335040107090",
+          "source_label": "더벨"
+        },
+        {
+          "date": "2026-12-15",
+          "published_at": "2026-12-15T22:10:38.499766+00:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "신한캐피탈·에이온인베, 성장사다리펀드2 GP 반납",
+          "summary": "",
+          "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202611110949177520106411",
+          "source_label": "더벨"
         }
       ]
     },
@@ -5463,18 +5507,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-16",
-      "title": "[코인 품는 증권사]①여의도·코인판 '짝짓기'…'남은 빗썸' 누구 품에",
-      "url": "https://www.news1.kr/finance/general-stock/6291671",
-      "source_label": "뉴스1"
-    },
-    {
-      "date": "2026-09-16",
-      "title": "드론·로봇도 농식품펀드 투자처…농금원, “1차산업 한정은 오해”",
-      "url": "https://dealsite.co.kr/articles/169103",
-      "source_label": "딜인사이트"
-    },
     {
       "date": "2026-09-18",
       "title": "[K-금융 글로벌 전략 2026] [인도네시아] 부실 털어낸 KB뱅크, 이제 '진짜...",
@@ -5762,6 +5794,18 @@
       "title": "정치권으로 간 한진그룹 현안…3개의 키워드는 'LCC·산은·경영권'",
       "url": "https://www.investchosun.com/site/data/html_dir/2026/10/07/2026100780142.html",
       "source_label": "인베스트조선"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "홈플러스, 희망퇴직 들어가는데…대주주 MBK 김병주는 국감 ‘불출석’",
+      "url": "https://www.hani.co.kr/arti/economy/marketing/1281298.html",
+      "source_label": "한겨레"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "'기업회생' JTBC 재승인 판 다시 짠다…방미통위, 6개월 내 새 사업계획...",
+      "url": "https://www.newsis.com/view/NISX20261007_0003817797",
+      "source_label": "뉴시스"
     }
   ]
 }

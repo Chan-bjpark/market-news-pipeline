@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:11:15.505599+00:00",
+  "generated_at": "2026-12-15T22:11:19.171236+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-14T22:11:15.505506+00:00",
+    "sheet_synced_at": "2026-12-15T22:11:19.171152+00:00",
     "approved_count": 44,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -3804,6 +3804,70 @@
   ],
   "news_discovered": [
     {
+      "company_name": "지형",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "5조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-15",
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "event": "AI만 봤었는데..넘치는 돈에 투자지형 바뀐다",
+          "methods": [],
+          "amount": "5조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04116406645676224&mediaCodeNo=257",
+          "source": "이데일리"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "정책자금 쏟아진 한 해…국민성장펀드發 투자 지형 재편",
+          "methods": [
+            "출자"
+          ],
+          "amount": null,
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04247606645678848&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
+    {
+      "company_name": "성숙해질",
+      "sector": null,
+      "methods": [
+        "출자",
+        "대출"
+      ],
+      "amount": "10조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "timeline": [
+        {
+          "date": "2026-12-15",
+          "event": "VC \"내년 AI 투자 성숙해질 것\"…로보틱스, 바이오, 보안 등으로 확산 예...",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": "10조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.hankyung.com/article/202612114712r",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
       "company_name": "우리금융",
       "sector": null,
       "methods": [
@@ -4321,28 +4385,6 @@
           "status_code": "review",
           "status_label": "검토단계",
           "url": "https://www.edaily.co.kr/News/Read?newsId=03949126645676224&mediaCodeNo=257",
-          "source": "이데일리"
-        }
-      ]
-    },
-    {
-      "company_name": "지형",
-      "sector": null,
-      "methods": [],
-      "amount": "5조",
-      "status_code": "committed",
-      "status_label": "승인·확정",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "timeline": [
-        {
-          "date": "2026-12-07",
-          "event": "AI만 봤었는데..넘치는 돈에 투자지형 바뀐다",
-          "methods": [],
-          "amount": "5조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04116406645676224&mediaCodeNo=257",
           "source": "이데일리"
         }
       ]
@@ -12114,18 +12156,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-11-25",
-      "title": "국민성장펀드 위탁운용사, 연말 출범 ‘준비 끝’",
-      "url": "https://biz.heraldcorp.com/article/10948831",
-      "source": "헤럴드경제"
-    },
-    {
-      "date": "2026-11-26",
-      "title": "[통상전쟁 2라운드] 석화 구조조정도 직격…메가특구·첨단산업 지원 불...",
-      "url": "https://www.ajunews.com/view/20261126154555915",
-      "source": "아주경제"
-    },
-    {
       "date": "2026-11-27",
       "title": "[Invest]연말 인사시즌 앞둔 은행권, 국민성장펀드 막바지 실적 쌓기 분...",
       "url": "https://www.investchosun.com/site/data/html_dir/2026/11/26/2026112680206.html",
@@ -12712,8 +12742,20 @@
       "title": "[더벨][대한항공 부산 항공우주 대전환] 체계사업 키운 항공우주, 숙제...",
       "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612102318113680101878",
       "source": "더벨"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "[국민성장펀드] 10조원 증액에도 저리대출 동결…중기 몫 확대 과제",
+      "url": "https://dealsite.co.kr/articles/174570",
+      "source": "딜인사이트"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "[국민성장펀드] 공급목표 상향에 기금채도 확대…산은, 추가 출연 변수...",
+      "url": "https://dealsite.co.kr/articles/174654",
+      "source": "딜인사이트"
     }
   ],
-  "matched_articles_this_run": 500,
+  "matched_articles_this_run": 502,
   "confirmed_deals_count": 16
 }
