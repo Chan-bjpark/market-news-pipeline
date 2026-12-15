@@ -159,6 +159,40 @@ def dedupe_stories(arts):
 
 
 # ---------- 섹션 빌더 ----------
+# 중앙은행 통화정책 결정회의 공식 일정 — 차기 회의일 자동표기용(수집 json의 next_meeting이 비어도 보강).
+# 한국: 한국은행 금통위 '통화정책방향 결정회의'(2027 8회, 금융안정회의는 제외).
+# 미국: 연준 FOMC 결정일(2일 회의의 둘째 날, 2027).
+# 출처: 한국은행 금통위 일정 / federalreserve.gov FOMC 캘린더. 연 1회(연말) 갱신 필요.
+BOK_MPB_MEETINGS = ["2027-01-14", "2027-02-25", "2027-04-09", "2027-05-27",
+                    "2027-07-15", "2027-08-26", "2027-10-15", "2027-11-25"]
+FOMC_MEETINGS = ["2027-01-27", "2027-03-17", "2027-04-28", "2027-06-09",
+                 "2027-07-28", "2027-09-15", "2027-10-27", "2027-11-17"]
+_RATE_SCHED = {"한국": BOK_MPB_MEETINGS, "미국": FOMC_MEETINGS}
+
+
+def _next_meeting_date(label):
+    """오늘(KST) 이후 가장 가까운 결정회의일(YYYY-MM-DD). 없으면 None."""
+    t = TODAY.isoformat()
+    for dt in _RATE_SCHED.get(label, []):
+        if dt >= t:
+            return dt
+    return None
+
+
+def _future_meetings(label):
+    """오늘(KST) 이후 남은 결정회의 수."""
+    t = TODAY.isoformat()
+    return sum(1 for dt in _RATE_SCHED.get(label, []) if dt >= t)
+
+
+def _schedule_warning():
+    """일정표가 곧 소진되면(남은 회의 최소 2회 이하) 갱신 필요 경고 1줄. 아니면 빈 문자열."""
+    remaining = min(_future_meetings("한국"), _future_meetings("미국"))
+    if remaining <= 2:
+        return "_⚠️ 중앙은행 결정회의 일정이 곧 소진됩니다 — 내년 일정 갱신 필요(slack_briefing.py)_"
+    return ""
+
+
 def sec_rates(rate):
     items = rate.get("items", {}) or {}
     mkt = rate.get("market", {}) or {}
@@ -193,8 +227,12 @@ def sec_rates(rate):
         if val is None:
             L.append(f"• {label} 기준금리: _미확보_"); continue
         dir_ = d.get("meeting_direction") or d.get("direction", "")
+        nm = d.get("next_meeting") or _next_meeting_date(label) or "미정"
         L.append(f"• {label} 기준금리: {val}% on {d.get('last_meeting','')} "
-                 f"({dir_}, 다음 {d.get('next_meeting','')})".replace("%%", "%"))
+                 f"({dir_}, 다음 {nm})".replace("%%", "%"))
+    warn = _schedule_warning()
+    if warn:
+        L.append(warn)
     L.append("")
     L.append("출처: <https://ecos.bok.or.kr/|한국은행 ECOS> / <https://fred.stlouisfed.org/|FRED>")
     return "\n".join(L)
