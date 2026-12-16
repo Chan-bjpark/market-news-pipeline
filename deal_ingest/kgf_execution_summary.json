@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:11:19.171236+00:00",
+  "generated_at": "2026-12-16T22:11:12.532301+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-15T22:11:19.171152+00:00",
+    "sheet_synced_at": "2026-12-16T22:11:12.532216+00:00",
     "approved_count": 44,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -3804,6 +3804,161 @@
   ],
   "news_discovered": [
     {
+      "company_name": "유치",
+      "sector": null,
+      "methods": [
+        "대출",
+        "출자"
+      ],
+      "amount": "200억",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-06-26",
+      "last_seen": "2026-12-16",
+      "timeline": [
+        {
+          "date": "2026-06-26",
+          "event": "국민성장펀드 200억 투자 유치…심텍 8%↑[특징주]",
+          "methods": [
+            "대출"
+          ],
+          "amount": "200억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.edaily.co.kr/news/newspath.asp?newsid=03076646645485656",
+          "source": "이데일리"
+        },
+        {
+          "date": "2026-06-27",
+          "event": "5000억 투자 유치 리가켐, 후보물질 자체 개발에 도전",
+          "methods": [],
+          "amount": "5000억",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.sedaily.com/article/20060594",
+          "source": "서울경제"
+        },
+        {
+          "date": "2026-07-30",
+          "event": "CJ 4D플렉스, 국민성장펀드 투자 유치 추진… 오너가 지분가치 재조명",
+          "methods": [
+            "출자"
+          ],
+          "amount": null,
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.mt.co.kr/stock/2026/07/30/2026073010241686874",
+          "source": "머니투데이"
+        },
+        {
+          "date": "2026-09-23",
+          "event": "[단독] 베슬AI, 2000억 투자유치 추진",
+          "methods": [],
+          "amount": "2000억",
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.hankyung.com/article/2026092339641",
+          "source": "한국경제"
+        },
+        {
+          "date": "2026-10-14",
+          "event": "김지원 대표 “韓스타트업 글로벌 투자유치 늘리려면…국내 VC, 해외사업...",
+          "methods": [],
+          "amount": "20조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.sedaily.com/article/20101677",
+          "source": "서울경제"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "[Invest]CJ포디플렉스, 1750억 투자유치…당초 목표比 450억 줄어",
+          "methods": [],
+          "amount": "1750억원",
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680180.html",
+          "source": "인베스트조선"
+        }
+      ]
+    },
+    {
+      "company_name": "관리",
+      "sector": null,
+      "methods": [
+        "대출"
+      ],
+      "amount": null,
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "event": "[국민성장펀드] 산은, 자금 공급 넘어 투자관리…지원확대·리스크관리...",
+          "methods": [
+            "대출"
+          ],
+          "amount": null,
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://dealsite.co.kr/articles/174709",
+          "source": "딜인사이트"
+        }
+      ]
+    },
+    {
+      "company_name": "금은",
+      "sector": null,
+      "methods": [],
+      "amount": "4400억원",
+      "status_code": "review",
+      "status_label": "검토단계",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "event": "\"투자금은 넘치지만…회수 단계 접어드는 2030년 전후가 VC 시장 분수령...",
+          "methods": [],
+          "amount": "4400억원",
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.hankyung.com/article/2026121627841",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "company_name": "코스닥펀드",
+      "sector": null,
+      "methods": [
+        "출자",
+        "대출"
+      ],
+      "amount": "10조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "timeline": [
+        {
+          "date": "2026-12-16",
+          "event": "국민성장펀드 넘어 '코스닥펀드'…K딥테크 불씨를 키워라",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": "10조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.hankyung.com/article/2026121627801",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
       "company_name": "지형",
       "sector": null,
       "methods": [
@@ -6870,75 +7025,6 @@
           "status_label": "승인·확정",
           "url": "https://www.hani.co.kr/arti/economy/finance/1282306.html",
           "source": "한겨레"
-        }
-      ]
-    },
-    {
-      "company_name": "유치",
-      "sector": null,
-      "methods": [
-        "대출",
-        "출자"
-      ],
-      "amount": "200억",
-      "status_code": "committed",
-      "status_label": "승인·확정",
-      "first_seen": "2026-06-26",
-      "last_seen": "2026-10-14",
-      "timeline": [
-        {
-          "date": "2026-06-26",
-          "event": "국민성장펀드 200억 투자 유치…심텍 8%↑[특징주]",
-          "methods": [
-            "대출"
-          ],
-          "amount": "200억",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://www.edaily.co.kr/news/newspath.asp?newsid=03076646645485656",
-          "source": "이데일리"
-        },
-        {
-          "date": "2026-06-27",
-          "event": "5000억 투자 유치 리가켐, 후보물질 자체 개발에 도전",
-          "methods": [],
-          "amount": "5000억",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.sedaily.com/article/20060594",
-          "source": "서울경제"
-        },
-        {
-          "date": "2026-07-30",
-          "event": "CJ 4D플렉스, 국민성장펀드 투자 유치 추진… 오너가 지분가치 재조명",
-          "methods": [
-            "출자"
-          ],
-          "amount": null,
-          "status_code": "review",
-          "status_label": "검토단계",
-          "url": "https://www.mt.co.kr/stock/2026/07/30/2026073010241686874",
-          "source": "머니투데이"
-        },
-        {
-          "date": "2026-09-23",
-          "event": "[단독] 베슬AI, 2000억 투자유치 추진",
-          "methods": [],
-          "amount": "2000억",
-          "status_code": "review",
-          "status_label": "검토단계",
-          "url": "https://www.hankyung.com/article/2026092339641",
-          "source": "한국경제"
-        },
-        {
-          "date": "2026-10-14",
-          "event": "김지원 대표 “韓스타트업 글로벌 투자유치 늘리려면…국내 VC, 해외사업...",
-          "methods": [],
-          "amount": "20조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.sedaily.com/article/20101677",
-          "source": "서울경제"
         }
       ]
     },
@@ -12157,12 +12243,6 @@
   "candidates": [
     {
       "date": "2026-11-27",
-      "title": "[Invest]연말 인사시즌 앞둔 은행권, 국민성장펀드 막바지 실적 쌓기 분...",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/11/26/2026112680206.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-11-27",
       "title": "15년짜리 초장기펀드에 '2년짜리 투자 압박'…보수 구조 논란",
       "url": "https://www.hankyung.com/article/202611262253r",
       "source": "한국경제"
@@ -12754,8 +12834,14 @@
       "title": "[국민성장펀드] 공급목표 상향에 기금채도 확대…산은, 추가 출연 변수...",
       "url": "https://dealsite.co.kr/articles/174654",
       "source": "딜인사이트"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "[Invest]\"삼성보다 이랜드가 편해요\"…돈 안써본 대기업이 피곤한 금융사...",
+      "url": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680106.html",
+      "source": "인베스트조선"
     }
   ],
-  "matched_articles_this_run": 502,
+  "matched_articles_this_run": 474,
   "confirmed_deals_count": 16
 }
