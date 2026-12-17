@@ -1,52 +1,19 @@
 {
-  "generated_at": "2026-12-16T22:11:11.688271+00:00",
+  "generated_at": "2026-12-17T22:11:11.159032+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 752,
+  "total_policy_articles": 778,
   "matched_funds_count": 3,
-  "unmatched_count": 283,
+  "unmatched_count": 290,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-18",
-      "last_updated": "2026-12-17",
-      "event_count": 465,
+      "first_seen": "2026-09-21",
+      "last_updated": "2026-12-18",
+      "event_count": 484,
       "timeline": [
-        {
-          "date": "2026-09-18",
-          "published_at": "2026-09-18T08:00:00+09:00",
-          "stage_code": "gp_open",
-          "stage_label": "GP 모집",
-          "amount": "7조",
-          "title": "국민성장펀드에 PE 인재상도 변화…산업·이공계 출신 부상",
-          "summary": "18일 투자은행(IB) 업계에 따르면 올해 국민성장펀드 위탁운용사(GP)로 선정된 한 PEF 운용사는 상반기 산업... 이 가운데 민간 GP가 참여하는 간접투자 규모는 7조원대다. 이는 최근 전통 기관투자자들의 출자사업과...",
-          "url": "https://www.yna.co.kr/view/AKR20260917170200008?input=1195m",
-          "source_label": "연합뉴스"
-        },
-        {
-          "date": "2026-09-18",
-          "published_at": "2026-09-18T10:00:00+09:00",
-          "stage_code": "size_confirmed",
-          "stage_label": "규모 확정",
-          "amount": "1조",
-          "title": "오아시스마켓, 토스쇼핑 입점…토스에 300억 투자도 받는다",
-          "summary": "국민성장펀드, 야월 해상풍력 등에 1조 투입 - 핵심 요약: 금융위원회가 17일 국민성장펀드 기금운용심의회를 열고 전남 야월 해상풍력 발전사업 등 5개 사업에 총 1조 원의 자금 지원을 승인했다고 밝혔다. 야월...",
-          "url": "https://www.sedaily.com/article/20092476",
-          "source_label": "서울경제"
-        },
-        {
-          "date": "2026-09-18",
-          "published_at": "2026-09-18T13:32:00+09:00",
-          "stage_code": "planning",
-          "stage_label": "조성 계획",
-          "amount": null,
-          "title": "이억원ㆍ황성엽 \"장기투자 기반 넓혀야\"⋯생산적 금융 전환 한목소리",
-          "summary": "바꾸겠다”며 “국민성장펀드 내 코스닥 투자펀드를 신설해 10월경 투자를 개시하는 등 기관의 장기자금이... 보증·저리 대출과 투자금 회수 경로를 확대해야 한다”고 지적했다. 이어진 패널토론에서는 생산적 금융의...",
-          "url": "https://www.etoday.co.kr/news/view/2627228",
-          "source_label": "이투데이"
-        },
         {
           "date": "2026-09-21",
           "published_at": "2026-09-21T06:10:00+09:00",
@@ -5128,6 +5095,248 @@
           "summary": "삼성전자의 평택 5공장(P5)은 국민성장펀드의 투자처로 선정돼 첨단전략산업기금(기금)과 시중은행으로부터... 실제로 발생할 가능성이 거의 없지만 운용사의 자금 집행 요청에 출자자(LP)가 응하지 않는 상황까지...",
           "url": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680106.html",
           "source_label": "인베스트조선"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T07:30:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "김정호 “AI 에이전트, 향후 100년 좌우 패러다임…산업·교육·생활 등...",
+          "summary": "현재 KAIST-삼성전자 산학협력센터장과 KAIST 시스템아키텍트대학원 책임교수를 맡고 있으며, 반도체 AI 에이전트 벤처인 ‘알세미’ 최고기술책임자(CTO)와 국민성장펀드 기금운용심의위원도 겸하고 있다. ‘모두의 AI’...",
+          "url": "https://www.sedaily.com/article/20127479",
+          "source_label": "서울경제"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T09:29:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "[일문일답] 김정호 “AI 에이전트, 100년 패러다임…문명사적 변화”",
+          "summary": "현재 KAIST-삼성전자 산학협력센터장과 KAIST 시스템아키텍트대학원 책임교수를 맡고 있으며, 반도체 AI 에이전트 벤처인 ‘알세미’ 최고기술책임자(CTO)와 국민성장펀드 기금운용심의위원도 겸하고 있다. ■김정호 KAIST...",
+          "url": "https://www.sedaily.com/article/20127743",
+          "source_label": "서울경제"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T09:48:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "15조",
+          "title": "[국민성장펀드 리뷰] 블라인드 펀드부터 국민참여형까지…운용사 새 먹...",
+          "summary": "국민성장펀드는 기업에 직접 지분을 투자하는 ▲직접투자(15조 원)와 운용사의 펀드를 통한 ▲간접투자(35조 원), ▲인프라 금융(50조 원), ▲저리대출(50조 원)로 자금을 집행한다. 이 중에서 간접투자 부문은 올해 11월까지...",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450044",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T09:48:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "[국민성장펀드 리뷰] 출자 넘어 운용 뛰어든 증권사…새 IB 기회 잡을까",
+          "summary": "일부 증권사는 벤처캐피털(VC)이나 사모펀드(PEF) 운용사와 손잡고 자펀드 운용권 확보에도 나섰다. 유망... 그는 \"기존 운용사가 독자적으로 펀드를 결성할 수 있다면 굳이 증권사와 운용권을 나눌 이유가 있겠느냐\"며...",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450046",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T09:48:00+09:00",
+          "stage_code": "closed",
+          "stage_label": "결성 완료",
+          "amount": null,
+          "title": "[국민성장펀드 리뷰] 모태펀드·성장금융 GP엔 LP 부족…VC 양극화 심화",
+          "summary": "17일 벤처캐피탈(VC)업계에 따르면 올해 국민성장펀드 간접투자 분야 자펀드 GP로 선정된 운용사들은 펀드 결성 과정에서 유례없는 LP 수요를 경험했다. 통상 GP가 기관투자가를 찾아다니며 출자를 요청하는 것과 달리...",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450045",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T10:22:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1750억",
+          "title": "글랜우드크레딧, CJ포디플렉스에 1750억 베팅…해외 확장 주목",
+          "summary": "프로젝트펀드를 활용해 CJ포디플렉스에 투자한다. 전체 투자금 대부분을 프로젝트펀드에서 집행하고... 점에서 국민성장펀드의 투자 취지에도 부합한다. 글랜우드크레딧 역시 모회사의 재무 상황뿐 아니라 투자...",
+          "url": "https://www.etoday.co.kr/news/view/2662073",
+          "source_label": "이투데이"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T14:09:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "'1兆 스케일업 펀드' 첫발…스틱, AI 인프라 기술에 베팅 [fn마켓워치]",
+          "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모 스케일업 펀드의 첫 투자처로 인공지능(AI) 데이터센터... 지난 11월 말 국민성장펀드 스케일업 분야의 일환으로 결성한 1조원 규모 '케이스케일업 펀드'의 첫 투자다....",
+          "url": "https://www.fnnews.com/news/202612171406446007",
+          "source_label": "파이낸셜뉴스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T14:11:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베, 1조 펀드 첫 투자처는 ‘AI 데이터센터’ 이온…700억 투입",
+          "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모로 결성한 국민성장펀드 스케일업 펀드의 첫 투자처로 인공지능(AI) 데이터센터 전력·냉각 솔루션 기업 이온을 낙점했다. 신주와 구주를 함께 사들이는 방식으로...",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/17/YB33CORS2ZG2VIJTUXYIX3QPIE/",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T14:24:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "1조",
+          "title": "스틱인베, 스케일업펀드 첫 투자…'데이터센터' 이온에 700억원",
+          "summary": "국민성장펀드 출자사업 일환…AI 데이터센터 핵심 인프라 기업 육성 국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모로 신규 결성한 '케이스케일업 펀드'의 첫 투자에 나선다. 지난 달 말 펀드 결성을 완료한...",
+          "url": "https://www.yna.co.kr/view/AKR20261217118200008?input=1195m",
+          "source_label": "연합뉴스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T15:09:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점",
+          "summary": "‘케이스케일업 펀드’ 1호 투자 신주·구주 병행… 내년 IPO 사모펀드(PEF) 운용사 스틱인베스트먼트가 인공지능(AI) 데이터센터용 전력·냉각 설비 기업 이온에 700억원을 투자한다. 지난달 말 1조원 규모로 결성한...",
+          "url": "https://www.mk.co.kr/article/12236676",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T15:37:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱, 1조 국민성장펀드 첫 투자처 ‘이온’ 낙점…700억 투입",
+          "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 인공지능(AI) 데이터센터 전력·냉각 설루션 기업 이온에 700억원을 투자하는 계약을 체결했다고 17일 밝혔다. 지난달 말 결성한 1조원대 ‘케이스케일업 펀드’의 첫 자금...",
+          "url": "https://biz.heraldcorp.com/article/10972929",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T15:50:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베, '이온'에 700억 투자…국민성장펀드 스케일업 GP 첫 행보",
+          "summary": "국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 인공지능(AI) 데이터센터 전력·냉각 솔루션 선도기업인 이온에 700억원을 투자하기로 했다. 17일 업계에 따르면 스틱인베스트먼트는 지난 11월 말 결성한 1조원 규모...",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450148",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T15:52:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2조",
+          "title": "산은, 국내 최초 GPU 금융주선…현대차 AI 인프라에 2.2조원 조달",
+          "summary": "금융주선기관으로서 국민성장펀드의 재원인 첨단전략산업기금의 투융자를 마중물로 활용해 민간자금을 유치했다. 사업 추진에 필요한 자기자본은 현대차그룹과 첨단전략산업기금이 각각 51%, 49%씩 출자하고...",
+          "url": "https://view.asiae.co.kr/article/2026121715525463676",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T16:12:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "8조",
+          "title": "산은, 현대차그룹 AI 인프라에 1.8조 금융주선…국내 첫 GPU 기반 PF",
+          "summary": "국민성장펀드의 첨단전략산업기금 투융자를 마중물로 민간금융기관과 협업해 총 2조2041억원 규모의 금융구조를 마련했다. 사업 추진을 위한 자기자본은 현대차그룹과 첨단전략산업기금이 각각 51%, 49%를 출자하고...",
+          "url": "https://www.newsis.com/view/NISX20261217_0003913617",
+          "source_label": "뉴시스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T16:32:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "8조",
+          "title": "산은, 현대차 AI 인프라에 1.8조 금융주선…국내 첫 GPU 금융",
+          "summary": "컴퓨팅서비스) 사업'에 금융주선·금융약정을 체결했다고 밝혔다. 국민성장펀드와 협업해 1조7천633억원 규모의 신디케이트론 금융주선을 완료했다. 이는 현대차그룹이 새만금 부지에 9조원을 투자해 AI 데이터센터...",
+          "url": "https://www.yna.co.kr/view/AKR20261217155900002?input=1195m",
+          "source_label": "연합뉴스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T16:39:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베, AI 데이터센터 이온에 700억 베팅…'1조' 국민성장펀드 첫 투...",
+          "summary": "국내 사모펀드(PEF) 운용사인 스틱인베스트먼트가 1조원 규모로 결성한 국민성장펀드 '스케일업 펀드'의 첫 투자에 나선다. 스틱인베스트먼트는 국내 인공지능(AI) 데이터센터 전력·냉각 솔루션 기업인 이온에 700억원을...",
+          "url": "https://www.hankyung.com/article/202612176921r",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T17:37:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "8조",
+          "title": "산은, 현대차 AI 인프라 구축에 1.8조 금융주선…국내 최초 GPU 금융",
+          "summary": "현대차그룹과 국민성장펀드의 첨단전략산업기금이 각각 51%, 49%의 비율로 출자한다. 대출금은 첨단전략산업기금과 민간금융기관이 참여하는 신디케이트론(공동대출)을 통해 조달했다. GPU는 기술 발전 속도가...",
+          "url": "https://www.mt.co.kr/finance/2026/12/18/2026121716484372523",
+          "source_label": "머니투데이"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T18:12:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "1조 스케일업 펀드 첫 투자처는 'AI인프라'",
+          "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 1조원 규모 스케일업 펀드의 첫 투자처로 인공지능(AI)... 지난 11월 말 국민성장펀드 스케일업 분야의 일환으로 결성한 1조원 규모 '케이스케일업 펀드'의 첫 투자다. 투자는...",
+          "url": "https://www.fnnews.com/news/202612171811052740",
+          "source_label": "파이낸셜뉴스"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T18:23:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "스틱인베 국민성장펀드 첫 투자처는 데이터센터 냉각",
+          "summary": "국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 인공지능(AI) 데이터센터용 전력 및 냉각솔루션 기업 이온에... 국민성장펀드로 결성한 '케이스케일업 펀드'를 처음으로 활용했다. 17일 스틱인베는 이온과 이같은 투자...",
+          "url": "https://view.asiae.co.kr/article/2026121718232006046",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T21:07:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "스틱인베 1兆 국민성장펀드, 첫 투자처는 데이터센터社 이온 [시그널]",
+          "summary": "국내 대형 사모펀드(PEF) 운용사 스틱인베스트먼트(026890)가 국민성장펀드 자금을 활용해 조성한 대규모 펀드의 첫 투자처로 인공지능(AI) 데이터센터 솔루션 기업 이온을 낙점했다. 스틱인베스트먼트는 최근 결성한...",
+          "url": "https://www.sedaily.com/article/20127989",
+          "source_label": "서울경제"
+        },
+        {
+          "date": "2026-12-17",
+          "published_at": "2026-12-17T22:10:35.937470+00:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "06.[국민성장펀드 리뷰] '완판' 국민성장펀드 1호, 증시부진에 '쓴맛'",
+          "summary": "",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450047",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T07:02:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "1750억",
+          "title": "[더벨]CJ 4D플렉스, 1750억 투자 유치…특수상영관 확장 속도",
+          "summary": "지난 8월 국민성장펀드 기금운용심의회는 CJ 4D플렉스에 투자할 프로젝트펀드에 첨단전략산업기금 500억원을 출자하는 안을 승인했다. 당시 글랜우드크레딧과 지앤피인베스트먼트가 운용하는 펀드 등을 통해...",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161735484240101672",
+          "source_label": "더벨"
         }
       ]
     },
@@ -5199,24 +5408,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-18",
-      "title": "[K-금융 글로벌 전략 2026] [인도네시아] 부실 털어낸 KB뱅크, 이제 '진짜...",
-      "url": "https://dealsite.co.kr/articles/169100",
-      "source_label": "딜인사이트"
-    },
-    {
-      "date": "2026-09-18",
-      "title": "[Invest]은행·CP로 버티는 기업들…쌓인 회사채 물량, 내년 초 몰려온다",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/09/17/2026091780152.html",
-      "source_label": "인베스트조선"
-    },
-    {
-      "date": "2026-09-18",
-      "title": "[채권-마감] 강세 플래트닝…BOJ 금리인상·外人 폭풍매수",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4435708",
-      "source_label": "연합인포맥스"
-    },
     {
       "date": "2026-09-20",
       "title": "앤트로픽, 'AI 신약' 연구 나서…샌프란시스코에 생물학 실험실 구축",
@@ -5498,6 +5689,24 @@
       "title": "'기업회생' JTBC 재승인 판 다시 짠다…방미통위, 6개월 내 새 사업계획...",
       "url": "https://www.newsis.com/view/NISX20261007_0003817797",
       "source_label": "뉴시스"
+    },
+    {
+      "date": "2026-10-07",
+      "title": "올 국내 외국인투자 149억弗 … 1년새 30% 늘어 사상 최대",
+      "url": "https://www.mk.co.kr/article/12170703",
+      "source_label": "매일경제"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "금투협, 3천억 세컨더리 공동펀드 '재간접 운용' 검토…연내 운용사 선...",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4438408",
+      "source_label": "연합인포맥스"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "\"IPO까지 14.4년…세컨더리 등 회수시장 다각화해야\"",
+      "url": "https://view.asiae.co.kr/article/2026100817483955989",
+      "source_label": "아시아경제"
     }
   ]
 }

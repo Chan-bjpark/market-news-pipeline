@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:11:12.532301+00:00",
+  "generated_at": "2026-12-17T22:11:11.983701+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-16T22:11:12.532216+00:00",
+    "sheet_synced_at": "2026-12-17T22:11:11.983566+00:00",
     "approved_count": 44,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -3814,7 +3814,7 @@
       "status_code": "committed",
       "status_label": "승인·확정",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
       "timeline": [
         {
           "date": "2026-06-26",
@@ -3879,6 +3879,206 @@
           "status_label": "검토단계",
           "url": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680180.html",
           "source": "인베스트조선"
+        },
+        {
+          "date": "2026-12-18",
+          "event": "[더벨]CJ 4D플렉스, 1750억 투자 유치…특수상영관 확장 속도",
+          "methods": [
+            "출자"
+          ],
+          "amount": "1750억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161735484240101672",
+          "source": "더벨"
+        }
+      ]
+    },
+    {
+      "company_name": "스틱인베",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "1조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-17",
+      "timeline": [
+        {
+          "date": "2026-11-27",
+          "event": "스틱인베, 국민성장펀드 업고 1兆 블라인드펀드 결성",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.hankyung.com/article/202611275150r",
+          "source": "한국경제"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "스틱인베, 1조 스케일업 펀드 결성 [시그널]",
+          "methods": [
+            "출자"
+          ],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.sedaily.com/article/20122399",
+          "source": "서울경제"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "스틱인베, 1조 스케일업 펀드 결성…목표액 '두 배'",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.etoday.co.kr/news/view/2656571",
+          "source": "이투데이"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "스틱인베, ‘1조’ 국민성장펀드 스케일업 1호 펀드 결성",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.mk.co.kr/article/12225301",
+          "source": "매일경제"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "스틱인베, 1조 펀드 첫 투자처는 ‘AI 데이터센터’ 이온…700억 투입",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/17/YB33CORS2ZG2VIJTUXYIX3QPIE/",
+          "source": "조선일보"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.mk.co.kr/article/12236676",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "company_name": "CJ포디플렉스",
+      "sector": null,
+      "methods": [],
+      "amount": "1750억",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "event": "글랜우드크레딧, CJ포디플렉스에 1750억 베팅…해외 확장 주목",
+          "methods": [],
+          "amount": "1750억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.etoday.co.kr/news/view/2662073",
+          "source": "이투데이"
+        }
+      ]
+    },
+    {
+      "company_name": "이온",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "1조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "event": "스틱인베, 스케일업펀드 첫 투자…'데이터센터' 이온에 700억원",
+          "methods": [
+            "출자"
+          ],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.yna.co.kr/view/AKR20261217118200008?input=1195m",
+          "source": "연합뉴스"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "스틱, 1조 국민성장펀드 첫 투자처 ‘이온’ 낙점…700억 투입",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://biz.heraldcorp.com/article/10972929",
+          "source": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "스틱인베, '이온'에 700억 투자…국민성장펀드 스케일업 GP 첫 행보",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450148",
+          "source": "연합인포맥스"
+        }
+      ]
+    },
+    {
+      "company_name": "AI 데이터센터 이온",
+      "sector": null,
+      "methods": [],
+      "amount": "1조",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "event": "스틱인베, AI 데이터센터 이온에 700억 베팅…'1조' 국민성장펀드 첫 투...",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.hankyung.com/article/202612176921r",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "company_name": "AI인프라",
+      "sector": null,
+      "methods": [],
+      "amount": "1조",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "event": "1조 스케일업 펀드 첫 투자처는 'AI인프라'",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.fnnews.com/news/202612171811052740",
+          "source": "파이낸셜뉴스"
         }
       ]
     },
@@ -4695,62 +4895,6 @@
           "status_label": "승인·확정",
           "url": "https://www.sedaily.com/article/20121808",
           "source": "서울경제"
-        }
-      ]
-    },
-    {
-      "company_name": "스틱인베",
-      "sector": null,
-      "methods": [
-        "출자"
-      ],
-      "amount": "1조",
-      "status_code": "committed",
-      "status_label": "승인·확정",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-03",
-      "timeline": [
-        {
-          "date": "2026-11-27",
-          "event": "스틱인베, 국민성장펀드 업고 1兆 블라인드펀드 결성",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://www.hankyung.com/article/202611275150r",
-          "source": "한국경제"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "스틱인베, 1조 스케일업 펀드 결성 [시그널]",
-          "methods": [
-            "출자"
-          ],
-          "amount": "1조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.sedaily.com/article/20122399",
-          "source": "서울경제"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "스틱인베, 1조 스케일업 펀드 결성…목표액 '두 배'",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.etoday.co.kr/news/view/2656571",
-          "source": "이투데이"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "스틱인베, ‘1조’ 국민성장펀드 스케일업 1호 펀드 결성",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.mk.co.kr/article/12225301",
-          "source": "매일경제"
         }
       ]
     },
@@ -12242,84 +12386,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-11-27",
-      "title": "15년짜리 초장기펀드에 '2년짜리 투자 압박'…보수 구조 논란",
-      "url": "https://www.hankyung.com/article/202611262253r",
-      "source": "한국경제"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "스크린X·4DX 해외 상영관 늘린다… CJ포디플렉스, 자금 조달 나서",
-      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002042",
-      "source": "조선일보"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "다음주 금융당국 일정",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01233286645650312&mediaCodeNo=257",
-      "source": "이데일리"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "[다음주 한국은행 및 금융위·금감원 일정]",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447035",
-      "source": "연합인포맥스"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "韓 반도체 지원 겨눈 美…인용한 연구기관 분석은 달랐다",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447079",
-      "source": "연합인포맥스"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "국민성장펀드, 현대차 새만금 AI 사업 등 4.3조 지원…누적 28.3조",
-      "url": "https://www.newsis.com/view/NISX20261127_0003886608",
-      "source": "뉴시스"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "국민성장펀드, 현대차 새만금 AI 사업에 2.2조원 지원⋯누적 28.2조원",
-      "url": "https://www.etoday.co.kr/news/view/2653913",
-      "source": "이투데이"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
-      "url": "https://www.yna.co.kr/view/AKR20261128036900002?input=1195m",
-      "source": "연합뉴스"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "현대차 AI부터 대한항공 무인기까지…국민성장펀드 4.3조 지원",
-      "url": "https://news.bizwatch.co.kr/article/market/2026/11/27/0021",
-      "source": "비즈워치"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "국민성장펀드, 현대차 새만금 등 5건 4.3조 지원",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447086",
-      "source": "연합인포맥스"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "국민성장펀드, 현대차 ‘GPU 확보’에 1.2조…두산·대한항공도 지원",
-      "url": "https://www.hani.co.kr/arti/economy/finance/1289572.html",
-      "source": "한겨레"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "국민성장펀드, 현대차그룹 새만금 사업에 2.2조…대한항공·두산에도 자...",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01600646645650640&mediaCodeNo=257",
-      "source": "이데일리"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "국민성장펀드, 현대차그룹 새만금 사업에 2.2조 지원",
-      "url": "https://www.newspim.com/news/view/20261129000072",
-      "source": "뉴스핌"
-    },
-    {
       "date": "2026-11-29",
       "title": "국민성장펀드, 현대차 AI부터 대한항공 무인기까지...4.3조 지원",
       "url": "https://www.g-enews.com/view.php?ud=2026112913581378212aa6f4cdad_1",
@@ -12840,8 +12906,86 @@
       "title": "[Invest]\"삼성보다 이랜드가 편해요\"…돈 안써본 대기업이 피곤한 금융사...",
       "url": "https://www.investchosun.com/site/data/html_dir/2026/12/16/2026121680106.html",
       "source": "인베스트조선"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "김정호 “AI 에이전트, 향후 100년 좌우 패러다임…산업·교육·생활 등...",
+      "url": "https://www.sedaily.com/article/20127479",
+      "source": "서울경제"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "[일문일답] 김정호 “AI 에이전트, 100년 패러다임…문명사적 변화”",
+      "url": "https://www.sedaily.com/article/20127743",
+      "source": "서울경제"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "[국민성장펀드 리뷰] 블라인드 펀드부터 국민참여형까지…운용사 새 먹...",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450044",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "[국민성장펀드 리뷰] 모태펀드·성장금융 GP엔 LP 부족…VC 양극화 심화",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450045",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "[국민성장펀드 리뷰] 출자 넘어 운용 뛰어든 증권사…새 IB 기회 잡을까",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450046",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "'1兆 스케일업 펀드' 첫발…스틱, AI 인프라 기술에 베팅 [fn마켓워치]",
+      "url": "https://www.fnnews.com/news/202612171406446007",
+      "source": "파이낸셜뉴스"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "산은, 국내 최초 GPU 금융주선…현대차 AI 인프라에 2.2조원 조달",
+      "url": "https://view.asiae.co.kr/article/2026121715525463676",
+      "source": "아시아경제"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "산은, 현대차그룹 AI 인프라에 1.8조 금융주선…국내 첫 GPU 기반 PF",
+      "url": "https://www.newsis.com/view/NISX20261217_0003913617",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "산은, 현대차 AI 인프라에 1.8조 금융주선…국내 첫 GPU 금융",
+      "url": "https://www.yna.co.kr/view/AKR20261217155900002?input=1195m",
+      "source": "연합뉴스"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "산은, 현대차 AI 인프라 구축에 1.8조 금융주선…국내 최초 GPU 금융",
+      "url": "https://www.mt.co.kr/finance/2026/12/18/2026121716484372523",
+      "source": "머니투데이"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "스틱인베 국민성장펀드 첫 투자처는 데이터센터 냉각",
+      "url": "https://view.asiae.co.kr/article/2026121718232006046",
+      "source": "아시아경제"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "스틱인베 1兆 국민성장펀드, 첫 투자처는 데이터센터社 이온 [시그널]",
+      "url": "https://www.sedaily.com/article/20127989",
+      "source": "서울경제"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "06.[국민성장펀드 리뷰] '완판' 국민성장펀드 1호, 증시부진에 '쓴맛'",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450047",
+      "source": "연합인포맥스"
     }
   ],
-  "matched_articles_this_run": 474,
+  "matched_articles_this_run": 493,
   "confirmed_deals_count": 16
 }

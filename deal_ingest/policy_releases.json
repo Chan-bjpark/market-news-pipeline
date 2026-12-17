@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:11:24.048393+00:00",
+  "generated_at": "2026-12-17T22:11:23.223538+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,36 @@
     }
   },
   "releases": [
+    {
+      "title": "주주권익 제고를 위한 기업공시 개선방안 등 2026년 하반기 적극행정 우수공무원 시상",
+      "date": "2026-12-17",
+      "url": "https://www.fsc.go.kr/no010101/88409",
+      "agency": "금융위"
+    },
+    {
+      "title": "제 26회 광역두만개발계획(GTI) 총회 참석",
+      "date": "2026-12-17",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080266&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "[보도참고] 2026년 12월 최근 경제동향",
+      "date": "2026-12-17",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080260&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "설 명절 「미지급 하도급대금 해결센터」운영",
+      "date": "2026-12-17",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48362",
+      "agency": "공정위"
+    },
+    {
+      "title": "2026년 공정거래 자율준수, 프로그램(CP) 우수기업 평가증 수여식 포럼 개최",
+      "date": "2026-12-17",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48361",
+      "agency": "공정위"
+    },
     {
       "title": "사업보고서 등에 대한 조사·감리결과 조치 - 제22차 금융위원회(’26.12.16.) 조치 의결",
       "date": "2026-12-16",
@@ -170,39 +200,9 @@
       "agency": "기재부"
     },
     {
-      "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
-      "date": "2026-12-13",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080222&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "금융위원회, ｢정부혁신 국민제안창구｣로 국민의 목소리를 듣습니다.",
-      "date": "2026-12-11",
-      "url": "https://www.fsc.go.kr/no010101/88352",
-      "agency": "금융위"
-    },
-    {
       "title": "2026년 소비자중심경영(CCM) 지정확인서 수여 및 우수기업 포상",
       "date": "2026-12-11",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48340",
-      "agency": "공정위"
-    },
-    {
-      "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
-      "date": "2026-12-10",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080202&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "여신전문금융분야 불공정 약관 시정",
-      "date": "2026-12-10",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48336",
-      "agency": "공정위"
-    },
-    {
-      "title": "아디다스코리아(유)의 대리점법 위반행위에 대한 건",
-      "date": "2026-12-10",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48335",
       "agency": "공정위"
     }
   ]
