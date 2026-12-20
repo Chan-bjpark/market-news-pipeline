@@ -1,107 +1,19 @@
 {
-  "generated_at": "2026-12-17T22:11:11.159032+00:00",
+  "generated_at": "2026-12-20T22:11:05.789201+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 778,
+  "total_policy_articles": 793,
   "matched_funds_count": 3,
-  "unmatched_count": 290,
+  "unmatched_count": 285,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-21",
-      "last_updated": "2026-12-18",
-      "event_count": 484,
+      "first_seen": "2026-09-22",
+      "last_updated": "2026-12-21",
+      "event_count": 504,
       "timeline": [
-        {
-          "date": "2026-09-21",
-          "published_at": "2026-09-21T06:10:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "6400억",
-          "title": "리벨리온 6400억·퓨리오사AI 4000억…'K-NPU' 육성에 몰린 벤처자금",
-          "summary": "데이터센터에 자사 NPU를 탑재한 랙형 AI 추론 인프라 '리벨랙'을 배치하기로 했다. ai&는 초기 도입을 시작으로 리벨랙을 최대 100대 이상으로 확대할 계획이다. 퓨리오사AI는 국민성장펀드 첨단전략산업기금 3700억...",
-          "url": "https://www.news1.kr/industry/sb-founded/6296515",
-          "source_label": "뉴스1"
-        },
-        {
-          "date": "2026-09-21",
-          "published_at": "2026-09-21T07:02:00+09:00",
-          "stage_code": "lp_commit",
-          "stage_label": "LP 출자 확정",
-          "amount": null,
-          "title": "[Invest]국민연금, 올해도 PEF 출자사업 미지수…펀드레이징 시장 경색 ...",
-          "summary": "국민연금이 신임 최고투자책임자(CIO)를 선임하고 조직 재정비에 나선 가운데, 사모펀드(PEF)업계의 가장 큰... 그러나 이미 주요 대형 운용사들은 국민성장펀드를 통해 펀드결성을 마쳤거나, 기존 펀드 운용에 집중하는...",
-          "url": "https://www.investchosun.com/site/data/html_dir/2026/09/18/2026091880130.html",
-          "source_label": "인베스트조선"
-        },
-        {
-          "date": "2026-09-21",
-          "published_at": "2026-09-21T10:00:00+09:00",
-          "stage_code": "lp_commit",
-          "stage_label": "LP 출자 확정",
-          "amount": "12조",
-          "title": "초기 스타트업에 최대 2억…소상공인 금융지원 12조로 늘린다",
-          "summary": "더드림 패키지는 금융채무를 연체 없이 성실하게 상환하는 소상공인에게 금리와 대출한도 등 우대조건을... 국민성장펀드 등 정책금융과 관계부처 R&D, 기술수요 기업, 국내외 금융기관 등 민간 출자자(LP)를 연계해...",
-          "url": "https://www.newsis.com/view/NISX20260921_0003797838",
-          "source_label": "뉴시스"
-        },
-        {
-          "date": "2026-09-21",
-          "published_at": "2026-09-21T10:00:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "12조",
-          "title": "성실 상환 소상공인 12조 '더드림 패키지'…\"낮은 금리·높은 한도\"",
-          "summary": "기업은행과 신용보증기금은 지난해 9월 금리와 한도 등 우대 조건을 최대한으로 적용하는 10조 원 규모의... 국민성장펀드 첨단전략산업 지원은 8월 기준 17조 원으로 목표(30조 원 이상) 대비 56.7%를 달성했다. 이외에도...",
-          "url": "https://www.news1.kr/finance/general-finance/6297103",
-          "source_label": "뉴스1"
-        },
-        {
-          "date": "2026-09-21",
-          "published_at": "2026-09-21T10:00:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "17조",
-          "title": "초기스타트업 문턱 낮춰 최대 2억원 지원…빌드업 프로그램도",
-          "summary": "혁신스타트업 성장 사다리 구축 MOU 체결' 행사와 제14차 정책금융지원협의회를 열었다. 신용보증기금과... 집행됐고, 국민성장펀드 첨단전략산업 지원도 8월 기준 17조원(30조원 이상 목표) 이뤄졌다. 정책금융 지방 우대...",
-          "url": "https://www.yna.co.kr/view/AKR20260921050800002?input=1195m",
-          "source_label": "연합뉴스"
-        },
-        {
-          "date": "2026-09-21",
-          "published_at": "2026-09-21T14:48:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "5조",
-          "title": "\"P-CBO 연대 보증 전면 폐지, 4.5조 면책\"...금융위, 정책금융지원협의회...",
-          "summary": "신용보증기금과 기업은행이 협업해 시행한다. 소상공인 더드림 패키지는 금융채무를 연체 없이 성실히... 올해 상반기 정책금융 5대 중점 전략 분야 지원 실적은 101조5000억원(달성률 67.6%), 국민성장펀드 첨단전략산업...",
-          "url": "https://www.fnnews.com/news/202609210938524237",
-          "source_label": "파이낸셜뉴스"
-        },
-        {
-          "date": "2026-09-21",
-          "published_at": "2026-09-21T16:20:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "시리즈C부터 자금줄 메말라…韓 딥테크 키울 '큰손'이 없다",
-          "summary": "강 대표는 \"국민성장펀드 등을 통해 대규모 자금을 공급하더라도 이를 회수할 시장이 뒷받침돼야 한다\"며 \"IPO(기업공개)에 편중된 회수 경로를 M&A(인수합병) 등으로 다변화해야 한다\"고 말했다. [머니투데이 스타트업...",
-          "url": "https://www.mt.co.kr/future/2026/09/21/2026092110290459330",
-          "source_label": "머니투데이"
-        },
-        {
-          "date": "2026-09-21",
-          "published_at": "2026-09-21T22:10:29.007159+00:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": null,
-          "title": "국민성장펀드 뒤에 선 GP들",
-          "summary": "",
-          "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202609211535100320106077",
-          "source_label": "더벨"
-        },
         {
           "date": "2026-09-22",
           "published_at": "2026-09-22T07:02:00+09:00",
@@ -5337,6 +5249,314 @@
           "summary": "지난 8월 국민성장펀드 기금운용심의회는 CJ 4D플렉스에 투자할 프로젝트펀드에 첨단전략산업기금 500억원을 출자하는 안을 승인했다. 당시 글랜우드크레딧과 지앤피인베스트먼트가 운용하는 펀드 등을 통해...",
           "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612161735484240101672",
           "source_label": "더벨"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T08:22:00+09:00",
+          "stage_code": "gp_open",
+          "stage_label": "GP 모집",
+          "amount": "340억",
+          "title": "'토종 AI 에이전트' 페르소나 340억 수혈…상장절차 돌입",
+          "summary": "17일 벤처캐피탈(VC) 업계에 따르면 페르소나AI는 오는 29일 기관투자가들로부터 70억원 규모의 프리IPO... 한투밸류운용은 올해 국민성장펀드 국민참여형펀드 출자사업에서 1차, 2차 위탁운용사(GP)로 선정되며...",
+          "url": "https://dealsite.co.kr/articles/174856",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:30:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "260조5000억",
+          "title": "내년 정책금융 260조5000억 공급…중소·중견기업 지원 확대",
+          "summary": "기관별 공급 규모는 산업은행과 기업은행이 각각 82조원, 신용보증기금 67조3000억원, 기술보증기금... 200조원 규모로 확대된 국민성장펀드가 내년 40조원 규모의 자금을 첨단전략산업 등에 별도로 지원하는 점을...",
+          "url": "https://www.mt.co.kr/finance/2026/12/18/2026121809593327416",
+          "source_label": "머니투데이"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:30:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "5조",
+          "title": "내년 정책금융 260.5조 푼다…5대 중점분야에 160조 투입",
+          "summary": "특히 내년 200조원 규모로 확대된 국민성장펀드를 통해 연간 40조원 규모의 첨단·미래산업 별도 지원이... 1%) ▲기술보증기금 14조3500억원(49.1%) 등이다. 당국은 지자체 산업전략과 연계해 '5극 3특' 성장엔진에...",
+          "url": "https://www.newsis.com/view/NISX20261218_0003914549",
+          "source_label": "뉴시스"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:30:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "5조",
+          "title": "내년 정책금융 260.5조 공급…AI·양자 등 5대 중점분야 160조 투입",
+          "summary": "이날 협의회에선 산업·기업은행, 신용보증·기술보증기금 4개 정책금융기관의 올해 자금공급 실적도... 특히 국민성장펀드를 통해 연간 40조 원 규모로 첨단전략산업과 미래유망 산업에 대한 별도 지원이 추진되는...",
+          "url": "https://www.news1.kr/finance/general-finance/6391181",
+          "source_label": "뉴스1"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:30:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "6조",
+          "title": "내년 정책금융 8.6조 늘린 260조5000억 공급…첨단산업에 160조 집중 투입",
+          "summary": "정부는 또 국민성장펀드를 통해 연간 40조원을 첨단전략산업과 미래유망산업 등에 지원한다. 기존... 산업은행·기업은행·신용보증기금·기술보증기금 등 4개 정책금융기관의 11월 말 기준 총공급액은...",
+          "url": "https://view.asiae.co.kr/article/2026121809473308364",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:30:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "5조",
+          "title": "내년 정책금융 260.5조 공급…산업 육성·기업 지원에 160조 집중",
+          "summary": "내년 산업은행·기업은행·신용보증기금·기술보증기금 등 4개 정책금융기관의 총공급 목표는 올해... 내년부터 총 200조원 규모로 확대된 국민성장펀드를 통해 연간 40조원 규모의 첨단전략산업 및 미래유망산업...",
+          "url": "https://www.etoday.co.kr/news/view/2662619",
+          "source_label": "이투데이"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:31:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "260조",
+          "title": "내년 정책금융 260조 공급…AI 늘리고 이차전지 줄인다",
+          "summary": "한국산업은행과 IBK기업은행·신용보증기금·기술보증기금 등 4개 정책금융기관의 내년 자금공급 목표는... 확대된 국민성장펀드가 내년부터 연간 40조원 규모의 자금을 공급하며 첨단전략산업과 미래유망산업을...",
+          "url": "https://biz.heraldcorp.com/article/10973689",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:32:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "5조",
+          "title": "내년 정책금융 260.5조원…중기 육성·경영난 해소에 58조원",
+          "summary": "국민성장펀드가 첨단전략산업에 대규모 자금을 공급하는 만큼 기존 정책금융기관은 벤처·중소... 내년 산업은행·기업은행·신용보증기금·기술보증기금 등 4개 정책금융기관의 자금 공급 목표는 올해 목표...",
+          "url": "https://www.ajunews.com/view/20261218090806054",
+          "source_label": "아주경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:34:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "5조",
+          "title": "내년 정책금융 260.5조 공급…첨단전략산업 등 5대 중점분야 집중",
+          "summary": "추진되고, 국민성장펀드를 통한 첨단전략산업과 미래유망 산업에 대한 별도 지원이 추진되는 만큼, 5대... 이날 협의회에서는 산업은행, 기업은행, 신용보증기금, 기술보증기금 4개 정책금융기관의 올해 자금공급...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02532166645679832&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:44:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "260조5000억",
+          "title": "내년 정책금융 260조5000억원 공급… AI 지원 20.9% 늘려 9조5900억원",
+          "summary": "기술보증기금이 29조2000억원을 공급한다. 첨단전략산업 육성, 미래 유망 산업 지원, 기존 산업 구조... 내년부터 국민성장펀드를 통해 첨단산업 등에 연간 40조원을 별도로 공급하는 만큼 기존 정책금융기관은...",
+          "url": "https://www.chosun.com/economy/economy_general/2026/12/18/OQMVUWDS3BHL5N6Z42RGWWCX3E/",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:45:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "5조",
+          "title": "내년 정책금융 260.5조...'피지컬 AI' 신규 반영, 인공지능 늘고 이차전...",
+          "summary": "정부가 내년 산업은행·기업은행·신용보증기금·기술보증기금 등 4개 정책금융기관의 총공급 목표를... 5대 중점분야 증액분 10조원 중 7조원은 국민성장펀드의 첨단전략산업·미래유망산업 별도 지원을 고려해...",
+          "url": "https://www.newspim.com/news/view/20261218000304",
+          "source_label": "뉴스핌"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:48:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2조2",
+          "title": "현대차 '새만금 AI 데이터센터' 건립…내년 3월 착공 본궤도",
+          "summary": "산업은행과 2조2천41억원 규모의 'GPU 파이낸싱' 금융약정을 체결한 것인데, 국민성장펀드와 협업한... 슈퍼컴퓨팅 허브 역할을 맡는다. 레벨 4 이상 완전 자율주행을 구현하려면 실제 도로 주행 데이터는 물론...",
+          "url": "https://www.yna.co.kr/view/AKR20261218059451003?input=1195m",
+          "source_label": "연합뉴스"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T10:54:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "5조",
+          "title": "내년 정책금융 260.5조 푼다…5대 중점분야에 160조 집중",
+          "summary": "국민성장펀드를 통해 첨단전략산업과 미래유망산업에 별도로 자금을 공급하는 만큼 기존... 기관별로는 ▲산업은행 82조원 ▲기업은행 82조원 ▲신용보증기금 67조3000억원 ▲기술보증기금 29조2000억원 등이다. 이...",
+          "url": "https://dealsite.co.kr/articles/174935",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T11:26:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "1조 2000억",
+          "title": "현대차 새만금 투자 '실행' 본격화…AI데이터센터·태양광 첫 세부 협약",
+          "summary": "GPU 도입을 담당하는 HMG AI 팩토리㈜는 지난달 국민성장펀드로부터 출자와 대출을 합쳐 약 1조 2000억 원 규모의 지원을 승인받았다. 전북도는 새만금청, 군산시 등과 손잡고 연내 AI 데이터센터 산업단지 입주 계약과...",
+          "url": "https://www.news1.kr/local/jeonbuk/6391428",
+          "source_label": "뉴스1"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T11:34:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱, 국민성장펀드 첫 투자는 ‘이온’…700억 투입",
+          "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 인공지능(AI) 데이터센터 전력·냉각 설루션 기업 이온에 700억원을 투자하는 계약을 전날 체결했다고 18일 밝혔다. 지난달 말 결성한 1조원대 ‘케이스케일업 펀드’의 첫 자금...",
+          "url": "https://biz.heraldcorp.com/article/10973881",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T11:35:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "260조",
+          "title": "260조 정책금융 ‘AI에 집중’",
+          "summary": "한국산업은행과 IBK기업은행·신용보증기금·기술보증기금 등 4개 정책금융기관의 내년 자금공급 목표는... 총 200조원 규모로 확대된 국민성장펀드가 내년부터 연간 40조원 규모의 자금을 공급하며 첨단전략산업...",
+          "url": "https://biz.heraldcorp.com/article/10973885",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T11:42:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "4000억원",
+          "title": "반도체 소부장에 사모펀드 뭉칫돈 몰렸다",
+          "summary": "올해 국내 사모펀드(PEF) 운용사들이 참여한 반도체 소재·부품·장비 기업 인수·합병(M&A) 거래 규모가... 대신PE는 지난달 결성한 4000억원 규모 AI·반도체 분야 국민성장펀드의 첫 투자처로 진우엔지니어링을...",
+          "url": "https://biz.heraldcorp.com/article/10973917",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T12:15:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "6조",
+          "title": "전북도·현대차그룹, 새만금 AI 데이터센터·태양광 6조원대 '투자협약...",
+          "summary": "해당 법인은 지난 11월 국민성장펀드로부터 출자와 대출을 합쳐 약 1조2000억 원 규모의 지원을 승인받았다. 태양광 발전사업에는 RH1단계 새만금태양광㈜가 3442억 원을 투자한다. 새만금 에너지용지2 일원 210ha에...",
+          "url": "https://www.newspim.com/news/view/20261218000655",
+          "source_label": "뉴스핌"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T14:57:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "261조",
+          "title": "내년 정책금융 261조원…성장 온기 확산에 8.6조원 증액",
+          "summary": "기관별로는 산업은행 82조 원, 기업은행 82조 원, 신용보증기금 67조 3000억 원, 기술보증기금 29조 2000억... 내년 국민성장펀드는 200조 원 규모로 확대한다. 연간 40조 원을 첨단전략산업과 미래유망산업에...",
+          "url": "https://www.sedaily.com/article/20128493",
+          "source_label": "서울경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T15:15:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "32조4000억",
+          "title": "이억원 \"반도체 이을 미래 먹거리 찾아야…민생경제 개선·초격차 성장...",
+          "summary": "이 위원장은 금융위원회가 올해 국민성장펀드를 통해 11월까지 32조4000억원을 승인하는 등 첨단전략산업... 포용금융과 관련해선 취약계층의 부담 완화와 재기를 돕기 위해 정책서민금융과 새도약기금, 채무상담 1375 등을...",
+          "url": "https://view.asiae.co.kr/article/2026121815155740240",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T15:19:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "32조4000억",
+          "title": "이억원 금융위원장 “민생경제 개선과 초격차 성장 뒷받침에 금융정책...",
+          "summary": "올 11월까지 32조4000억원을 승인한 국민성장펀드를 통해 첨단전략산업에 투자하는 한편, 정책서민금융, 새도약기금, 채무상담 1375 등을 통해 취약계층에 대한 금융지원에 집중했다. 자본시장 투명화 차원에서 주가조작...",
+          "url": "https://biz.heraldcorp.com/article/10974154",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T16:22:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "18조",
+          "title": "산업은행 부행장 4명 임기 만료…박상진號 인사 셈법은",
+          "summary": "국민성장펀드의 내년도 자금공급 규모는 첨단전략산업기금 18조원과 민간자금 22조원 등 총 40조원으로 올해 공급 목표보다 10조원 늘어난다. 신 부행장과 안 부행장, 백 부행장은 모두 1970년생으로 2024년 12월 임원...",
+          "url": "https://dealsite.co.kr/articles/174661",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T17:15:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2조2041억",
+          "title": "현대차그룹 '피지컬AI 본색'… GPU 5만장, 로봇·자율주행 맹훈련",
+          "summary": "국민성장펀드의 지원을 받아 한국산업은행과는 2조2041억원 규모의 GPU 파이낸싱 금융약정을 체결했다. 1조7633억원 규모의 신디케이트론(공동대출)에 첨단전략산업기금(49%)과 현대차그룹(51%)의 공동 출자를 결합한...",
+          "url": "https://www.mk.co.kr/article/12237944",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-18",
+          "published_at": "2026-12-18T18:10:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "8조",
+          "title": "산은, 현대차그룹 AI 인프라에 1.8조 금융 주선… 국내 첫 GPU 파이낸싱",
+          "summary": "국민성장펀드와 협력해 마련한 금융 규모는 총 2조2041억원이다. 이번 사업은 현대차그룹이 전북 새만금에... 자기자본은 현대차그룹과 첨단전략산업기금이 각각 51%, 49%를 출자한다. 타인자본은 첨단전략산업기금과...",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003777",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-19",
+          "published_at": "2026-12-19T17:56:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2조2041억",
+          "title": "현대차, 피지컬AI 역대급 투자…GPU 5만장으로 로봇·자율차 학습",
+          "summary": "국민성장펀드의 지원을 받아 한국산업은행과는 2조2041억원 규모의 GPU 파이낸싱 금융약정을 체결했다. 1조7633억원 규모의 신디케이트론(공동대출)에 첨단전략산업기금(49%)과 현대차그룹(51%)의 공동 출자를 결합한...",
+          "url": "https://www.mk.co.kr/article/12238405",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-20",
+          "published_at": "2026-12-20T13:28:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "해외로 가는 국민성장펀드…첨단산업생태계 영토 넓힌다",
+          "summary": "자금집행실적을 주기적으로 점검하는 등의 사후관리도 강화할 것”이라고 말했다. 벤처캐피털(VC) 업계 한 관계자는 “보안·바이오 등 국내 창업자가 미국 법인으로 세운 유망 기업이 많은데 그간 국민성장펀드 투자...",
+          "url": "https://www.mk.co.kr/article/12238554",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-20",
+          "published_at": "2026-12-20T21:41:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "국민성장펀드 1호 투자 본격화…GP별 ‘주특기’ 전면에",
+          "summary": "선정된 사모펀드(PEF) 운용사들이 ‘마수걸이 딜’이라는 상징성을 감안해 저마다의 투자 색채와... 지난달 말 결성한 1조원 규모의 ‘케이스케일업 펀드’ 자금으로 인공지능(AI) 데이터센터 전력·냉각 설루션 기업...",
+          "url": "https://biz.heraldcorp.com/article/10974354",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-21",
+          "published_at": "2026-12-21T04:30:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "[기자수첩] '빈티지 쏠림' 부추기는 초장기기술투자펀드",
+          "summary": "정부는 국민성장펀드를 통해 존속기간 13~15년의 '초장기기술투자펀드'를 만들기로 했다. 긴 안목으로... 하지만 취지가 무색하게 운용사의 조기 집행을 유도하는 구조가 담겼다. 최초 2년은 투자잔액과 미투자 약정액...",
+          "url": "https://www.mt.co.kr/opinion/2026/12/21/2026121710380913966",
+          "source_label": "머니투데이"
         }
       ]
     },
@@ -5408,42 +5628,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-20",
-      "title": "앤트로픽, 'AI 신약' 연구 나서…샌프란시스코에 생물학 실험실 구축",
-      "url": "https://www.g-enews.com/view.php?ud=202609201040013512153ddfb15a_1",
-      "source_label": "글로벌이코노믹"
-    },
-    {
-      "date": "2026-09-20",
-      "title": "[단독] 기금 ‘위험관리’ 한도 초과…예금으로 逆머니무브",
-      "url": "https://www.sedaily.com/article/20093127",
-      "source_label": "서울경제"
-    },
-    {
-      "date": "2026-09-21",
-      "title": "은행계 VC, 직접투자 넘어 모펀드로 확장…벤처투자 '큰손' 부상",
-      "url": "https://www.news1.kr/industry/sb-founded/6295653",
-      "source_label": "뉴스1"
-    },
-    {
-      "date": "2026-09-21",
-      "title": "삼성, HBM 격차 37%p→17%p…하이닉스 턱밑 추격",
-      "url": "https://www.sedaily.com/article/20093318",
-      "source_label": "서울경제"
-    },
-    {
-      "date": "2026-09-21",
-      "title": "\"매칭·금융·세제 연계로 사업승계\"…기보, 기업승계 M&A 해법 제시",
-      "url": "https://www.news1.kr/industry/sb-founded/6297525",
-      "source_label": "뉴스1"
-    },
-    {
-      "date": "2026-09-21",
-      "title": "기보, 서울서 제3차 '2026 기업승계 M&A 브릿지 포럼' 성료",
-      "url": "https://www.ajunews.com/view/20260921162443589",
-      "source_label": "아주경제"
-    },
     {
       "date": "2026-09-22",
       "title": "기보, 기업승계 中企 대상 M&A 세제·법률 지원 확대",
@@ -5707,6 +5891,42 @@
       "title": "\"IPO까지 14.4년…세컨더리 등 회수시장 다각화해야\"",
       "url": "https://view.asiae.co.kr/article/2026100817483955989",
       "source_label": "아시아경제"
+    },
+    {
+      "date": "2026-10-10",
+      "title": "금융硏 \"금융사 해외 진출 방식 변해야…정책금융 M&A펀드 필요\"",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4438530",
+      "source_label": "연합인포맥스"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "나랏돈 1926억 풀면서…제 발등 찍은 산은-기은-수은",
+      "url": "https://dealsite.co.kr/articles/170309",
+      "source_label": "딜인사이트"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "플랫폼 매출 83% 알테오젠…자체 생산·판매로 성장축 넓힌다",
+      "url": "https://www.newspim.com/news/view/20261012000716",
+      "source_label": "뉴스핌"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "[롯데손보 M&A] 적자 손보사에 베팅…리딩금융 탈환 승부수 던진 신한금...",
+      "url": "https://dealsite.co.kr/articles/170561",
+      "source_label": "딜인사이트"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "[마켓인]카페 짓는 지역투자는 그만…농업에서 성장동력 찾는다",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04487046645612592&mediaCodeNo=257",
+      "source_label": "이데일리"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "디지털·장기보험 역량 결합…교차판매 성과로",
+      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202610131612566200105322",
+      "source_label": "더벨"
     }
   ]
 }

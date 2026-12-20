@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:11:23.223538+00:00",
+  "generated_at": "2026-12-20T22:11:15.800272+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,36 @@
     }
   },
   "releases": [
+    {
+      "title": "‘27년 정책금융 계획 260.5조원 중 160조원을 5대 중점분야에 집중 공급 - 제15차 정책금융지원협의회 개최",
+      "date": "2026-12-18",
+      "url": "https://www.fsc.go.kr/no010101/88411",
+      "agency": "금융위"
+    },
+    {
+      "title": "[보도참고] 「제9차 한미전략투자 운영위원회」 개최, 텍사스 가스복합화력발전 프로젝트 2차 투자금 76억불 집행 의결",
+      "date": "2026-12-18",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080273&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "비상경제장관회의 개최",
+      "date": "2026-12-18",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080270&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "공정거래위원장, 주한미국상공회의소(AMCHAM) 특별 간담회 개최",
+      "date": "2026-12-18",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48369",
+      "agency": "공정위"
+    },
+    {
+      "title": "(주)일룸의 대리점법 위반행위 제재",
+      "date": "2026-12-18",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48368",
+      "agency": "공정위"
+    },
     {
       "title": "주주권익 제고를 위한 기업공시 개선방안 등 2026년 하반기 적극행정 우수공무원 시상",
       "date": "2026-12-17",
@@ -152,12 +182,6 @@
       "agency": "금융위"
     },
     {
-      "title": "수출 1조불 달성 성과 확산을 위한 수출 플러스 간담회 개최",
-      "date": "2026-12-15",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080238&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "공공부문의 입찰담합 근절을 위한 제26회 관계기관 협의회 개최",
       "date": "2026-12-15",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48354",
@@ -176,33 +200,9 @@
       "agency": "공정위"
     },
     {
-      "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내 - FIU, 가상자산 보관·관리업자의 교환중개 업무 추가 변경신고 수리 결정",
-      "date": "2026-12-14",
-      "url": "https://www.fsc.go.kr/no010101/88365",
-      "agency": "금융위"
-    },
-    {
       "title": "공정위원장, 경제협력개발기구(OECD) 경쟁위원회 부의장 2년 연속 선출",
       "date": "2026-12-14",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48347",
-      "agency": "공정위"
-    },
-    {
-      "title": "마이스터건설㈜, 하도급대금 미지급행위 제재",
-      "date": "2026-12-14",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48346",
-      "agency": "공정위"
-    },
-    {
-      "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
-      "date": "2026-12-13",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080223&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "2026년 소비자중심경영(CCM) 지정확인서 수여 및 우수기업 포상",
-      "date": "2026-12-11",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48340",
       "agency": "공정위"
     }
   ]
