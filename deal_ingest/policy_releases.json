@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:11:15.800272+00:00",
+  "generated_at": "2026-12-21T22:11:35.375074+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,90 @@
     }
   },
   "releases": [
+    {
+      "title": "상호금융권의 구조적 문제 해결과 미래 대응을 위해 관계기관과 민간 전문가가 힘을 모으겠습니다.",
+      "date": "2026-12-21",
+      "url": "https://www.fsc.go.kr/no010101/88433",
+      "agency": "금융위"
+    },
+    {
+      "title": "국민성장펀드가 K-바이오 산업의 글로벌 도약을 뒷받침하겠습니다. - 이억원 금융위원장, 대전 바이오산업 현장을 찾아 업계의견 청취",
+      "date": "2026-12-21",
+      "url": "https://www.fsc.go.kr/no010101/88431",
+      "agency": "금융위"
+    },
+    {
+      "title": "이억원 금융위원장, 포용금융을 확산하는 ‘사람 살리는 금융’ 릴레이 캠페인 동참",
+      "date": "2026-12-21",
+      "url": "https://www.fsc.go.kr/no010101/88429",
+      "agency": "금융위"
+    },
+    {
+      "title": "복잡한 고민은 한 곳에, 든든한 지원은 한 번에 - 「대전 서민금융 복합지원센터」 개소 및 「’27년 복합지원 업무계획」 발표",
+      "date": "2026-12-21",
+      "url": "https://www.fsc.go.kr/no010101/88426",
+      "agency": "금융위"
+    },
+    {
+      "title": "’26년 4분기 혁신금융서비스 지정 정기신청 개시",
+      "date": "2026-12-21",
+      "url": "https://www.fsc.go.kr/no010101/88421",
+      "agency": "금융위"
+    },
+    {
+      "title": "온·오프라인 통합 부채증명서로 개인회생·파산 부채증빙 부담을 덜어드립니다.",
+      "date": "2026-12-21",
+      "url": "https://www.fsc.go.kr/no010101/88419",
+      "agency": "금융위"
+    },
+    {
+      "title": "대외경제협력기금(EDCF) 기업 간담회 개최",
+      "date": "2026-12-21",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080288&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "제7차 범부처 EDCF 사업심의위원회 개최",
+      "date": "2026-12-21",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080276&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "중소기업기술마켓 도약 한마당 개최",
+      "date": "2026-12-21",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080292&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "디지털자산 과세 민관합동 워킹그룹 출범",
+      "date": "2026-12-21",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080275&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "[보도참고] 양극화 완화 국민 정책제안 공모 실시중",
+      "date": "2026-12-21",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080278&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "해약환급금 미지급 선불식 할부거래업자 제재",
+      "date": "2026-12-21",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48373",
+      "agency": "공정위"
+    },
+    {
+      "title": "제18차 소비자정책위원회 개최",
+      "date": "2026-12-21",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48372",
+      "agency": "공정위"
+    },
+    {
+      "title": "경제현안간담회 개최",
+      "date": "2026-12-20",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080279&menuNo=4010100",
+      "agency": "기재부"
+    },
     {
       "title": "‘27년 정책금융 계획 260.5조원 중 160조원을 5대 중점분야에 집중 공급 - 제15차 정책금융지원협의회 개최",
       "date": "2026-12-18",
@@ -98,60 +182,6 @@
       "agency": "금융위"
     },
     {
-      "title": "증권사 유동성 관리 강화를 위한 ｢금융투자업규정｣ 개정안 의결",
-      "date": "2026-12-16",
-      "url": "https://www.fsc.go.kr/no010101/88378",
-      "agency": "금융위"
-    },
-    {
-      "title": "제4차 「외환건전성협의회 겸 MSCI 선진국 지수 편입추진 TF」 개최",
-      "date": "2026-12-16",
-      "url": "https://www.fsc.go.kr/no010101/88375",
-      "agency": "금융위"
-    },
-    {
-      "title": "상호저축은행법 시행령·감독규정 개정안 입법·규정변경예고 실시(‘26.12.16.~‘27.1.25.)",
-      "date": "2026-12-16",
-      "url": "https://www.fsc.go.kr/no010101/88371",
-      "agency": "금융위"
-    },
-    {
-      "title": "제14차 관계부처 합동 일자리전담반(TF) 개최",
-      "date": "2026-12-16",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080241&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "국가바이오혁신위원회 제2차 전체회의 개최",
-      "date": "2026-12-16",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080256&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "제4차 외환건전성협의회 겸 MSCI 선진국 지수 편입 추진 TF 회의 개최",
-      "date": "2026-12-16",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080254&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "거시경제·정책 전문가 간담회 개최",
-      "date": "2026-12-16",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080247&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "국제입찰 대상금액 변경 고시",
-      "date": "2026-12-16",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080243&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "[보도참고] '26.11월 고용동향 및 평가",
-      "date": "2026-12-16",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080242&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "「온라인 광고대행 불법행위 대응 TF」 6개 광고대행업체 수사 의뢰",
       "date": "2026-12-16",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48359",
@@ -164,24 +194,6 @@
       "agency": "공정위"
     },
     {
-      "title": "’27년에는 “자금세탁방지 위험기반감독(RBS) 체계”를 더욱 강화합니다.",
-      "date": "2026-12-15",
-      "url": "https://www.fsc.go.kr/no010101/88370",
-      "agency": "금융위"
-    },
-    {
-      "title": "대전환위 보도참고 > > 자본시장 대전환위원회, 재정경제부와 자본시장 발전을 위한 정책 협의 개최",
-      "date": "2026-12-15",
-      "url": "https://www.fsc.go.kr/no010101/88369",
-      "agency": "금융위"
-    },
-    {
-      "title": "PG업 정산자금 보호 및 경영건전성 확보를 위한 ｢전자금융거래법 시행령｣ 개정안 국무회의 의결",
-      "date": "2026-12-15",
-      "url": "https://www.fsc.go.kr/no010101/88368",
-      "agency": "금융위"
-    },
-    {
       "title": "공공부문의 입찰담합 근절을 위한 제26회 관계기관 협의회 개최",
       "date": "2026-12-15",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48354",
@@ -191,18 +203,6 @@
       "title": "이동형 TV 5종 품질 비교정보 제공",
       "date": "2026-12-15",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48353",
-      "agency": "공정위"
-    },
-    {
-      "title": "동의의결규칙 개정안 행정예고",
-      "date": "2026-12-15",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48352",
-      "agency": "공정위"
-    },
-    {
-      "title": "공정위원장, 경제협력개발기구(OECD) 경쟁위원회 부의장 2년 연속 선출",
-      "date": "2026-12-14",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48347",
       "agency": "공정위"
     }
   ]
