@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:11:22.532243+00:00",
+  "generated_at": "2026-12-22T22:11:14.501674+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-21T22:11:22.532144+00:00",
+    "sheet_synced_at": "2026-12-22T22:11:14.501591+00:00",
     "approved_count": 44,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -656,6 +656,31 @@
           "status_label": "관련 동향",
           "url": "https://www.mt.co.kr/finance/2026/12/15/2026121414461672712",
           "source": "머니투데이"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "생산적 금융 5년 공급계획 1564조원으로 확대…9월말까지 332.9조원 집행",
+          "methods": [
+            "출자"
+          ],
+          "amount": "19조",
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.newsis.com/view/NISX20261222_0003918868",
+          "source": "뉴시스"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "생산적 금융 '1564조'…금융권 돈줄, 대출에서 투자로",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://news.bizwatch.co.kr/article/finance/2026/12/22/0010",
+          "source": "비즈워치"
         }
       ]
     },
@@ -3804,6 +3829,346 @@
   ],
   "news_discovered": [
     {
+      "company_name": "스틱인베",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "1조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-11-27",
+      "last_seen": "2026-12-22",
+      "timeline": [
+        {
+          "date": "2026-11-27",
+          "event": "스틱인베, 국민성장펀드 업고 1兆 블라인드펀드 결성",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.hankyung.com/article/202611275150r",
+          "source": "한국경제"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "스틱인베, 1조 스케일업 펀드 결성 [시그널]",
+          "methods": [
+            "출자"
+          ],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.sedaily.com/article/20122399",
+          "source": "서울경제"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "스틱인베, 1조 스케일업 펀드 결성…목표액 '두 배'",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.etoday.co.kr/news/view/2656571",
+          "source": "이투데이"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "스틱인베, ‘1조’ 국민성장펀드 스케일업 1호 펀드 결성",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.mk.co.kr/article/12225301",
+          "source": "매일경제"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "스틱인베, 1조 펀드 첫 투자처는 ‘AI 데이터센터’ 이온…700억 투입",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/17/YB33CORS2ZG2VIJTUXYIX3QPIE/",
+          "source": "조선일보"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.mk.co.kr/article/12236676",
+          "source": "매일경제"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "스틱인베, 리더십 개편…곽동걸 대표파트너·채진호 CIO 승진",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://dealsite.co.kr/articles/175115",
+          "source": "딜인사이트"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "스틱인베, 곽동걸 CEO 대표파트너로 선임… CIO에 채진호 대표",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.mk.co.kr/article/12240331",
+          "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "company_name": "스틱인베스트먼트",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "1조",
+      "status_code": "committed",
+      "status_label": "승인·확정",
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-22",
+      "timeline": [
+        {
+          "date": "2026-11-13",
+          "event": "스틱인베스트먼트, KEMI ESG 어워즈 우수상 수상",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://biz.heraldcorp.com/article/10935808",
+          "source": "헤럴드경제"
+        },
+        {
+          "date": "2026-11-13",
+          "event": "스틱인베스트먼트, KEMI ESG 어워즈 우수상 수상",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://biz.heraldcorp.com/article/10936218",
+          "source": "헤럴드경제"
+        },
+        {
+          "date": "2026-11-27",
+          "event": "스틱인베스트먼트, ESG 평가 3년 연속 최상위",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://biz.heraldcorp.com/article/10951505",
+          "source": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-03",
+          "event": "스틱인베스트먼트, 1조원 규모 국민성장펀드 스케일업 펀드 결성",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.yna.co.kr/view/AKR20261203167000008?input=1195m",
+          "source": "연합뉴스"
+        },
+        {
+          "date": "2026-12-04",
+          "event": "스틱인베스트먼트, 1조 규모 'K스케일업 펀드' 결성",
+          "methods": [
+            "출자"
+          ],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.mt.co.kr/stock/2026/12/04/2026120415384666766",
+          "source": "머니투데이"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "스틱인베스트먼트, 경영진 인사…\"리더십 강화·우량 투자 확대\"",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.yna.co.kr/view/AKR20261222084800008?input=1195m",
+          "source": "연합뉴스"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "스틱인베스트먼트, 리더십 개편…곽동걸 대표파트너 승진·채진호 CIO 선...",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.etoday.co.kr/news/view/2663982",
+          "source": "이투데이"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "스틱인베스트먼트, 곽동걸 대표파트너·채진호 CIO 승진",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://biz.heraldcorp.com/article/10977188",
+          "source": "헤럴드경제"
+        }
+      ]
+    },
+    {
+      "company_name": "발목",
+      "sector": null,
+      "methods": [],
+      "amount": "8800억원",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "event": "국민성장펀드 목표 초과 달성에도 장기 펀드는 '발목'",
+          "methods": [],
+          "amount": "8800억원",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.hankyung.com/article/202612212994r",
+          "source": "한국경제"
+        }
+      ]
+    },
+    {
+      "company_name": "파라투스인베",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": "2000억원",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "event": "파라투스인베, 국민성장펀드 투자 속도…'L&F·PS일렉' 자금 투입",
+          "methods": [
+            "출자"
+          ],
+          "amount": "2000억원",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.etoday.co.kr/news/view/2663883",
+          "source": "이투데이"
+        }
+      ]
+    },
+    {
+      "company_name": "경영·투자",
+      "sector": null,
+      "methods": [],
+      "amount": "1조",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "event": "스틱인베, '경영·투자' 리더십 재편…곽동걸 대표파트너·채진호 CIO 체...",
+          "methods": [],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.fnnews.com/news/202612221126187221",
+          "source": "파이낸셜뉴스"
+        }
+      ]
+    },
+    {
+      "company_name": "잔고",
+      "sector": null,
+      "methods": [
+        "출자",
+        "대출"
+      ],
+      "amount": "1조",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "event": "생산적 금융 9월 말까지 333조 공급…기업대출·투자잔고 1년새 114조 ↑",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://view.asiae.co.kr/article/2026122211382417627",
+          "source": "아시아경제"
+        }
+      ]
+    },
+    {
+      "company_name": "잔액",
+      "sector": null,
+      "methods": [
+        "출자",
+        "대출"
+      ],
+      "amount": "1조",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "event": "5대 금융·국책은행 2곳, 기업대출·투자 잔액 1년 새 114조원 늘어",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": "1조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/22/5E2ZXP4J4BANNAOUYY7NKDHMHQ/",
+          "source": "조선일보"
+        }
+      ]
+    },
+    {
+      "company_name": "금융권",
+      "sector": null,
+      "methods": [],
+      "amount": "9000억원",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "timeline": [
+        {
+          "date": "2026-12-22",
+          "event": "금융권, 올해 생산적 금융 332조 공급…내년엔 AI·지역기업 지원 확대",
+          "methods": [],
+          "amount": "9000억원",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03729366645681144&mediaCodeNo=257",
+          "source": "이데일리"
+        }
+      ]
+    },
+    {
       "company_name": "주특기",
       "sector": null,
       "methods": [],
@@ -4195,82 +4560,6 @@
           "status_label": "승인·확정",
           "url": "https://www.newspim.com/news/view/20261218000655",
           "source": "뉴스핌"
-        }
-      ]
-    },
-    {
-      "company_name": "스틱인베",
-      "sector": null,
-      "methods": [
-        "출자"
-      ],
-      "amount": "1조",
-      "status_code": "committed",
-      "status_label": "승인·확정",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-12-17",
-      "timeline": [
-        {
-          "date": "2026-11-27",
-          "event": "스틱인베, 국민성장펀드 업고 1兆 블라인드펀드 결성",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://www.hankyung.com/article/202611275150r",
-          "source": "한국경제"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "스틱인베, 1조 스케일업 펀드 결성 [시그널]",
-          "methods": [
-            "출자"
-          ],
-          "amount": "1조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.sedaily.com/article/20122399",
-          "source": "서울경제"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "스틱인베, 1조 스케일업 펀드 결성…목표액 '두 배'",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.etoday.co.kr/news/view/2656571",
-          "source": "이투데이"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "스틱인베, ‘1조’ 국민성장펀드 스케일업 1호 펀드 결성",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.mk.co.kr/article/12225301",
-          "source": "매일경제"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "스틱인베, 1조 펀드 첫 투자처는 ‘AI 데이터센터’ 이온…700억 투입",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://biz.chosun.com/stock/stock_general/2026/12/17/YB33CORS2ZG2VIJTUXYIX3QPIE/",
-          "source": "조선일보"
-        },
-        {
-          "date": "2026-12-17",
-          "event": "스틱인베, 국민성장펀드 첫 투자처로 전력·냉각社 이온 낙점",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://www.mk.co.kr/article/12236676",
-          "source": "매일경제"
         }
       ]
     },
@@ -5061,72 +5350,6 @@
           "status_label": "승인·확정",
           "url": "https://www.g-enews.com/view.php?ud=202612051122466839fbbec65dfb_1",
           "source": "글로벌이코노믹"
-        }
-      ]
-    },
-    {
-      "company_name": "스틱인베스트먼트",
-      "sector": null,
-      "methods": [
-        "출자"
-      ],
-      "amount": "1조",
-      "status_code": "committed",
-      "status_label": "승인·확정",
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-12-04",
-      "timeline": [
-        {
-          "date": "2026-11-13",
-          "event": "스틱인베스트먼트, KEMI ESG 어워즈 우수상 수상",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://biz.heraldcorp.com/article/10935808",
-          "source": "헤럴드경제"
-        },
-        {
-          "date": "2026-11-13",
-          "event": "스틱인베스트먼트, KEMI ESG 어워즈 우수상 수상",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://biz.heraldcorp.com/article/10936218",
-          "source": "헤럴드경제"
-        },
-        {
-          "date": "2026-11-27",
-          "event": "스틱인베스트먼트, ESG 평가 3년 연속 최상위",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "committed",
-          "status_label": "승인·확정",
-          "url": "https://biz.heraldcorp.com/article/10951505",
-          "source": "헤럴드경제"
-        },
-        {
-          "date": "2026-12-03",
-          "event": "스틱인베스트먼트, 1조원 규모 국민성장펀드 스케일업 펀드 결성",
-          "methods": [],
-          "amount": "1조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.yna.co.kr/view/AKR20261203167000008?input=1195m",
-          "source": "연합뉴스"
-        },
-        {
-          "date": "2026-12-04",
-          "event": "스틱인베스트먼트, 1조 규모 'K스케일업 펀드' 결성",
-          "methods": [
-            "출자"
-          ],
-          "amount": "1조",
-          "status_code": "mention",
-          "status_label": "관련 동향",
-          "url": "https://www.mt.co.kr/stock/2026/12/04/2026120415384666766",
-          "source": "머니투데이"
         }
       ]
     },
@@ -12590,90 +12813,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-12-02",
-      "title": "국민성장 블라인드 펀드, 7.2조 조기 결성…이달부터 집중 투자",
-      "url": "https://www.ajunews.com/view/20261202084329938",
-      "source": "아주경제"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "국민성장 정책성 펀드 7.2조 조기 조성...목표액 2배 육박",
-      "url": "https://www.fnnews.com/news/202612021533420147",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "[더벨][증안펀드 재가동] 국민성장펀드에 증안펀드까지…금융권 자금 배...",
-      "url": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611301605365040107746",
-      "source": "더벨"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "우량기업에 '안전 투자'…모험 잊은 국민성장펀드",
-      "url": "https://www.hankyung.com/article/2026120254061",
-      "source": "한국경제"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "[벤처캐피탈리스트] [국민성장 GP] \"심사는 짧게 밸류업은 길게\"…지역...",
-      "url": "https://dealsite.co.kr/articles/173756",
-      "source": "딜인사이트"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "금융위 내년 예산 9.6조 확정…서민·청년 금융지원 확대",
-      "url": "https://www.ajunews.com/view/20261203145818970",
-      "source": "아주경제"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "금융위 내년 예산 9.6조원… 햇살론 이자 절반 돌려준다",
-      "url": "https://biz.chosun.com/stock/finance/2026/12/03/77XGUQ2J5JFGDKS4ZYR2IS3NV4/",
-      "source": "조선일보"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "금융위 내년 예산 9.6조원 확정…올해보다 두 배 늘어",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03581766645674912&mediaCodeNo=257",
-      "source": "이데일리"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "‘1兆 실탄’ 장전한 스틱…국민성장펀드 결성 마무리",
-      "url": "https://biz.heraldcorp.com/article/10958386",
-      "source": "헤럴드경제"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "“7% 이자, 3%대 됐네요”…빚 잘 갚은 중저신용자, 대출 문턱 낮춘다",
-      "url": "https://www.mk.co.kr/article/12225285",
-      "source": "매일경제"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "금융위, 내년도 예산 2배 증가한 '9.6조원'...서민금융 등 지원 확대",
-      "url": "https://www.fnnews.com/news/202612031700110578",
-      "source": "파이낸셜뉴스"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "성과와 한계 교차한 국민성장펀드, 더 커지는 2년차에도 동력 유지할까",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480172.html",
-      "source": "인베스트조선"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "모험자본 7조 풀리는데 출구는 좁다…AI 기업가치 과열 우려",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448010",
-      "source": "연합인포맥스"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "\"국민성장펀드로 모험자본 공급↑… 회수시장 활성화해야\"-메리츠",
-      "url": "https://www.mt.co.kr/stock/2026/12/04/2026120408083676131",
-      "source": "머니투데이"
-    },
-    {
       "date": "2026-12-06",
       "title": "대한항공 방산 날개다나…항공우주 매출 1조원 돌파 눈앞",
       "url": "https://www.yna.co.kr/view/AKR20261205031500003?input=1195m",
@@ -13188,8 +13327,92 @@
       "title": "[Invest]PEF연합회, 상근부회장 숏리스트 5명 압축…연초 관료 영입 본격...",
       "url": "https://www.investchosun.com/site/data/html_dir/2026/12/21/2026122180095.html",
       "source": "인베스트조선"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "[이재명 경제학②] 국가가 투자자가 된다…하이브리드 재정 시대",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450709",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "벤처캐피탈협회, 제17대 회장 선출 돌입…정책 대응 과제 산적",
+      "url": "https://www.etoday.co.kr/news/view/2663826",
+      "source": "이투데이"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "[2027 경제정책]반도체 넘어 AI·원전·양자까지…미래 먹거리 선점 총력",
+      "url": "https://view.asiae.co.kr/article/2026122209335582064",
+      "source": "아시아경제"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "국민성장펀드 5년간 200조로 키운다…내년 40조 중 40% 이상 지방에",
+      "url": "https://www.news1.kr/finance/general-finance/6394109",
+      "source": "뉴스1"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "국민성장펀드로 첨단산업 지원 30조→40조…정책금융 160조 공급 [2027 경...",
+      "url": "https://www.newsis.com/view/NISX20261221_0003918368",
+      "source": "뉴시스"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "내년 3.9% 성장…민생 안정·양극화 해소 총력[2027경제정책]",
+      "url": "https://www.etoday.co.kr/news/view/2663736",
+      "source": "이투데이"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "'생산적 금융' 9월까지 332.9조원 공급...5년 계획 1564조로 확대",
+      "url": "https://www.newspim.com/news/view/20261222000458",
+      "source": "뉴스핌"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "5대 금융지주·산은·기은, 기업대출·투자 114조↑…가계대출의 6배",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450809",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "스틱인베스트먼트, 리더십 개편… 곽동걸 대표파트너 승진",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/22/UDDNW2IJEJGJLDUEFWMS7IUIS4/",
+      "source": "조선일보"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "스틱인베스트먼트, 곽동걸 CEO 대표파트너로 승진",
+      "url": "https://www.mt.co.kr/stock/2026/12/22/2026122214014358879",
+      "source": "머니투데이"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "스틱인베스트먼트 리더십 개편…곽동걸 대표파트너 승진",
+      "url": "https://www.hankyung.com/article/202612225435r",
+      "source": "한국경제"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "스틱인베 조직개편…곽동걸 대표파트너·채진호 CIO 내정",
+      "url": "https://view.asiae.co.kr/article/2026122215071048317",
+      "source": "아시아경제"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "141억 마중물로 1.5조 사업 물꼬 튼 경북",
+      "url": "https://www.sedaily.com/article/20129862",
+      "source": "서울경제"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "대형 증권사 모험자본 의무 20%로… 기업 성장 지원",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003963",
+      "source": "조선일보"
     }
   ],
-  "matched_articles_this_run": 514,
+  "matched_articles_this_run": 534,
   "confirmed_deals_count": 16
 }

@@ -1,96 +1,19 @@
 {
-  "generated_at": "2026-12-21T22:11:21.629231+00:00",
+  "generated_at": "2026-12-22T22:11:13.517002+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 798,
+  "total_policy_articles": 826,
   "matched_funds_count": 3,
-  "unmatched_count": 289,
+  "unmatched_count": 297,
   "funds": [
     {
       "fund_name": "국민성장펀드",
       "current_stage_code": "closed",
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
-      "first_seen": "2026-09-23",
+      "first_seen": "2026-09-26",
       "last_updated": "2026-12-22",
-      "event_count": 505,
+      "event_count": 525,
       "timeline": [
-        {
-          "date": "2026-09-23",
-          "published_at": "2026-09-23T07:02:00+09:00",
-          "stage_code": "size_confirmed",
-          "stage_label": "규모 확정",
-          "amount": "3500억원",
-          "title": "박상진號 산업은행, 기업에서 지역 생태계로 피지컬AI 금융 '확장' [금융...",
-          "summary": "지난 8월 국민성장펀드는 원익로보틱스가 전북 완주에 로봇핸드 생산공장과 AX센터를 구축하는 사업에 총 3500억원의 직접 지분투자를 승인했다. 이 가운데 1500억원은 첨단전략산업기금이 전환우선주 방식으로 투자하고...",
-          "url": "https://www.fntimes.com/html/view.php?ud=2026092217371710485e6e69892f_18",
-          "source_label": "한국금융신문"
-        },
-        {
-          "date": "2026-09-23",
-          "published_at": "2026-09-23T08:09:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "120억원",
-          "title": "PKC, 국민성장펀드 지원 대상 선정",
-          "summary": "PKC가 국민성장펀드 첨단전략산업기금 지원 대상으로 선정됐다. 23일 금융위원회 기금운용심의회에 따르면 PKC는 반도체용 고순도 염소가스 생산설비 증설 사업을 위해 정책금융 저리대출 120억원을 지원받는다. 이번...",
-          "url": "https://view.asiae.co.kr/article/2026092308095257102",
-          "source_label": "아시아경제"
-        },
-        {
-          "date": "2026-09-23",
-          "published_at": "2026-09-23T08:13:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "120억원",
-          "title": "PKC, 국민성장펀드 첨단전략산업기금 지원 대상 선정",
-          "summary": "금융위원회의 국민성장펀드 첨단전략산업기금 지원 대상으로 선정됐다고 23일 밝혔다. 회사 측에 따르면 PKC는 반도체용 고순도 염소가스 생산설비 증설 사업을 위해 정책금융 저리대출 120억원을 지원받는다. 이번 설비...",
-          "url": "https://www.newsis.com/view/NISX20260923_0003801280",
-          "source_label": "뉴시스"
-        },
-        {
-          "date": "2026-09-23",
-          "published_at": "2026-09-23T09:16:00+09:00",
-          "stage_code": "size_confirmed",
-          "stage_label": "규모 확정",
-          "amount": "150억원",
-          "title": "PKC, 국내 유일 반도체 염소가스 양산 기업…국민성장펀드 지원 대상 선...",
-          "summary": "PKC는 반도체 식각 공정에 쓰이는 고순도 염소가스 생산설비 증설을 위해 총 150억원을 투입하며, 이 중 120억원을 정책금융 저리대출로 지원받는다. 국민성장펀드는 기술력과 사업 타당성은 물론 비재무적 리스크까지...",
-          "url": "https://www.etoday.co.kr/news/view/2628924",
-          "source_label": "이투데이"
-        },
-        {
-          "date": "2026-09-23",
-          "published_at": "2026-09-23T09:27:00+09:00",
-          "stage_code": "lp_commit",
-          "stage_label": "LP 출자 확정",
-          "amount": "1조 6000억",
-          "title": "‘보조금→투자 설계’…정책금융으로 판 키우는 경북",
-          "summary": "경북도는 현재 4개 지역활성화투자펀드 사업에 누적 141억 원을 출자해 약 1조 6000억 원 규모의 지역... 장기대출로 지원한다. 경북도는 국민성장펀드를 활용한 투자를 지역 기업 전반으로 확산한다는 구상이다. 기술...",
-          "url": "https://www.sedaily.com/article/20094323",
-          "source_label": "서울경제"
-        },
-        {
-          "date": "2026-09-23",
-          "published_at": "2026-09-23T10:11:00+09:00",
-          "stage_code": "gp_open",
-          "stage_label": "GP 모집",
-          "amount": null,
-          "title": "국민성장 초장기펀드 위탁운용사 숏리스트 14곳 선정",
-          "summary": "오는 10월 중 최종 GP 7곳이 선정될 예정이다. 23일 투자업계에 따르면 국민성장펀드 초장기기술투자펀드... 국내에서 처음 선보이는 구조인 만큼 출자기관이 전체 펀드의 77~78%를 출자하고, 나머지는 GP 출자금과...",
-          "url": "https://www.hankyung.com/article/202609232876r",
-          "source_label": "한국경제"
-        },
-        {
-          "date": "2026-09-23",
-          "published_at": "2026-09-23T16:11:00+09:00",
-          "stage_code": "uncategorized",
-          "stage_label": "단계 미상",
-          "amount": "200조",
-          "title": "[단독] 베슬AI, 2000억 투자유치 추진",
-          "summary": "국민성장펀드의 투자 여부 및 규모 등은 투자심의위원회와 기금운용심의회를 거쳐 정해질 전망이다. 국민성장펀드는 첨단전략산업 육성을 위해 정부 주도로 5년간 200조원 규모로 조성하는 정책 펀드다. 베슬AI는...",
-          "url": "https://www.hankyung.com/article/2026092339641",
-          "source_label": "한국경제"
-        },
         {
           "date": "2026-09-26",
           "published_at": "2026-09-26T02:08:00+09:00",
@@ -5568,6 +5491,303 @@
           "summary": "집행위원회 소속 15개 운용사가 모두 찬성했다. 협의회 회원사는 100여곳으로 늘었다. 상근 조직을 운영할... 국민성장펀드의 투자 대상과 민간 운용사의 참여 범위를 놓고도 업계 차원에서 의견을 전달할 필요성이...",
           "url": "https://www.investchosun.com/site/data/html_dir/2026/12/21/2026122180095.html",
           "source_label": "인베스트조선"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T08:32:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "39조4",
+          "title": "[이재명 경제학②] 국가가 투자자가 된다…하이브리드 재정 시대",
+          "summary": "지난 17일 열린 첫 기금운용심의회에서는 올해 초과세수 중 39조4천억원을 기금에 전입하기로 했다. 이에... 물론 국민성장펀드는 민관 정책금융 공급 계획이고 미래대응기금은 세수 적립과 사업 지출, 자금 운용을...",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450709",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T09:36:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "벤처캐피탈협회, 제17대 회장 선출 돌입…정책 대응 과제 산적",
+          "summary": "차기 집행부가 출범하는 만큼 정책당국과의 소통 역량과 기존 정책 과제의 추진 연속성이 이번 회장 선출의 주요 판단 기준이 될 것으로 보인다. VC 업계 관계자는 “국민성장펀드 출범과 코스닥 시장 활성화 등 벤처투자...",
+          "url": "https://www.etoday.co.kr/news/view/2663826",
+          "source_label": "이투데이"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T10:27:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "8800억원",
+          "title": "국민성장펀드 목표 초과 달성에도 장기 펀드는 '발목'",
+          "summary": "반면 목표액 8800억원인 초장기기술투자펀드는 결성 기한이 2주도 남지 않은 가운데 여전히 자금 모집을 진행 중이다. 8800억원 가운데 약 77%인 6800억원을 첨단전략산업기금 등 정책자금이 부담한다. 나머지 2000억원은...",
+          "url": "https://www.hankyung.com/article/202612212994r",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T10:30:00+09:00",
+          "stage_code": "planning",
+          "stage_label": "조성 계획",
+          "amount": "2조",
+          "title": "[2027 경제정책]반도체 넘어 AI·원전·양자까지…미래 먹거리 선점 총력",
+          "summary": "상생협력기금 내 전용 계정 신설과 상생보증 등을 통해 2030년까지 2조원 규모의 전용재원도 조성한다.... 국민성장펀드를 통한 첨단전략산업 지원 규모는 올해 30조원에서 내년 40조원으로 늘린다. 첨단전략산업과...",
+          "url": "https://view.asiae.co.kr/article/2026122209335582064",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T10:32:00+09:00",
+          "stage_code": "planning",
+          "stage_label": "조성 계획",
+          "amount": "200조",
+          "title": "국민성장펀드 5년간 200조로 키운다…내년 40조 중 40% 이상 지방에",
+          "summary": "정부가 첨단전략산업 육성과 지역경제 활성화를 위해 국민성장펀드 규모를 5년간 200조 원으로 확대한다.... 구체적인 국민성장펀드 운용계획은 내년 초 발표할 예정이다. 산업은행·기업은행·신용보증기금...",
+          "url": "https://www.news1.kr/finance/general-finance/6394109",
+          "source_label": "뉴스1"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T10:36:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "39조4000억",
+          "title": "내년 3.9% 성장…민생 안정·양극화 해소 총력[2027경제정책]",
+          "summary": "정부 연구개발(R&D) 예산은 39조4000억원으로, 국민성장펀드 첨단전략산업 지원 규모는 30조원에서... 미래대응기금을 활용해 내년 국채 발행물량을 17조5000억원 축소하고 2030년까지 GDP 대비 국가채무비율을 50% 이내로...",
+          "url": "https://www.etoday.co.kr/news/view/2663736",
+          "source_label": "이투데이"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T10:36:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "30조",
+          "title": "국민성장펀드로 첨단산업 지원 30조→40조…정책금융 160조 공급 [2027 경...",
+          "summary": "정부가 내년 국민성장펀드를 통한 첨단전략산업 지원 규모를 올해보다 10조원 늘어난 40조원으로 확대한다.... 지원하는 펀드다. 산업은행과 기업은행, 신용보증기금, 기술보증기금 등 정책금융기관을 통한 금융 지원...",
+          "url": "https://www.newsis.com/view/NISX20261221_0003918368",
+          "source_label": "뉴시스"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T11:14:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2000억원",
+          "title": "파라투스인베, 국민성장펀드 투자 속도…'L&F·PS일렉' 자금 투입",
+          "summary": "국내 사모펀드(PEF) 운용사 파라투스인베스트먼트가 국민성장펀드를 활용한 투자에 속도를 낸다. 이차전지... 국민성장펀드 출자를 받아 2000억원 규모의 블라인드펀드를 결성한 파라투스는 잇단 투자로 약정총액의 20...",
+          "url": "https://www.etoday.co.kr/news/view/2663883",
+          "source_label": "이투데이"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T11:16:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베스트먼트, 경영진 인사…\"리더십 강화·우량 투자 확대\"",
+          "summary": "곽동걸 대표파트너·이경형 시니어파트너로 각각 승진 사모펀드(PEF) 운용사 스틱인베스트먼트는 내년 1월... 대표 펀드매니저로서 1조원 규모의 국민성장펀드 스케일업 펀드 결성을 주도했다. 채 신임 CIO는 2010년...",
+          "url": "https://www.yna.co.kr/view/AKR20261222084800008?input=1195m",
+          "source_label": "연합뉴스"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T11:30:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베, '경영·투자' 리더십 재편…곽동걸 대표파트너·채진호 CIO 체...",
+          "summary": "국내 1세대 사모펀드(PEF) 운용사 스틱인베스트먼트가 경영과 투자 부문의 리더십을 재편한다. 창립 멤버인... 지난 11월에는 1조원 규모의 국민성장펀드 스케일업 펀드 결성을 주도했다. 곽 CEO는 \"이번 인사는 검증된...",
+          "url": "https://www.fnnews.com/news/202612221126187221",
+          "source_label": "파이낸셜뉴스"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:00:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베스트먼트, 리더십 개편…곽동걸 대표파트너 승진·채진호 CIO 선...",
+          "summary": "이투데이=유한새 기자 | 국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 핵심 경영진의 역할과 권한을... 지난달에는 1조원 규모의 국민성장펀드 스케일업 펀드 결성을 대표펀드매니저로서 주도했다....",
+          "url": "https://www.etoday.co.kr/news/view/2663982",
+          "source_label": "이투데이"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:00:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "1564조",
+          "title": "생산적 금융 5년 공급계획 1564조원으로 확대…9월말까지 332.9조원 집행",
+          "summary": "6%인 34조3000억원을 집행한 데 이어 내년 19조원을 공급할 예정이다. KB금융은 국민성장펀드 1호 메가프로젝트인 신안우이 해상풍력 금융주선을 마무리하고 간접투자부문(펀드)에 1조원 규모 펀드 출자 약정을...",
+          "url": "https://www.newsis.com/view/NISX20261222_0003918868",
+          "source_label": "뉴시스"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:00:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "9조",
+          "title": "'생산적 금융' 9월까지 332.9조원 공급...5년 계획 1564조로 확대",
+          "summary": "투자 잔고에는 국민성장펀드가 포함됐다. 가계대출은 857조원에서 875조원으로 18조원(2.1%) 증가했다.... 마무리하고, 국민성장펀드 간접투자 부문에 약 1조원 출자를 약정했다. 하나금융지주는 내년에 서남권...",
+          "url": "https://www.newspim.com/news/view/20261222000458",
+          "source_label": "뉴스핌"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:00:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "333조",
+          "title": "생산적 금융 9월 말까지 333조 공급…기업대출·투자잔고 1년새 114조 ↑",
+          "summary": "주요 금융기관의 기업대출과 투자 잔고는 1년새 114조원 증가하는 등 금융권의 자금 흐름도 기업·투자... KB금융지주는 국민성장펀드 간접투자 부문에 국내 금융그룹 중 최대 규모인 약 1조원의 출자를 약정했다....",
+          "url": "https://view.asiae.co.kr/article/2026122211382417627",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:01:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "114조",
+          "title": "5대 금융·국책은행 2곳, 기업대출·투자 잔액 1년 새 114조원 늘어",
+          "summary": "하나금융은 올해 ‘하나 모두성장 프로젝트’를 시작해 국민성장펀드 참여와 자체 투자, 기업 대출을... 마쳤고, 국민성장펀드 간접투자 부문에 약 1조원을 출자하기로 했다. 산업은행은 국민성장펀드가 11월...",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/22/5E2ZXP4J4BANNAOUYY7NKDHMHQ/",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:03:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "332조",
+          "title": "금융권, 올해 생산적 금융 332조 공급…내년엔 AI·지역기업 지원 확대",
+          "summary": "332조9000억원을 집행했다. 생산적 금융의 자금 흐름도 기업 중심으로 바뀌고 있다. 5대 금융지주와... 국민성장펀드 참여와 지역 중소·벤처기업 투자, 해상풍력 등 인프라 사업 금융주선도 지속했다. 내년에는 그룹별...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03729366645681144&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:04:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "114조",
+          "title": "5대 금융지주·산은·기은, 기업대출·투자 114조↑…가계대출의 6배",
+          "summary": "기업대출 잔액은 1천336조원에서 1천408조원으로 72조원(5.4%) 증가했고, 국민성장펀드를 포함한 투자 잔액은... 지방금융지주들은 지역 전략산업을 육성하기 위한 펀드 출자와 중소기업 중심의 영업점 평가체계 개편...",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450809",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:21:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베스트먼트, 곽동걸 대표파트너·채진호 CIO 승진",
+          "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트는 오는 2027년 1월 1일자로 경영진 인사를 단행한다고 22일 밝혔다.... 같은 해 11월 1조원 규모의 국민성장펀드 스케일업 펀드 결성을 대표펀드매니저로서 주도했다. 이번 인사는...",
+          "url": "https://biz.heraldcorp.com/article/10977188",
+          "source_label": "헤럴드경제"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T12:30:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "1564조",
+          "title": "생산적 금융 '1564조'…금융권 돈줄, 대출에서 투자로",
+          "summary": "생산적 금융이 본격 가동된 올해를 기점으로 금융권 자금 공급 방향이 가계대출 중심에서 기업대출과... KB금융은 신안우이 해상풍력 사업 금융주선을 마무리하고 국민성장펀드 간접투자에 약 1조원 출자를 약정했다....",
+          "url": "https://news.bizwatch.co.kr/article/finance/2026/12/22/0010",
+          "source_label": "비즈워치"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T14:01:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "스틱인베스트먼트, 리더십 개편… 곽동걸 대표파트너 승진",
+          "summary": "국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 다음 달 1일자로 경영진 인사를 단행한다고 22일 밝혔다.... 국민성장펀드 스케일업 펀드 결성을 주도했다. 곽 대표는 “이번 인사는 검증된 성과를 낸 리더들을...",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/22/UDDNW2IJEJGJLDUEFWMS7IUIS4/",
+          "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T14:04:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베, 리더십 개편…곽동걸 대표파트너·채진호 CIO 승진",
+          "summary": "국내 사모펀드(PEF) 운용사 스틱인베스트먼트가 리더십 개편에 나섰다. 곽동걸 최고경영자(CEO)가 대표... 지난달에는 대표 펀드 매니저로 1조원 규모의 국민성장펀드 스케일업 펀드 결성을 주도했다....",
+          "url": "https://dealsite.co.kr/articles/175115",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T14:15:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "스틱인베스트먼트, 곽동걸 CEO 대표파트너로 승진",
+          "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트는 곽동걸 최고경영책임자(CEO)가 대표파트너로 승진했다고 22일... 국민성장펀드 스케일업 펀드 결성해 펀드매니저 역량을 발휘했다. PE부문을 이끌어 온 채진호 시니어파트너는...",
+          "url": "https://www.mt.co.kr/stock/2026/12/22/2026122214014358879",
+          "source_label": "머니투데이"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T14:44:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "스틱인베스트먼트 리더십 개편…곽동걸 대표파트너 승진",
+          "summary": "국내 5대 사모펀드(PEF) 운용사 중 한 곳인 스틱인베스트먼트의 대표 파트너로 곽동걸 최고경영자(CEO)가... 국민성장펀드 스케일업 펀드 결성을 대표펀드매니저로서 주도했다. 이번 인사는 그간 성과를 입증한 핵심...",
+          "url": "https://www.hankyung.com/article/202612225435r",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T15:01:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베, 곽동걸 CEO 대표파트너로 선임… CIO에 채진호 대표",
+          "summary": "내년 1월 1일자 경영진 인사 PE 대표엔 이혁진 파트너 사모펀드(PEF) 운용사 스틱인베스트먼트가 내년 1월... 같은해 11월 1조원 규모 국민성장펀드 스케일업 펀드 결성을 대표펀드매니저로서 주도했다. 곽 CEO 겸 대표...",
+          "url": "https://www.mk.co.kr/article/12240331",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T15:07:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "1조",
+          "title": "스틱인베 조직개편…곽동걸 대표파트너·채진호 CIO 내정",
+          "summary": "사모펀드(PEF) 운용사 스틱인베스트먼트가 리더십을 개편하면서 곽동걸 최고경영자가 대표파트너 자리에... 지난 11월 1조원 규모 국민성장펀드 스케일업 펀드 결성도 대표펀드매니저로서 주도했다. 곽 CEO 겸...",
+          "url": "https://view.asiae.co.kr/article/2026122215071048317",
+          "source_label": "아시아경제"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T17:31:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "5조",
+          "title": "141억 마중물로 1.5조 사업 물꼬 튼 경북",
+          "summary": "4개 사업의 총사업비는 1조 5453억 원에 달하지만 경북도의 출자 규모는 141억 원에 불과하다. 이처럼 도... 투자금융주식회사는 지역활성화투자펀드·국민성장펀드 등 정책금융과 민간자본을 지역 사업에 연결하는...",
+          "url": "https://www.sedaily.com/article/20129862",
+          "source_label": "서울경제"
+        },
+        {
+          "date": "2026-12-22",
+          "published_at": "2026-12-22T17:46:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "대형 증권사 모험자본 의무 20%로… 기업 성장 지원",
+          "summary": "자기 신용으로 대규모 자금을 조달할 수 있는 만큼 그 일부를 은행 대출이나 회사채로 돈을 구하기 어려운... (VC)·신기술사업금융회사와 국민성장펀드 투자액 등이 모험자본으로 인정됐다. 내년부터는 출자재산의 50...",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003963",
+          "source_label": "조선일보"
         }
       ]
     },
@@ -5639,24 +5859,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-23",
-      "title": "기업 영업 찍어주고, ELS 위험 골라내고… 금융 AI의 진화",
-      "url": "https://www.donga.com/news/Economy/article/all/20260922/134714219/2",
-      "source_label": "동아일보"
-    },
-    {
-      "date": "2026-09-23",
-      "title": "[기업개선 2.0]③ 정부가 판 깔아라…기업·금융이 움직이는 '선제적 구...",
-      "url": "https://view.asiae.co.kr/article/2026091715380059845",
-      "source_label": "아시아경제"
-    },
-    {
-      "date": "2026-09-23",
-      "title": "모태펀드, 특허기술사업화펀드 GP에 수인베스트먼트 선정",
-      "url": "https://dealsite.co.kr/articles/169657",
-      "source_label": "딜인사이트"
-    },
     {
       "date": "2026-09-24",
       "title": "하나벤처스 하반기 민간모펀드, 23개 하우스 도전장",
@@ -5938,6 +6140,24 @@
       "title": "1560조 '생산적 금융' 푼다…삼정KPMG \"민간자본 유입 생태계 만들어야\"",
       "url": "https://www.etoday.co.kr/news/view/2635438",
       "source_label": "이투데이"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "골드만 '깜짝'-JP모간 '부진'…美 은행 실적 희비 \"금리, 양날의 검\"",
+      "url": "https://www.mt.co.kr/world/2026/10/14/2026101410590638247",
+      "source_label": "머니투데이"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "[단독] 기보, 올해도 中企 빚 1조 대신 갚을 판",
+      "url": "https://www.hankyung.com/article/2026101422021",
+      "source_label": "한국경제"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "기업은행, 반등 필요한 인니법인 외부 출신에 맡긴다",
+      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608261429469880103283",
+      "source_label": "더벨"
     }
   ]
 }
