@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T22:11:13.517002+00:00",
+  "generated_at": "2026-12-23T22:11:16.822640+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 826,
+  "total_policy_articles": 837,
   "matched_funds_count": 3,
-  "unmatched_count": 297,
+  "unmatched_count": 300,
   "funds": [
     {
       "fund_name": "국민성장펀드",
@@ -11,8 +11,8 @@
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
       "first_seen": "2026-09-26",
-      "last_updated": "2026-12-22",
-      "event_count": 525,
+      "last_updated": "2026-12-24",
+      "event_count": 533,
       "timeline": [
         {
           "date": "2026-09-26",
@@ -5788,6 +5788,94 @@
           "summary": "자기 신용으로 대규모 자금을 조달할 수 있는 만큼 그 일부를 은행 대출이나 회사채로 돈을 구하기 어려운... (VC)·신기술사업금융회사와 국민성장펀드 투자액 등이 모험자본으로 인정됐다. 내년부터는 출자재산의 50...",
           "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003963",
           "source_label": "조선일보"
+        },
+        {
+          "date": "2026-12-23",
+          "published_at": "2026-12-23T08:36:00+09:00",
+          "stage_code": "gp_open",
+          "stage_label": "GP 모집",
+          "amount": "3000억원",
+          "title": "[PE 리포트] 크레딧 강자 박찬우의 다음 수…ICS, 벤처투자로 확장",
+          "summary": "22일 투자은행(IB) 업계에 따르면 ICS는 KB인베와 공동으로 조성하는 3000억원 규모의 '정책금융기관 글로벌... 해당 출자사업의 대형 리그에서 위탁운용사(GP)로 선정됐다. 앞서 지난 6월 국민성장펀드 간접투자 부문 코스닥...",
+          "url": "https://dealsite.co.kr/articles/174978",
+          "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-23",
+          "published_at": "2026-12-23T10:01:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "한은·농협 등 174곳 지방 간다…산은·금감원은 서울 잔류",
+          "summary": "산업은행은 2023년 이전 공공기관으로 지정됐지만 국민성장펀드 등 첨단산업 투자와 동남권투자공사 설립... 종사자 전용 임대주택과 사택, 기숙사를 공급하고 전·월세 대출 소득 요건도 완화한다. 혁신도시는...",
+          "url": "https://www.hankyung.com/article/202612237182i",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-23",
+          "published_at": "2026-12-23T11:23:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": null,
+          "title": "금융기관 지방 이전…한은·예보·농협 '총력투쟁' vs 금감원·국책은행...",
+          "summary": "특히 예금보험공사가 정부 출자 없이 설립된 무자본특수법인이라는 점도 지적했다. 금융회사들이 납부한... 정부는 국민성장펀드 등 첨단전략산업 투자와 생산적 금융 지원, 동남권투자공사 설립 추진 등 여건 변화를...",
+          "url": "https://www.newspim.com/news/view/20261223000574",
+          "source_label": "뉴스핌"
+        },
+        {
+          "date": "2026-12-23",
+          "published_at": "2026-12-23T14:34:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "[현장] 한국은행·예보는 세종, 농협중앙회는 전북…국책銀 3사·금감원...",
+          "summary": "실제 예금보험기금 운용계획 등을 심의하는 예금보험위원회 위원 7명 중 4명이 예보 사장과 금융위 부위원장... 정부는 산업은행의 서울 잔류를 결정한 배경으로 국민성장펀드를 통한 첨단전략산업 투자와 생산적 금융...",
+          "url": "https://www.fntimes.com/html/view.php?ud=2026122312102119465e6e69892f_18",
+          "source_label": "한국금융신문"
+        },
+        {
+          "date": "2026-12-23",
+          "published_at": "2026-12-23T16:02:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "800억원",
+          "title": "국내 HVDC 케이블산실 'LS전선 동해'…글로벌 HVDC시장 이끈다",
+          "summary": "특히 이번 증설은 국민성장펀드가 강원도 소재 기업을 지원하는 첫 사례다. 금융위원회는 올해 6월 전체 투자금의 절반인 800억원을 10년간 저리로 대출하는 안건을 승인했다. 차세대 기술 확보에도 성과를 냈다....",
+          "url": "https://www.mk.co.kr/article/12241316",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-23",
+          "published_at": "2026-12-23T16:03:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2조",
+          "title": "BNK부산은행, '2조 특별대출'로 지역기업 육성 … 조선·AI·로봇 생태계...",
+          "summary": "특별대출'을 내놨다. 3월에는 부산시, 부산상공회의소와 국민성장펀드 대응 업무협약을 맺고 지역... 8월에는 동남권 방산·공급망 분야 벤처기업에 투자하는 펀드에 100억원을 출자하기로 했다. 지역에서 시작한 기업이...",
+          "url": "https://www.mk.co.kr/article/12241328",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-23",
+          "published_at": "2026-12-23T18:56:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": null,
+          "title": "“생산적금융 쏠림현상 여전…지방 中企에 공급 늘려야”",
+          "summary": "대출 한도가 차서 성장 자금을 구하기 어렵던 회사를 우리은행이 발굴해 국민성장펀드 투자를 먼저... 자체 투자는 5년 계획 대비 이행률(23%)이 대출(48%)의 절반 수준인 만큼 이미 만든 펀드의 집행 실적을 매달...",
+          "url": "https://www.hankyung.com/article/202612238058i",
+          "source_label": "한국경제"
+        },
+        {
+          "date": "2026-12-24",
+          "published_at": "2026-12-24T07:04:00+09:00",
+          "stage_code": "size_confirmed",
+          "stage_label": "규모 확정",
+          "amount": "500억원",
+          "title": "CJ포디플렉스…국민성장펀드 대기 속 고금리 단기채로 연명",
+          "summary": "국민성장펀드 유치는 이 같은 재무 부담을 덜기 위한 자본 확충 성격이 강했다. CJ포디플렉스는 당초 첨단전략산업기금 500억원과 우리금융그룹 650억원, 민간 투자자 1050억원 등 총 2200억원을 전환상환우선주(RCPS)...",
+          "url": "https://dealsite.co.kr/articles/175143",
+          "source_label": "딜인사이트"
         }
       ]
     },
@@ -5859,12 +5947,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-24",
-      "title": "하나벤처스 하반기 민간모펀드, 23개 하우스 도전장",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4436372",
-      "source_label": "연합인포맥스"
-    },
     {
       "date": "2026-09-25",
       "title": "“우리 펀드에 돈 넣어주세요”…추석 이후 VC ‘조단위’ 출자금 쟁탈...",
@@ -6157,6 +6239,12 @@
       "date": "2026-10-14",
       "title": "기업은행, 반등 필요한 인니법인 외부 출신에 맡긴다",
       "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608261429469880103283",
+      "source_label": "더벨"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "기업은행, 선제적 상매각·충당금으로 차주 리스크 대응",
+      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608250634395820104226",
       "source_label": "더벨"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:11:14.501674+00:00",
+  "generated_at": "2026-12-23T22:11:17.713694+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-22T22:11:14.501591+00:00",
+    "sheet_synced_at": "2026-12-23T22:11:17.713598+00:00",
     "approved_count": 44,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -3828,6 +3828,60 @@
     }
   ],
   "news_discovered": [
+    {
+      "company_name": "총력투쟁",
+      "sector": null,
+      "methods": [
+        "출자"
+      ],
+      "amount": null,
+      "status_code": "review",
+      "status_label": "검토단계",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "event": "금융기관 지방 이전…한은·예보·농협 '총력투쟁' vs 금감원·국책은행...",
+          "methods": [
+            "출자"
+          ],
+          "amount": null,
+          "status_code": "review",
+          "status_label": "검토단계",
+          "url": "https://www.newspim.com/news/view/20261223000574",
+          "source": "뉴스핌"
+        }
+      ]
+    },
+    {
+      "company_name": "BNK부산은행",
+      "sector": null,
+      "methods": [
+        "출자",
+        "대출"
+      ],
+      "amount": "2조",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "event": "BNK부산은행, '2조 특별대출'로 지역기업 육성 … 조선·AI·로봇 생태계...",
+          "methods": [
+            "출자",
+            "대출"
+          ],
+          "amount": "2조",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.mk.co.kr/article/12241328",
+          "source": "매일경제"
+        }
+      ]
+    },
     {
       "company_name": "스틱인베",
       "sector": null,
@@ -12813,42 +12867,6 @@
   ],
   "candidates": [
     {
-      "date": "2026-12-06",
-      "title": "대한항공 방산 날개다나…항공우주 매출 1조원 돌파 눈앞",
-      "url": "https://www.yna.co.kr/view/AKR20261205031500003?input=1195m",
-      "source": "연합뉴스"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "[투데이 窓]유니콘 다음 계단이 없다",
-      "url": "https://www.mt.co.kr/opinion/2026/12/07/2026120413392578927",
-      "source": "머니투데이"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "AI로 향하는 뭉칫돈…국민성장펀드가 바꿀 벤처투자 지형",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448191",
-      "source": "연합인포맥스"
-    },
-    {
-      "date": "2026-12-06",
-      "title": "대한항공 방산·항공제조 부문 매출 첫 1조 원 눈앞",
-      "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=367109",
-      "source": "이데일리"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "2조 넘게 쏟고도 커지는 청구서…KDB생명에 발목 잡힌 산은",
-      "url": "https://dealsite.co.kr/articles/173805",
-      "source": "딜인사이트"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "[K팝 종주국의 빈 무대⑯]2034년 복합돔, 2064년에도 K팝 무대 되려면",
-      "url": "https://view.asiae.co.kr/article/2026120517495514762",
-      "source": "아시아경제"
-    },
-    {
       "date": "2026-12-07",
       "title": "대한상의 “정책금융 발판 삼아 첨단산업 민간 투자 확대”",
       "url": "https://biz.chosun.com/industry/company/2026/12/07/ZCG565PE6BE5FOUIWVYPVYU32M/",
@@ -13411,8 +13429,44 @@
       "title": "대형 증권사 모험자본 의무 20%로… 기업 성장 지원",
       "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003963",
       "source": "조선일보"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "[PE 리포트] 크레딧 강자 박찬우의 다음 수…ICS, 벤처투자로 확장",
+      "url": "https://dealsite.co.kr/articles/174978",
+      "source": "딜인사이트"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "한은·농협 등 174곳 지방 간다…산은·금감원은 서울 잔류",
+      "url": "https://www.hankyung.com/article/202612237182i",
+      "source": "한국경제"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "[현장] 한국은행·예보는 세종, 농협중앙회는 전북…국책銀 3사·금감원...",
+      "url": "https://www.fntimes.com/html/view.php?ud=2026122312102119465e6e69892f_18",
+      "source": "한국금융신문"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "국내 HVDC 케이블산실 'LS전선 동해'…글로벌 HVDC시장 이끈다",
+      "url": "https://www.mk.co.kr/article/12241316",
+      "source": "매일경제"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "“생산적금융 쏠림현상 여전…지방 中企에 공급 늘려야”",
+      "url": "https://www.hankyung.com/article/202612238058i",
+      "source": "한국경제"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "CJ포디플렉스…국민성장펀드 대기 속 고금리 단기채로 연명",
+      "url": "https://dealsite.co.kr/articles/175143",
+      "source": "딜인사이트"
     }
   ],
-  "matched_articles_this_run": 534,
+  "matched_articles_this_run": 542,
   "confirmed_deals_count": 16
 }

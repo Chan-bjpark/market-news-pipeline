@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:11:25.579349+00:00",
+  "generated_at": "2026-12-23T22:11:30.234643+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,54 @@
     }
   },
   "releases": [
+    {
+      "title": "부실징후기업의 신속하고 효율적인 정상화를 지원하는 워크아웃 제도가 공백기간 없이 운영됩니다.",
+      "date": "2026-12-23",
+      "url": "https://www.fsc.go.kr/no010101/88459",
+      "agency": "금융위"
+    },
+    {
+      "title": "“세계적 수준의 자금세탁방지 체계를 구축하고, 민생침해범죄에 대한 대응 역량을 강화해 나가겠습니다“",
+      "date": "2026-12-23",
+      "url": "https://www.fsc.go.kr/no010101/88458",
+      "agency": "금융위"
+    },
+    {
+      "title": "[보도참고] Fitch, 한국 국가신용등급 'AA-, 안정적'으로 유지",
+      "date": "2026-12-23",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080350&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "청년의 목소리로 더 나은 내일을 그리다",
+      "date": "2026-12-23",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080330&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "공공기관운영위원회, 민간위원장 주재 첫 회의 개최",
+      "date": "2026-12-23",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080344&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "2026년 공시대상기업집단 공시 이행 점검 결과 공개",
+      "date": "2026-12-23",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48382",
+      "agency": "공정위"
+    },
+    {
+      "title": "부당한 지원행위에 대한 건 심의절차 개시",
+      "date": "2026-12-23",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48381",
+      "agency": "공정위"
+    },
+    {
+      "title": "금융투자 분야 불공정 약관 시정",
+      "date": "2026-12-23",
+      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48379",
+      "agency": "공정위"
+    },
     {
       "title": "2026년 D-테스트베드 시상식 및 현장 간담회 개최",
       "date": "2026-12-22",
@@ -92,12 +140,6 @@
       "agency": "기재부"
     },
     {
-      "title": "「3대 민생 프로젝트」 추진방안 발표",
-      "date": "2026-12-22",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080301&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "광고영상 제작 분야의 불공정하도급거래행위 제재",
       "date": "2026-12-22",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48378",
@@ -126,30 +168,6 @@
       "date": "2026-12-21",
       "url": "https://www.fsc.go.kr/no010101/88426",
       "agency": "금융위"
-    },
-    {
-      "title": "’26년 4분기 혁신금융서비스 지정 정기신청 개시",
-      "date": "2026-12-21",
-      "url": "https://www.fsc.go.kr/no010101/88421",
-      "agency": "금융위"
-    },
-    {
-      "title": "온·오프라인 통합 부채증명서로 개인회생·파산 부채증빙 부담을 덜어드립니다.",
-      "date": "2026-12-21",
-      "url": "https://www.fsc.go.kr/no010101/88419",
-      "agency": "금융위"
-    },
-    {
-      "title": "대외경제협력기금(EDCF) 기업 간담회 개최",
-      "date": "2026-12-21",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080288&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "제7차 범부처 EDCF 사업심의위원회 개최",
-      "date": "2026-12-21",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080276&menuNo=4010100",
-      "agency": "기재부"
     },
     {
       "title": "산후조리원 이용요금 공개 강화 및 불공정행위 엄중 대응",
@@ -185,24 +203,6 @@
       "title": "(주)일룸의 대리점법 위반행위 제재",
       "date": "2026-12-18",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48368",
-      "agency": "공정위"
-    },
-    {
-      "title": "설 명절 「미지급 하도급대금 해결센터」운영",
-      "date": "2026-12-17",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48362",
-      "agency": "공정위"
-    },
-    {
-      "title": "2026년 공정거래 자율준수, 프로그램(CP) 우수기업 평가증 수여식 포럼 개최",
-      "date": "2026-12-17",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48361",
-      "agency": "공정위"
-    },
-    {
-      "title": "「온라인 광고대행 불법행위 대응 TF」 6개 광고대행업체 수사 의뢰",
-      "date": "2026-12-16",
-      "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48359",
       "agency": "공정위"
     }
   ]
