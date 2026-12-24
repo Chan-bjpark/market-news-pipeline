@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:11:17.713694+00:00",
+  "generated_at": "2026-12-24T22:11:21.083859+00:00",
   "fund_name": "국민성장펀드",
   "confirmed_as_of": "2026.1~2026.5",
   "baseline_source": "정본=구글시트(국민성장펀드_집행현황) → dashboard. 시트 fetch 성공 시 aggregate 자동 갱신, 실패 시 상수 fallback (발송지침 4-B).",
@@ -9,7 +9,7 @@
   "aggregate": {
     "as_of": "2026.11",
     "source": "구글시트(국민성장펀드_집행현황) → dashboard",
-    "sheet_synced_at": "2026-12-23T22:11:17.713598+00:00",
+    "sheet_synced_at": "2026-12-24T22:11:21.083762+00:00",
     "approved_count": 44,
     "cumulative_amount": "26조4,909억원",
     "frontier_fund_amount": "11조745억원",
@@ -2516,6 +2516,18 @@
           "status_label": "관련 동향",
           "url": "https://www.sedaily.com/article/20122482",
           "source": "서울경제"
+        },
+        {
+          "date": "2026-12-24",
+          "event": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
+          "methods": [
+            "대출"
+          ],
+          "amount": "949억",
+          "status_code": "committed",
+          "status_label": "승인·확정",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03896646645681800&mediaCodeNo=257",
+          "source": "이데일리"
         }
       ]
     },
@@ -3829,6 +3841,28 @@
   ],
   "news_discovered": [
     {
+      "company_name": "피지컬AI",
+      "sector": null,
+      "methods": [],
+      "amount": "2조2",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "timeline": [
+        {
+          "date": "2026-12-25",
+          "event": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+          "methods": [],
+          "amount": "2조2",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.yna.co.kr/view/AKR20261223142600055?input=1195m",
+          "source": "연합뉴스"
+        }
+      ]
+    },
+    {
       "company_name": "총력투쟁",
       "sector": null,
       "methods": [
@@ -3879,6 +3913,28 @@
           "status_label": "관련 동향",
           "url": "https://www.mk.co.kr/article/12241328",
           "source": "매일경제"
+        }
+      ]
+    },
+    {
+      "company_name": "해상풍력",
+      "sector": null,
+      "methods": [],
+      "amount": "8800억",
+      "status_code": "mention",
+      "status_label": "관련 동향",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "timeline": [
+        {
+          "date": "2026-12-23",
+          "event": "해상풍력에 8800억 대는 국민성장펀드…보험은 해외 금융사에 기댄다",
+          "methods": [],
+          "amount": "8800억",
+          "status_code": "mention",
+          "status_label": "관련 동향",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380144.html",
+          "source": "인베스트조선"
         }
       ]
     },
@@ -12868,18 +12924,6 @@
   "candidates": [
     {
       "date": "2026-12-07",
-      "title": "대한상의 “정책금융 발판 삼아 첨단산업 민간 투자 확대”",
-      "url": "https://biz.chosun.com/industry/company/2026/12/07/ZCG565PE6BE5FOUIWVYPVYU32M/",
-      "source": "조선일보"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "AI·반도체 창업기업 대출도 면책특례…145.9조원 규모 확대",
-      "url": "https://www.newsis.com/view/NISX20261207_0003898317",
-      "source": "뉴시스"
-    },
-    {
-      "date": "2026-12-07",
       "title": "정책성 펀드 통한 투·융자 업무도 국민성장펀드 준해 면책",
       "url": "https://biz.heraldcorp.com/article/10961271",
       "source": "헤럴드경제"
@@ -13465,8 +13509,20 @@
       "title": "CJ포디플렉스…국민성장펀드 대기 속 고금리 단기채로 연명",
       "url": "https://dealsite.co.kr/articles/175143",
       "source": "딜인사이트"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "[이재명 경제학④] 부동산 불패 신화와의 전쟁…돈의 흐름은 바뀌었나",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451140",
+      "source": "연합인포맥스"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "국내 HVDC 케이블의 산실 ‘LS전선 동해사업장… 글로벌 HVDC 시장 이끈다",
+      "url": "https://www.mk.co.kr/article/12241967",
+      "source": "매일경제"
     }
   ],
-  "matched_articles_this_run": 542,
+  "matched_articles_this_run": 547,
   "confirmed_deals_count": 16
 }

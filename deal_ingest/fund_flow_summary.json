@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T22:11:16.822640+00:00",
+  "generated_at": "2026-12-24T22:11:20.195575+00:00",
   "lookback_days": 90,
-  "total_policy_articles": 837,
+  "total_policy_articles": 843,
   "matched_funds_count": 3,
-  "unmatched_count": 300,
+  "unmatched_count": 301,
   "funds": [
     {
       "fund_name": "국민성장펀드",
@@ -11,8 +11,8 @@
       "current_stage_label": "결성 완료",
       "next_expected_event": "(완료)",
       "first_seen": "2026-09-26",
-      "last_updated": "2026-12-24",
-      "event_count": 533,
+      "last_updated": "2026-12-25",
+      "event_count": 538,
       "timeline": [
         {
           "date": "2026-09-26",
@@ -5791,6 +5791,17 @@
         },
         {
           "date": "2026-12-23",
+          "published_at": "2026-12-23T00:00:00+00:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "8800억",
+          "title": "해상풍력에 8800억 대는 국민성장펀드…보험은 해외 금융사에 기댄다",
+          "summary": "",
+          "url": "https://www.investchosun.com/site/data/html_dir/2026/12/23/2026122380144.html",
+          "source_label": "인베스트조선"
+        },
+        {
+          "date": "2026-12-23",
           "published_at": "2026-12-23T08:36:00+09:00",
           "stage_code": "gp_open",
           "stage_label": "GP 모집",
@@ -5876,6 +5887,50 @@
           "summary": "국민성장펀드 유치는 이 같은 재무 부담을 덜기 위한 자본 확충 성격이 강했다. CJ포디플렉스는 당초 첨단전략산업기금 500억원과 우리금융그룹 650억원, 민간 투자자 1050억원 등 총 2200억원을 전환상환우선주(RCPS)...",
           "url": "https://dealsite.co.kr/articles/175143",
           "source_label": "딜인사이트"
+        },
+        {
+          "date": "2026-12-24",
+          "published_at": "2026-12-24T08:32:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "101조6",
+          "title": "[이재명 경제학④] 부동산 불패 신화와의 전쟁…돈의 흐름은 바뀌었나",
+          "summary": "주식·투자펀드 순운용액은 101조6천억원으로 역대 최대치를 기록했다. 국내 주식 및 출자지분 순취득액은... 은행권 주택담보대출 위험가중치 하한을 15%에서 20%로 상향한 데 이어 150조원 규모의 국민성장펀드와...",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451140",
+          "source_label": "연합인포맥스"
+        },
+        {
+          "date": "2026-12-24",
+          "published_at": "2026-12-24T09:49:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "800억원",
+          "title": "국내 HVDC 케이블의 산실 ‘LS전선 동해사업장… 글로벌 HVDC 시장 이끈다",
+          "summary": "특히 이번 증설은 국민성장펀드가 강원도 소재 기업을 지원하는 첫 사례다. 금융위원회는 올해 6월 전체 투자금의 절반인 800억원을 10년간 저리로 대출하는 안건을 승인했다. 차세대 기술 확보에도 성과를 냈다....",
+          "url": "https://www.mk.co.kr/article/12241967",
+          "source_label": "매일경제"
+        },
+        {
+          "date": "2026-12-24",
+          "published_at": "2026-12-24T14:36:00+09:00",
+          "stage_code": "uncategorized",
+          "stage_label": "단계 미상",
+          "amount": "949억",
+          "title": "‘자생력 키운’ 비티젠, 올해 949억 수주…외부 물량 82% 육박",
+          "summary": "앞서 비티젠은 지난 6월 국민성장펀드의 바이오 분야 지원 대상으로 선정돼 850억원 규모의 장기·저리 대출 지원을 확보하기도 했다. 이를 송도공장 증설에 투입해 고객 맞춤형 위탁개발생산(CDMO) 경쟁력을 강화할...",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03896646645681800&mediaCodeNo=257",
+          "source_label": "이데일리"
+        },
+        {
+          "date": "2026-12-25",
+          "published_at": "2026-12-25T06:01:00+09:00",
+          "stage_code": "lp_commit",
+          "stage_label": "LP 출자 확정",
+          "amount": "2조2",
+          "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
+          "summary": "지난 17일에는 한국산업은행과 국민성장펀드·첨단전략산업기금이 참여한 2조2천41억원 규모의 국내 첫 'GPU 파이낸싱' 금융약정을 체결해 자금 구조를 완성했다. 또 정부·전북도·군산시와 데이터센터 건립 투자협약...",
+          "url": "https://www.yna.co.kr/view/AKR20261223142600055?input=1195m",
+          "source_label": "연합뉴스"
         }
       ]
     },
@@ -5947,12 +6002,6 @@
     }
   ],
   "unmatched_titles": [
-    {
-      "date": "2026-09-25",
-      "title": "“우리 펀드에 돈 넣어주세요”…추석 이후 VC ‘조단위’ 출자금 쟁탈...",
-      "url": "https://www.hankyung.com/article/202609233630r",
-      "source_label": "한국경제"
-    },
     {
       "date": "2026-09-26",
       "title": "5극3특 기술혁신펀드 GP, '마그나·NH벤처·이앤벤처·코리아에셋' 낙점",
@@ -6245,6 +6294,12 @@
       "date": "2026-10-14",
       "title": "기업은행, 선제적 상매각·충당금으로 차주 리스크 대응",
       "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608250634395820104226",
+      "source_label": "더벨"
+    },
+    {
+      "date": "2026-10-14",
+      "title": "휴젤, 800억 자사주 처리법…스톡옵션·RSU '장기보상' 투입",
+      "url": "https://www.thebell.co.kr/front/newsview.asp?code=00&key=202608120821348120106313",
       "source_label": "더벨"
     }
   ]

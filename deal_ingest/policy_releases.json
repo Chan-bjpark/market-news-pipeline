@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:11:30.234643+00:00",
+  "generated_at": "2026-12-24T22:11:32.980530+00:00",
   "ok": true,
   "recent_days": 14,
   "sources": {
@@ -25,6 +25,36 @@
     }
   },
   "releases": [
+    {
+      "title": "금융위원회 인사보도(금정국장)",
+      "date": "2026-12-24",
+      "url": "https://www.fsc.go.kr/no010101/88466",
+      "agency": "금융위"
+    },
+    {
+      "title": "새도약기금 대부업권 참여를 확대하여 지원의 사각지대를 해소하겠습니다. -3개 대형 매입채권추심업체, 1조원 규모 채권 매각의사 표명",
+      "date": "2026-12-24",
+      "url": "https://www.fsc.go.kr/no010101/88463",
+      "agency": "금융위"
+    },
+    {
+      "title": "제4회 ‘금융위人상’, 혁신적인 성과에 파격포상",
+      "date": "2026-12-24",
+      "url": "https://www.fsc.go.kr/no010101/88461",
+      "agency": "금융위"
+    },
+    {
+      "title": "2027년 1월 개인투자용 국채 발행계획 발표",
+      "date": "2026-12-24",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080349&menuNo=4010100",
+      "agency": "기재부"
+    },
+    {
+      "title": "27.1월 국고채, 재정증권, 원화표시 외평채 발행 계획",
+      "date": "2026-12-24",
+      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080355&menuNo=4010100",
+      "agency": "기재부"
+    },
     {
       "title": "부실징후기업의 신속하고 효율적인 정상화를 지원하는 워크아웃 제도가 공백기간 없이 운영됩니다.",
       "date": "2026-12-23",
@@ -128,18 +158,6 @@
       "agency": "기재부"
     },
     {
-      "title": "지역상권 혁신 관계부처 TF 개최",
-      "date": "2026-12-22",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080310&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
-      "title": "'26년 제5차 조달정책심의위원회 개최",
-      "date": "2026-12-22",
-      "url": "https://www.mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId1=MOSFBBS_000000000028&searchNttId1=MOSF_000000000080308&menuNo=4010100",
-      "agency": "기재부"
-    },
-    {
       "title": "광고영상 제작 분야의 불공정하도급거래행위 제재",
       "date": "2026-12-22",
       "url": "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=12&bordCd=3&searchCtgry=01,02&nttSn=48378",
@@ -149,24 +167,6 @@
       "title": "상호금융권의 구조적 문제 해결과 미래 대응을 위해 관계기관과 민간 전문가가 힘을 모으겠습니다.",
       "date": "2026-12-21",
       "url": "https://www.fsc.go.kr/no010101/88433",
-      "agency": "금융위"
-    },
-    {
-      "title": "국민성장펀드가 K-바이오 산업의 글로벌 도약을 뒷받침하겠습니다. - 이억원 금융위원장, 대전 바이오산업 현장을 찾아 업계의견 청취",
-      "date": "2026-12-21",
-      "url": "https://www.fsc.go.kr/no010101/88431",
-      "agency": "금융위"
-    },
-    {
-      "title": "이억원 금융위원장, 포용금융을 확산하는 ‘사람 살리는 금융’ 릴레이 캠페인 동참",
-      "date": "2026-12-21",
-      "url": "https://www.fsc.go.kr/no010101/88429",
-      "agency": "금융위"
-    },
-    {
-      "title": "복잡한 고민은 한 곳에, 든든한 지원은 한 번에 - 「대전 서민금융 복합지원센터」 개소 및 「’27년 복합지원 업무계획」 발표",
-      "date": "2026-12-21",
-      "url": "https://www.fsc.go.kr/no010101/88426",
       "agency": "금융위"
     },
     {
